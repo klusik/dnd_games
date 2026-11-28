@@ -100,9 +100,9 @@
       },
       "kara_comment": "Některé systémy zřejmě fungují, možnost pozorování neověřena.",
       "current_positions": {
-        "event": "000064",
+        "event": "000071",
         "rudolf": "Uvnitř COMMUNICATIONS CONTROL u hlavní konzole",
-        "kara": "Uvnitř COMMUNICATIONS CONTROL u vchodu D-02, hlídá",
+        "kara": "Uvnitř COMMUNICATIONS CONTROL vedle Rudolfa u hlavní konzole",
         "drone": "Uvnitř COMMUNICATIONS CONTROL u pracovního stolu, čeká na pokyn"
       }
     },

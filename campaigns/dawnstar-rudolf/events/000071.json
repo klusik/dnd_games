@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 70,
+  "revision": 71,
+  "day": 19,
+  "type": "comms_control_kara_review_sync_diagnostics",
+  "player_action": "„Karo, to nevím, asi nemusíš hlídat, pojď sem, prosím, co myslíš?“",
+  "dm_response": "Kara ještě jednou pohlédla do chodby, přišla k Rudolfovi a prohlédla si synchronizační schéma. „Sedmnáct a osmnáct? Počkej, nemůže to souviset s tím, jak jsme na DS-01 spustili SEED_REBOOT? Třeba jsme tehdy vytvořili novou generaci klíčů a ostatní stanice o tom nevědí.“ Ukázala na DS-Δ2: „A tady máme ten náš archiv. Takže už alespoň víme, proč jsme se do něj nemohli dostat.“ Po chvíli: „Podívala bych se na EPOCH DETAILS a potom na VALIDATION LOG. Potřebujeme zjistit, kdo ty klíče vydává a jestli existuje nějaký mechanismus jejich obnovy. Vzpomeň si, že máme taky zálohy dat z DS-01 na lodi a na 4B. Možná v nich najdeme něco užitečného.“ „Rozhodně bych ale nepřepisovala sedmnáctou generaci bez zálohy. Nerada bych si vlastní vzpomínky zamkla ještě víc, než už je máme.“ Její vysvětlení souvislosti SEED_REBOOT s generacemi a uzamčením archivu je hypotéza; přítomnost použitelných klíčů v zálohách, autoritativní generace ani mechanismus obnovy nejsou ověřeny. Kara nyní u konzole vedle Rudolfa, vchod bez vyčleněné hlídky. Δ-47 čeká u pracovního stolu. Konzole zůstává v SYNCHRONIZATION DIAGNOSTICS, žádná další položka vybrána.",
+  "rolls": [],
+  "changes": [
+    "Kara na žádost hráče opustila hlídku u dveří a přišla k hlavní konzoli; aktualizovány polohy a její znalosti z přečteného výpisu.",
+    "Kara navrhla hypotézu a další diagnostický postup. Žádné ověření klíčů, prohledání záloh ani změna konfigurace neprovedeny.",
+    "Rutinní rozhovor a přesun bez hodu; žádná změna zdraví, inventáře, doložené číselné spotřeby, synchronizace či konvergence."
+  ],
+  "sources": [
+    "events/000069.json",
+    "events/000070.json",
+    "history.md",
+    "inventories/data.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

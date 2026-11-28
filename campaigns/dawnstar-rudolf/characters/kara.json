@@ -3,7 +3,7 @@
   "campaign_id": "dawnstar-rudolf",
   "id": "kara",
   "kind": "character_sheet",
-  "location": "DS-03, uvnitř COMMUNICATIONS CONTROL (D-02), u vchodu D-02",
+  "location": "DS-03, uvnitř COMMUNICATIONS CONTROL (D-02), vedle Rudolfa u hlavní konzole",
   "role": "Spojenkyně, analýza biologických vzorků",
   "relationship": "Vzájemná důvěra, společná historie; samostatná osobnost",
   "health": null,
@@ -32,7 +32,8 @@
     "Den 19, event 000064: Rudolf souhlasil s přivoláním Δ-47 a požádal ji, aby to zařídila. Dron dorazil do komunikačního střediska, čeká u pracovního stolu na pokyn. Kara hlídá u D-02. Obsah nového servisního výpisu jí zatím nebyl sdělen.",
     "Den 19, event 000065: Rudolf sdělil domněnku, že rack A do kufříku posílá signál, a zeptal se, zda pochází z antén. Kara vychází z dříve viděného ANTENNA INTERFACE READY a EXTERNAL UPLINK UNAVAILABLE. Původ signálu nezná, připouští i vnitřní provoz stanice. Úplný výpis SERVICE INTERFACE ani jeho SOURCE COMMS_SYNC jí Rudolf zatím nesdělil.",
     "Den 19, event 000066: Rudolf sdělil, že zdroj na konzoli je COMMS_SYNC a že otevře LINK DETAILS. Kara souhlasila s prohlídkou, zůstává u D-02. Podrobný nový výpis jí Rudolf zatím nesdělil.",
-    "Den 19, event 000067: Rudolf sdělil interpretaci LINK DETAILS, podle níž se sbírají data z různých zdrojů do externího zařízení, pravděpodobně kufříku. Navrhl ponechat zapojení beze změny; Kara souhlasila podmíněně, pokud jde o zaznamenávání provozu. Obsah TRANSACTION HISTORY jí zatím nesdělil."
+    "Den 19, event 000067: Rudolf sdělil interpretaci LINK DETAILS, podle níž se sbírají data z různých zdrojů do externího zařízení, pravděpodobně kufříku. Navrhl ponechat zapojení beze změny; Kara souhlasila podmíněně, pokud jde o zaznamenávání provozu. Obsah TRANSACTION HISTORY jí zatím nesdělil.",
+    "Den 19, event 000071: přečetla aktuální SYNCHRONIZATION DIAGNOSTICS: DAWN-SECURE-V2, TRIPLE-NODE, DS-03 lokální epoch 17, DS-01 přijatá epoch 18 a AUTH REJECTED, DS-Δ2 NO VALID RESPONSE a epoch neznámá, KEY GENERATION, referenční validace nedostupná. Vyslovila hypotézu o souvislosti se SEED_REBOOT DS-01 a uzamčeným archivem DS-Δ2, doporučila prohlédnout EPOCH DETAILS a VALIDATION LOG a případně porovnat zálohy DS-01 na DBE a 4B; jejich konkrétní klíčový obsah nezná. Doporučila nepřepisovat gen 17 bez zálohy."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -47,7 +48,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Hlídá u D-02, zbraň připravena, svítilna zapnuta. Souhlasila s ponecháním kufříku připojeného na základě Rudolfova shrnutí, zatímco čte TRANSACTION HISTORY. Neopustila vchod.",
+  "current_activity": "Na Rudolfovu žádost opustila hlídku u D-02 a přišla k hlavní konzoli. Prohlédla synchronizační diagnostiku a navrhla EPOCH DETAILS, VALIDATION LOG, případné porovnání záloh DS-01 a zálohování před přepisem klíčů. Zbraň připravena, svítilna zapnuta. Žádnou funkci konzole neaktivovala.",
   "level": null,
   "xp": null,
   "species": "Human",
