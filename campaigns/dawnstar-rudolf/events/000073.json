@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 72,
+  "revision": 73,
+  "day": 19,
+  "type": "comms_control_communication_log",
+  "player_action": "„jo, jen ho sehnat“, ušklíbnu se a otevřu „communication log“",
+  "dm_response": "Rudolf se vrátil do hlavní nabídky a otevřel COMMUNICATION LOG. COMMUNICATION LOG (000073): GENERATION ANNOUNCEMENT, SOURCE DS-01, SEED_00A1/G18, 17→18, RECEIVED; TRANSITION RECORD TRANSFER, EXPECTED BLOCKS 4, RECEIVED BLOCKS 3, MISSING BLOCK 04, INCOMPLETE; TRANSFER RETRY, BULK DATA RX, RECEIVE SERVICE OFFLINE, DEFERRED; LOCAL STORAGE, PARTIAL RECORD RETAINED, DATA CENTER / COMMS-INBOX, UNREACHABLE; SERVICE TASK AUTH-019, PASSIVE SIGNAL CAPTURE, PURPOSE FAULT ISOLATION. RECOVERY REQUIREMENTS: BULK DATA RECEIVE SERVICE OFFLINE, LOCAL SPOOL ACCESS UNAVAILABLE, SIGNED TRANSITION INCOMPLETE. Podle výpisu existuje neúplný přechodový záznam a selhání služby příjmu objemnějších dat. Skutečné zachování, dostupnost, obsah a podpis bloků ani příčina výpadku nejsou nezávisle ověřeny. Žádný absolutní čas nových záznamů nezobrazen. Zobrazeno schéma částečného přenosu bloků podle logu. Kara se pousmála: „No jo, to je ta drobnost.“ Po přečtení: „Takže ono to není tak, že bychom neměli vůbec nic. Tři části už tady někde jsou. Jen se k nim momentálně nedostaneme.“ Podívala se na kufřík. „A ten člověk s kufříkem zřejmě zkoumal stejnou závadu jako my. Podívej, FAULT ISOLATION. Diagnostika poruchy.“ „Možná bychom měli zjistit, jestli se dá obnovit jen příjem dat a přístup k úložišti, aniž bychom museli restartovat celou stanici.“ Její výroky vycházejí ze systémového výpisu a jsou hypotézami. ESC návrat do hlavní nabídky. Žádná další akce.",
+  "rolls": [],
+  "changes": [
+    "Otevřen COMMUNICATION LOG po návratu do hlavního menu. Nový lokální výpis obsahuje částečný přechodový záznam, chybějící blok 04, nedostupnou službu příjmu a odkaz DATA CENTER / COMMS-INBOX.",
+    "Kara četla výpis a navrhla prověřit cílené obnovení služeb. FAULT ISOLATION je evidovaný účel servisní úlohy, nikoli ověřený motiv osoby.",
+    "Rutinní čtení a rozhovor bez hodu. Bez změny konfigurace, poloh, zdraví, inventáře či doložené spotřeby; žádný nový přenos, export, změna klíčů, synchronizace ani konvergence."
+  ],
+  "sources": [
+    "events/000037.json",
+    "events/000064.json",
+    "events/000068.json",
+    "events/000069.json",
+    "events/000072.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

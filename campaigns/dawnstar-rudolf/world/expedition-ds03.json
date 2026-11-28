@@ -1084,111 +1084,95 @@
         ],
         "session": "UNLOCKED",
         "authority": "LOCAL",
-        "prompt": "ESC RETURN TO SYNCHRONIZATION DIAGNOSTICS",
-        "view": "VALIDATION LOG",
+        "prompt": "ESC RETURN TO MAIN MENU",
+        "view": "COMMUNICATION LOG",
         "biometric_match": "CONFIRMED",
         "subject": "RDF-ΔK452",
         "classification": "R-CLASS",
         "diagnostic_access": "GRANTED",
         "control_operations": "SUBJECT TO ADDITIONAL AUTHORIZATION",
-        "synchronization_diagnostics": {
-          "event": "000069",
+        "communication_log": {
+          "event": "000073",
           "terminal": "COMMS CONTROL-01",
-          "protocol": "DAWN-SECURE-V2",
-          "topology": "TRIPLE-NODE",
-          "topology_source": "LOCAL STORED CONFIGURATION",
-          "sync_status": "INCOMPLETE",
-          "nodes": [
+          "source": "LOCAL EVENT ARCHIVE",
+          "scope": "Relevantní záznamy ke generaci klíčů a aktuální servisní úloze, nikoli úplný archiv",
+          "reference": "SEED_00A1/G18",
+          "entries": [
             {
-              "id": "DS-03",
-              "role": "LOCAL NODE",
-              "status": "LOCAL",
-              "epoch": 17
+              "sequence": 1,
+              "label": "GENERATION ANNOUNCEMENT",
+              "fields": {
+                "SOURCE": "DS-01",
+                "REFERENCE": "SEED_00A1/G18",
+                "GENERATION": "17 → 18",
+                "STATUS": "RECEIVED"
+              }
             },
             {
-              "id": "DS-01",
-              "role": "CONFIGURED PEER",
-              "status": "AUTH REJECTED",
-              "received_epoch": 18,
-              "remote_identity_verified": false
+              "sequence": 2,
+              "label": "TRANSITION RECORD TRANSFER",
+              "fields": {
+                "EXPECTED BLOCKS": 4,
+                "RECEIVED BLOCKS": 3,
+                "MISSING BLOCK": "04",
+                "STATUS": "INCOMPLETE"
+              }
             },
             {
-              "id": "DS-Δ2",
-              "role": "CONFIGURED PEER",
-              "status": "NO VALID RESPONSE",
-              "epoch": null,
-              "remote_identity_verified": false
+              "sequence": 3,
+              "label": "TRANSFER RETRY",
+              "fields": {
+                "CHANNEL": "BULK DATA RX",
+                "ERROR": "RECEIVE SERVICE OFFLINE",
+                "RETRY": "DEFERRED"
+              }
+            },
+            {
+              "sequence": 4,
+              "label": "LOCAL STORAGE",
+              "fields": {
+                "PARTIAL RECORD": "RETAINED",
+                "LOCATION": "DATA CENTER / COMMS-INBOX",
+                "ACCESS": "UNREACHABLE"
+              }
+            },
+            {
+              "sequence": 5,
+              "label": "SERVICE TASK",
+              "fields": {
+                "AUTHORIZATION": "AUTH-019",
+                "TASK": "PASSIVE SIGNAL CAPTURE",
+                "PURPOSE": "FAULT ISOLATION"
+              }
             }
           ],
-          "local_epoch": 17,
-          "received_peer_epoch": 18,
-          "epoch_type": "KEY GENERATION",
-          "local_key_manifest": "CACHED / GEN 17",
-          "reference_validation": "UNAVAILABLE",
-          "last_error": "EPOCH MISMATCH",
-          "functions": [
-            "NODE STATUS",
-            "EPOCH DETAILS",
-            "VALIDATION LOG",
-            "RESYNCHRONIZATION"
-          ],
-          "resynchronization_access": "LOCKED; ADDITIONAL AUTHORIZATION REQUIRED",
-          "selected_function": null,
-          "certainty": "Výpis místní diagnostiky, konfigurace tří členů není ověření jejich přítomnosti či dosažitelnosti. DS-01 je tvrzený vzdálený identifikátor v nepřijatém rámci, epoch 18 jeho hlášená hodnota. DS-Δ2 NO VALID RESPONSE neprokazuje zničení, vypnutí ani absenci vysílání. EPOCH TYPE KEY GENERATION je údaj konzole; skutečná platnost generací, autoritativní referenční manifest a příčina nesouladu nejsou ověřeny. Možná souvislost s dřívějším SEED_REBOOT DS-01 je hypotéza, nikoli potvrzený mechanismus či rozhodnutí hráče. Čtení neprovádí synchronizaci ani konvergenci."
-        },
-        "validation_log": {
-          "event": "000072",
-          "terminal": "COMMS CONTROL-01",
-          "view": "AUTHENTICATION VALIDATION TRACE",
-          "scope": "LATEST HANDSHAKE ATTEMPT",
-          "steps": [
-            {
-              "step": "Frame integrity",
-              "status": "PASS"
-            },
-            {
-              "step": "Protocol compatibility",
-              "status": "PASS"
-            },
-            {
-              "step": "Peer membership lookup",
-              "status": "PASS"
-            },
-            {
-              "step": "Key generation comparison",
-              "status": "MISMATCH"
-            },
-            {
-              "step": "Transition record lookup",
-              "status": "NOT FOUND"
-            },
-            {
-              "step": "Peer signature verification",
-              "status": "SKIPPED"
-            },
-            {
-              "step": "Handshake completion",
-              "status": "REJECTED"
-            }
-          ],
-          "pending_transition": {
-            "reference": "SEED_00A1/G18",
-            "from_generation": 17,
-            "to_generation": 18,
-            "announcement": "RECEIVED",
-            "signed_record": "MISSING"
+          "transfer": {
+            "expected_blocks": 4,
+            "received_blocks_reported": 3,
+            "missing_block": "04",
+            "status": "INCOMPLETE",
+            "retry": "DEFERRED",
+            "receive_service": "OFFLINE",
+            "channel": "BULK DATA RX",
+            "partial_record": "RETAINED",
+            "storage": "DATA CENTER / COMMS-INBOX",
+            "storage_access": "UNREACHABLE"
           },
-          "recommendation": "SEE COMMUNICATION LOG FOR TRANSFER HISTORY",
-          "certainty": "Pozorovaný výpis lokálního systému. PASS u integrity, protokolu a membership lookup neznamená kryptograficky ověřenou identitu. Podle trace se ověření podpisu přeskočilo po nenalezení přechodového záznamu; neprokazuje platnost podpisu nebo generace 18. Hlášené přijetí oznámení není přijetí autentizovaného přechodového záznamu. Skutečný obsah, umístění, příčina nedostupnosti a platnost SEED_00A1/G18 neověřeny."
+          "recovery_requirements": {
+            "BULK DATA RECEIVE SERVICE": "OFFLINE",
+            "LOCAL SPOOL ACCESS": "UNAVAILABLE",
+            "SIGNED TRANSITION": "INCOMPLETE"
+          },
+          "certainty": "Výpis lokálního logu, nikoli nezávislá validace bloků, identity DS-01, skutečné trvanlivosti či dostupnosti COMMS-INBOX nebo podepsaného záznamu. Sekvence je pořadí zobrazených událostí, absolutní časy nezobrazeny. FAULT ISOLATION je evidovaný účel úlohy AUTH-019, nikoli potvrzený motiv člověka ani bezpečnost kufříku. Možnost obnovit pouze potřebné služby bez celkového restartu je návrh Kary, ne ověřená funkce. Žádný přenos, export, zásah do konfigurace ani nový pokus o synchronizaci."
         }
       },
       "observed_by": "kara",
       "input_used": true,
       "authentication_attempted": true,
       "selected_function": {
-        "number": 1,
-        "name": "SYNCHRONIZATION DIAGNOSTICS",
-        "event": "000069"
+        "number": 4,
+        "name": "COMMUNICATION LOG",
+        "event": "000073"
       },
       "configuration_changed": false,
       "certainty": "Kara vizuálně přečetla obrazovku a sdělila Rudolfovi podstatné údaje. SERVICE INTERFACE CONNECTED a fyzické propojení kufříku mohou souviset, ale identita zařízení, datový tok, funkčnost antén a příčina neúplné synchronizace dosud neověřeny.",
@@ -1426,11 +1410,7 @@
           "RESYNCHRONIZATION"
         ],
         "resynchronization_access": "LOCKED; ADDITIONAL AUTHORIZATION REQUIRED",
-        "selected_function": {
-          "number": 3,
-          "name": "VALIDATION LOG",
-          "event": "000072"
-        },
+        "selected_function": null,
         "certainty": "Výpis místní diagnostiky, konfigurace tří členů není ověření jejich přítomnosti či dosažitelnosti. DS-01 je tvrzený vzdálený identifikátor v nepřijatém rámci, epoch 18 jeho hlášená hodnota. DS-Δ2 NO VALID RESPONSE neprokazuje zničení, vypnutí ani absenci vysílání. EPOCH TYPE KEY GENERATION je údaj konzole; skutečná platnost generací, autoritativní referenční manifest a příčina nesouladu nejsou ověřeny. Možná souvislost s dřívějším SEED_REBOOT DS-01 je hypotéza, nikoli potvrzený mechanismus či rozhodnutí hráče. Čtení neprovádí synchronizaci ani konvergenci.",
         "last_detail_review": {
           "event": "000072",
@@ -1507,6 +1487,80 @@
         },
         "recommendation": "SEE COMMUNICATION LOG FOR TRANSFER HISTORY",
         "certainty": "Pozorovaný výpis lokálního systému. PASS u integrity, protokolu a membership lookup neznamená kryptograficky ověřenou identitu. Podle trace se ověření podpisu přeskočilo po nenalezení přechodového záznamu; neprokazuje platnost podpisu nebo generace 18. Hlášené přijetí oznámení není přijetí autentizovaného přechodového záznamu. Skutečný obsah, umístění, příčina nedostupnosti a platnost SEED_00A1/G18 neověřeny."
+      },
+      "communication_log_report": {
+        "event": "000073",
+        "terminal": "COMMS CONTROL-01",
+        "source": "LOCAL EVENT ARCHIVE",
+        "scope": "Relevantní záznamy ke generaci klíčů a aktuální servisní úloze, nikoli úplný archiv",
+        "reference": "SEED_00A1/G18",
+        "entries": [
+          {
+            "sequence": 1,
+            "label": "GENERATION ANNOUNCEMENT",
+            "fields": {
+              "SOURCE": "DS-01",
+              "REFERENCE": "SEED_00A1/G18",
+              "GENERATION": "17 → 18",
+              "STATUS": "RECEIVED"
+            }
+          },
+          {
+            "sequence": 2,
+            "label": "TRANSITION RECORD TRANSFER",
+            "fields": {
+              "EXPECTED BLOCKS": 4,
+              "RECEIVED BLOCKS": 3,
+              "MISSING BLOCK": "04",
+              "STATUS": "INCOMPLETE"
+            }
+          },
+          {
+            "sequence": 3,
+            "label": "TRANSFER RETRY",
+            "fields": {
+              "CHANNEL": "BULK DATA RX",
+              "ERROR": "RECEIVE SERVICE OFFLINE",
+              "RETRY": "DEFERRED"
+            }
+          },
+          {
+            "sequence": 4,
+            "label": "LOCAL STORAGE",
+            "fields": {
+              "PARTIAL RECORD": "RETAINED",
+              "LOCATION": "DATA CENTER / COMMS-INBOX",
+              "ACCESS": "UNREACHABLE"
+            }
+          },
+          {
+            "sequence": 5,
+            "label": "SERVICE TASK",
+            "fields": {
+              "AUTHORIZATION": "AUTH-019",
+              "TASK": "PASSIVE SIGNAL CAPTURE",
+              "PURPOSE": "FAULT ISOLATION"
+            }
+          }
+        ],
+        "transfer": {
+          "expected_blocks": 4,
+          "received_blocks_reported": 3,
+          "missing_block": "04",
+          "status": "INCOMPLETE",
+          "retry": "DEFERRED",
+          "receive_service": "OFFLINE",
+          "channel": "BULK DATA RX",
+          "partial_record": "RETAINED",
+          "storage": "DATA CENTER / COMMS-INBOX",
+          "storage_access": "UNREACHABLE"
+        },
+        "recovery_requirements": {
+          "BULK DATA RECEIVE SERVICE": "OFFLINE",
+          "LOCAL SPOOL ACCESS": "UNAVAILABLE",
+          "SIGNED TRANSITION": "INCOMPLETE"
+        },
+        "certainty": "Výpis lokálního logu, nikoli nezávislá validace bloků, identity DS-01, skutečné trvanlivosti či dostupnosti COMMS-INBOX nebo podepsaného záznamu. Sekvence je pořadí zobrazených událostí, absolutní časy nezobrazeny. FAULT ISOLATION je evidovaný účel úlohy AUTH-019, nikoli potvrzený motiv člověka ani bezpečnost kufříku. Možnost obnovit pouze potřebné služby bez celkového restartu je návrh Kary, ne ověřená funkce. Žádný přenos, export, zásah do konfigurace ani nový pokus o synchronizaci."
       }
     },
     "drone_arrival": {

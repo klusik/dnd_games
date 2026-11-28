@@ -34,7 +34,8 @@
     "Den 19, event 000066: Rudolf sdělil, že zdroj na konzoli je COMMS_SYNC a že otevře LINK DETAILS. Kara souhlasila s prohlídkou, zůstává u D-02. Podrobný nový výpis jí Rudolf zatím nesdělil.",
     "Den 19, event 000067: Rudolf sdělil interpretaci LINK DETAILS, podle níž se sbírají data z různých zdrojů do externího zařízení, pravděpodobně kufříku. Navrhl ponechat zapojení beze změny; Kara souhlasila podmíněně, pokud jde o zaznamenávání provozu. Obsah TRANSACTION HISTORY jí zatím nesdělil.",
     "Den 19, event 000071: přečetla aktuální SYNCHRONIZATION DIAGNOSTICS: DAWN-SECURE-V2, TRIPLE-NODE, DS-03 lokální epoch 17, DS-01 přijatá epoch 18 a AUTH REJECTED, DS-Δ2 NO VALID RESPONSE a epoch neznámá, KEY GENERATION, referenční validace nedostupná. Vyslovila hypotézu o souvislosti se SEED_REBOOT DS-01 a uzamčeným archivem DS-Δ2, doporučila prohlédnout EPOCH DETAILS a VALIDATION LOG a případně porovnat zálohy DS-01 na DBE a 4B; jejich konkrétní klíčový obsah nezná. Doporučila nepřepisovat gen 17 bez zálohy.",
-    "Den 19, event 000072: společně s Rudolfem přečetla EPOCH DETAILS a VALIDATION LOG. Lokální výpis hlásí KEY AUTHORITY SEED_00A1, gen 17, dostupný manifest a trust anchor, oznámená gen 18, vyžadovaný podepsaný přechod, podporovaný staging a export; reference SEED_00A1/G18 chybí v podepsané podobě, oznámení přijato, validace podpisu vzdáleného uzlu přeskočena a handshake odmítnut. Vybavila si možnou souvislost SEED_00A1 s DS-01. Doporučila získat chybějící záznam, zjistit historii přenosu v COMMUNICATION LOG a zvážit ověření pomocí Δ-47. Skutečná důvěryhodnost, správná generace a dostupnost záznamu nejsou potvrzeny. Rudolf souhlasil s nepřepisováním klíčů."
+    "Den 19, event 000072: společně s Rudolfem přečetla EPOCH DETAILS a VALIDATION LOG. Lokální výpis hlásí KEY AUTHORITY SEED_00A1, gen 17, dostupný manifest a trust anchor, oznámená gen 18, vyžadovaný podepsaný přechod, podporovaný staging a export; reference SEED_00A1/G18 chybí v podepsané podobě, oznámení přijato, validace podpisu vzdáleného uzlu přeskočena a handshake odmítnut. Vybavila si možnou souvislost SEED_00A1 s DS-01. Doporučila získat chybějící záznam, zjistit historii přenosu v COMMUNICATION LOG a zvážit ověření pomocí Δ-47. Skutečná důvěryhodnost, správná generace a dostupnost záznamu nejsou potvrzeny. Rudolf souhlasil s nepřepisováním klíčů.",
+    "Den 19, event 000073: společně s Rudolfem přečetla COMMUNICATION LOG. Podle lokálního výpisu oznámení SEED_00A1/G18 přijato, 3 ze 4 bloků přechodového záznamu přijaty, chybí 04, BULK DATA RX receive service offline a retry deferred, částečný záznam evidován v nedostupném DATA CENTER / COMMS-INBOX. Úloha AUTH-019 má evidovaný účel FAULT ISOLATION. Kara vyslovila hypotézu, že neznámý člověk zkoumal stejnou poruchu, a navrhla zjistit možnost obnovy potřebných služeb bez restartu stanice. Skutečná dostupnost, obsah, podpis, příčina a motiv neověřeny."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -49,7 +50,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Vedle Rudolfa u hlavní konzole, společně přečetli EPOCH DETAILS a VALIDATION LOG. Diskutovala možnost ověřit podepsaný přechod SEED_00A1/G18 s Δ-47 a navrhla nahlédnout do COMMUNICATION LOG. Žádnou funkci sama neaktivovala, nepředala data dronu ani nezměnila konfiguraci. Zbraň připravena, svítilna zapnuta.",
+  "current_activity": "Vedle Rudolfa u hlavní konzole, společně přečetli COMMUNICATION LOG. Navrhla prověřit obnovu příjmu dat a přístupu k úložišti bez restartu stanice. Zbraň připravena, svítilna zapnuta; vchod bez vyčleněné hlídky.",
   "level": null,
   "xp": null,
   "species": "Human",
