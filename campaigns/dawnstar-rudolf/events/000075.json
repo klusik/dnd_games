@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 74,
+  "revision": 75,
+  "day": 19,
+  "type": "comms_control_discuss_engineering_exploration",
+  "player_action": "„Díky, dobrý nápad, asi už potřebuju trošku vyčistit hlavu,“ usměju se na Karu. „Vyrazíme tedy k tomu rozvaděči? Nebo tam mám vyrazit sám a zůstaneme ve spojení, jestli se tu třeba něco nezmění? Nechám ti tu drona, jestli chceš...“",
+  "dm_response": "Kara zavrtěla hlavou. „Samotného tě tam teď pouštět nechci. Zvlášť když říkáš, že jsi unavený. Navíc tam podle záznamů zamířil ten neznámý člověk. Jestli ho potkáme, raději bych u toho byla.“ Podívala se na Δ-47. „Drona bych vzala s námi. U rozvaděče se nám jeho diagnostika může hodit víc než tady. Až zjistíme, proč je ta větev odpojená, můžeme se případně rozdělit a sledovat změny na konzoli.“ Usmála se. „A tentokrát půjdu první. Ty sis užil počítačů až dost.“ Jde o návrh Kary, nikoli o rozhodnutí za Rudolfa nebo potvrzenou přítomnost osoby v technické sekci. Skupina dosud nepřesunuta. Δ-47 nedostal nový příkaz.",
+  "rolls": [],
+  "changes": [
+    "Kara vyjádřila preferenci společného průzkumu s dronem, nabídla se jít první. Hráč má poslední slovo o způsobu postupu.",
+    "Rutinní rozhovor bez hodu. Žádný přesun, nový pokyn dronu, zahájení odpočinku, změna zdraví, inventáře, konfigurace či doložené číselné spotřeby. Konzole stále POWER DISTRIBUTION."
+  ],
+  "sources": [
+    "events/000050.json",
+    "events/000056.json",
+    "events/000064.json",
+    "events/000074.json",
+    "characters/kara.json",
+    "characters/delta-47.json",
+    "world/expedition-ds03.json"
+  ],
+  "correction_of": null
+}

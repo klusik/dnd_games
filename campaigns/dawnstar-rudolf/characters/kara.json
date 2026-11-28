@@ -36,7 +36,8 @@
     "Den 19, event 000071: přečetla aktuální SYNCHRONIZATION DIAGNOSTICS: DAWN-SECURE-V2, TRIPLE-NODE, DS-03 lokální epoch 17, DS-01 přijatá epoch 18 a AUTH REJECTED, DS-Δ2 NO VALID RESPONSE a epoch neznámá, KEY GENERATION, referenční validace nedostupná. Vyslovila hypotézu o souvislosti se SEED_REBOOT DS-01 a uzamčeným archivem DS-Δ2, doporučila prohlédnout EPOCH DETAILS a VALIDATION LOG a případně porovnat zálohy DS-01 na DBE a 4B; jejich konkrétní klíčový obsah nezná. Doporučila nepřepisovat gen 17 bez zálohy.",
     "Den 19, event 000072: společně s Rudolfem přečetla EPOCH DETAILS a VALIDATION LOG. Lokální výpis hlásí KEY AUTHORITY SEED_00A1, gen 17, dostupný manifest a trust anchor, oznámená gen 18, vyžadovaný podepsaný přechod, podporovaný staging a export; reference SEED_00A1/G18 chybí v podepsané podobě, oznámení přijato, validace podpisu vzdáleného uzlu přeskočena a handshake odmítnut. Vybavila si možnou souvislost SEED_00A1 s DS-01. Doporučila získat chybějící záznam, zjistit historii přenosu v COMMUNICATION LOG a zvážit ověření pomocí Δ-47. Skutečná důvěryhodnost, správná generace a dostupnost záznamu nejsou potvrzeny. Rudolf souhlasil s nepřepisováním klíčů.",
     "Den 19, event 000073: společně s Rudolfem přečetla COMMUNICATION LOG. Podle lokálního výpisu oznámení SEED_00A1/G18 přijato, 3 ze 4 bloků přechodového záznamu přijaty, chybí 04, BULK DATA RX receive service offline a retry deferred, částečný záznam evidován v nedostupném DATA CENTER / COMMS-INBOX. Úloha AUTH-019 má evidovaný účel FAULT ISOLATION. Kara vyslovila hypotézu, že neznámý člověk zkoumal stejnou poruchu, a navrhla zjistit možnost obnovy potřebných služeb bez restartu stanice. Skutečná dostupnost, obsah, podpis, příčina a motiv neověřeny.",
-    "Den 19, event 000074: Rudolf řekl, že neví jak dál a je unavený. Kara jej podpořila a sama v jeho existující relaci přečetla POWER DISTRIBUTION bez změny nastavení. Podle výpisu BULK DATA RX a DATA CENTER STORAGE sdílejí odpojenou distribuční větev s rozvaděčem v ENGINEERING & MAINTENANCE. Příčinu, skutečný stav a možnost obnovy nezná. Navrhla průzkum rozvaděče, případně odpočinek."
+    "Den 19, event 000074: Rudolf řekl, že neví jak dál a je unavený. Kara jej podpořila a sama v jeho existující relaci přečetla POWER DISTRIBUTION bez změny nastavení. Podle výpisu BULK DATA RX a DATA CENTER STORAGE sdílejí odpojenou distribuční větev s rozvaděčem v ENGINEERING & MAINTENANCE. Příčinu, skutečný stav a možnost obnovy nezná. Navrhla průzkum rozvaděče, případně odpočinek.",
+    "Den 19, event 000075: Rudolf vyjádřil potřebu vyčistit hlavu a navrhl společný či samostatný průzkum rozvaděče s možností nechat Karu a Δ-47 u konzole. Kara upřednostňuje společný postup včetně dronu vzhledem k neověřenému prostoru a možné přítomnosti neznámého člověka, nabídla se jít první. Případné rozdělení až po zjištění stavu rozvaděče. Žádný nový důkaz o poloze osoby."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -51,7 +52,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "U hlavní konzole vedle Rudolfa; po jeho sdělení o únavě převzala iniciativu při rutinním čtení POWER DISTRIBUTION. Sdělila výsledek, navrhla společný průzkum rozvaděče v technické sekci nebo odpočinek. Nikam dál se zatím nepřesunula, neprovedla žádný řídicí zásah. Zbraň připravena, svítilna zapnuta.",
+  "current_activity": "U hlavní konzole vedle Rudolfa, navrhla společný průzkum technické sekce s Δ-47 a nabídla se jít první. Zatím čeká na Rudolfovo rozhodnutí. Zbraň připravena, svítilna zapnuta, žádný nový přesun ani příkaz dronu.",
   "level": null,
   "xp": null,
   "species": "Human",
