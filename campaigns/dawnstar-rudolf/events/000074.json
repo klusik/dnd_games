@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 73,
+  "revision": 74,
+  "day": 19,
+  "type": "comms_control_kara_takes_diagnostic_initiative",
+  "player_action": "„Karo, já nevím jak, jsem z toho celý unavený“ :-|",
+  "dm_response": "Kara se podívala na Rudolfa a přestala sledovat monitor. „Já taky. Už mě trochu nebaví, jak každá odpověď vede ke třem dalším problémům.“ Položila mu ruku na rameno. „Nech to chvíli na mně. Máme za sebou docela dost práce. Nemusíš tady všechno vyřešit sám.“ Z vlastní iniciativy přešla ke klávesnici, vrátila se do hlavní nabídky a v existující odemčené relaci otevřela pouze čtecí POWER DISTRIBUTION. Asi minutu studovala výpis bez změn nastavení. „Hele, tady to máme. Přijímač větších datových přenosů i úložiště jsou napájené ze stejné distribuční větve. Ta je momentálně odpojená. Rozvaděč je v technické sekci.“ Otočila se k Rudolfovi. „Nemusíme se dál prohrabávat těmi logy. Půjdeme se podívat na rozvaděč a třeba tam potkáme i toho našeho údržbáře. Ale jestli si chceš chvíli odpočinout, nikam nespěcháme.“ POWER DISTRIBUTION je lokální diagnostický výpis, příčina a fyzický stav větve neověřeny. Kara sama otevřela čtecí položku, bez změny konfigurace. Přibližně minuta čtení. Rudolfovi nepřipsán odpočinek ani herní postih bez další akce.",
+  "rolls": [],
+  "changes": [
+    "Kara reagovala na Rudolfovu vyjádřenou únavu a z vlastní iniciativy přečetla POWER DISTRIBUTION v existující relaci; žádné rozhodnutí nebo pohyb za hráče.",
+    "Nová stopa dle konzole: společná odpojená distribuční větev pro BULK DATA RX a DATA CENTER STORAGE; rozvaděč v technické sekci. Příčina a skutečný stav neověřeny.",
+    "Přibližně minuta čtení. Žádný technický zásah, změna klíčů, napájení, poloh, zdraví, inventáře ani doložené číselné spotřeby. Odpočinek dosud nezahájen. Žádná synchronizace ani konvergence."
+  ],
+  "sources": [
+    "events/000037.json",
+    "events/000048.json",
+    "events/000062.json",
+    "events/000071.json",
+    "events/000073.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

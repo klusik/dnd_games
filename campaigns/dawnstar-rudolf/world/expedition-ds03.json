@@ -1085,94 +1085,41 @@
         "session": "UNLOCKED",
         "authority": "LOCAL",
         "prompt": "ESC RETURN TO MAIN MENU",
-        "view": "COMMUNICATION LOG",
+        "view": "POWER DISTRIBUTION",
         "biometric_match": "CONFIRMED",
         "subject": "RDF-ΔK452",
         "classification": "R-CLASS",
         "diagnostic_access": "GRANTED",
         "control_operations": "SUBJECT TO ADDITIONAL AUTHORIZATION",
-        "communication_log": {
-          "event": "000073",
+        "power_distribution": {
+          "event": "000074",
           "terminal": "COMMS CONTROL-01",
-          "source": "LOCAL EVENT ARCHIVE",
-          "scope": "Relevantní záznamy ke generaci klíčů a aktuální servisní úloze, nikoli úplný archiv",
-          "reference": "SEED_00A1/G18",
-          "entries": [
-            {
-              "sequence": 1,
-              "label": "GENERATION ANNOUNCEMENT",
-              "fields": {
-                "SOURCE": "DS-01",
-                "REFERENCE": "SEED_00A1/G18",
-                "GENERATION": "17 → 18",
-                "STATUS": "RECEIVED"
-              }
-            },
-            {
-              "sequence": 2,
-              "label": "TRANSITION RECORD TRANSFER",
-              "fields": {
-                "EXPECTED BLOCKS": 4,
-                "RECEIVED BLOCKS": 3,
-                "MISSING BLOCK": "04",
-                "STATUS": "INCOMPLETE"
-              }
-            },
-            {
-              "sequence": 3,
-              "label": "TRANSFER RETRY",
-              "fields": {
-                "CHANNEL": "BULK DATA RX",
-                "ERROR": "RECEIVE SERVICE OFFLINE",
-                "RETRY": "DEFERRED"
-              }
-            },
-            {
-              "sequence": 4,
-              "label": "LOCAL STORAGE",
-              "fields": {
-                "PARTIAL RECORD": "RETAINED",
-                "LOCATION": "DATA CENTER / COMMS-INBOX",
-                "ACCESS": "UNREACHABLE"
-              }
-            },
-            {
-              "sequence": 5,
-              "label": "SERVICE TASK",
-              "fields": {
-                "AUTHORIZATION": "AUTH-019",
-                "TASK": "PASSIVE SIGNAL CAPTURE",
-                "PURPOSE": "FAULT ISOLATION"
-              }
-            }
-          ],
-          "transfer": {
-            "expected_blocks": 4,
-            "received_blocks_reported": 3,
-            "missing_block": "04",
-            "status": "INCOMPLETE",
-            "retry": "DEFERRED",
-            "receive_service": "OFFLINE",
-            "channel": "BULK DATA RX",
-            "partial_record": "RETAINED",
-            "storage": "DATA CENTER / COMMS-INBOX",
-            "storage_access": "UNREACHABLE"
+          "mode": "LOCAL DIAGNOSTICS",
+          "access": "READ ONLY",
+          "observed_by": "kara",
+          "reported_to": "rudolf",
+          "shared_distribution_branch": {
+            "supplied_services": [
+              "BULK DATA RX",
+              "DATA CENTER STORAGE"
+            ],
+            "state": "DISCONNECTED",
+            "distribution_panel_location": "ENGINEERING & MAINTENANCE",
+            "disconnection_cause": null,
+            "physical_condition": null
           },
-          "recovery_requirements": {
-            "BULK DATA RECEIVE SERVICE": "OFFLINE",
-            "LOCAL SPOOL ACCESS": "UNAVAILABLE",
-            "SIGNED TRANSITION": "INCOMPLETE"
-          },
-          "certainty": "Výpis lokálního logu, nikoli nezávislá validace bloků, identity DS-01, skutečné trvanlivosti či dostupnosti COMMS-INBOX nebo podepsaného záznamu. Sekvence je pořadí zobrazených událostí, absolutní časy nezobrazeny. FAULT ISOLATION je evidovaný účel úlohy AUTH-019, nikoli potvrzený motiv člověka ani bezpečnost kufříku. Možnost obnovit pouze potřebné služby bez celkového restartu je návrh Kary, ne ověřená funkce. Žádný přenos, export, zásah do konfigurace ani nový pokus o synchronizaci."
+          "configuration_changed": false,
+          "certainty": "Kara přečetla lokální diagnostiku a slovně sdělila Rudolfovi, že přijímač větších datových přenosů a úložiště jsou napájeny ze stejné odpojené distribuční větve a rozvaděč se nachází v technické sekci. Jde o výpis systému; fyzický stav, příčina odpojení, průchodnost technické sekce, bezpečnost a možnost obnovení napájení nejsou ověřeny. Žádné ovládání napájení."
         }
       },
       "observed_by": "kara",
       "input_used": true,
       "authentication_attempted": true,
       "selected_function": {
-        "number": 4,
-        "name": "COMMUNICATION LOG",
-        "event": "000073"
+        "number": 5,
+        "name": "POWER DISTRIBUTION",
+        "event": "000074",
+        "selected_by": "kara"
       },
       "configuration_changed": false,
       "certainty": "Kara vizuálně přečetla obrazovku a sdělila Rudolfovi podstatné údaje. SERVICE INTERFACE CONNECTED a fyzické propojení kufříku mohou souviset, ale identita zařízení, datový tok, funkčnost antén a příčina neúplné synchronizace dosud neověřeny.",
@@ -1561,6 +1508,26 @@
           "SIGNED TRANSITION": "INCOMPLETE"
         },
         "certainty": "Výpis lokálního logu, nikoli nezávislá validace bloků, identity DS-01, skutečné trvanlivosti či dostupnosti COMMS-INBOX nebo podepsaného záznamu. Sekvence je pořadí zobrazených událostí, absolutní časy nezobrazeny. FAULT ISOLATION je evidovaný účel úlohy AUTH-019, nikoli potvrzený motiv člověka ani bezpečnost kufříku. Možnost obnovit pouze potřebné služby bez celkového restartu je návrh Kary, ne ověřená funkce. Žádný přenos, export, zásah do konfigurace ani nový pokus o synchronizaci."
+      },
+      "power_distribution_report": {
+        "event": "000074",
+        "terminal": "COMMS CONTROL-01",
+        "mode": "LOCAL DIAGNOSTICS",
+        "access": "READ ONLY",
+        "observed_by": "kara",
+        "reported_to": "rudolf",
+        "shared_distribution_branch": {
+          "supplied_services": [
+            "BULK DATA RX",
+            "DATA CENTER STORAGE"
+          ],
+          "state": "DISCONNECTED",
+          "distribution_panel_location": "ENGINEERING & MAINTENANCE",
+          "disconnection_cause": null,
+          "physical_condition": null
+        },
+        "configuration_changed": false,
+        "certainty": "Kara přečetla lokální diagnostiku a slovně sdělila Rudolfovi, že přijímač větších datových přenosů a úložiště jsou napájeny ze stejné odpojené distribuční větve a rozvaděč se nachází v technické sekci. Jde o výpis systému; fyzický stav, příčina odpojení, průchodnost technické sekce, bezpečnost a možnost obnovení napájení nejsou ověřeny. Žádné ovládání napájení."
       }
     },
     "drone_arrival": {
