@@ -1084,8 +1084,8 @@
         ],
         "session": "UNLOCKED",
         "authority": "LOCAL",
-        "prompt": "SELECT DIAGNOSTIC FUNCTION OR ESC RETURN TO MAIN MENU",
-        "view": "SYNCHRONIZATION DIAGNOSTICS",
+        "prompt": "ESC RETURN TO SYNCHRONIZATION DIAGNOSTICS",
+        "view": "VALIDATION LOG",
         "biometric_match": "CONFIRMED",
         "subject": "RDF-ΔK452",
         "classification": "R-CLASS",
@@ -1135,6 +1135,51 @@
           "resynchronization_access": "LOCKED; ADDITIONAL AUTHORIZATION REQUIRED",
           "selected_function": null,
           "certainty": "Výpis místní diagnostiky, konfigurace tří členů není ověření jejich přítomnosti či dosažitelnosti. DS-01 je tvrzený vzdálený identifikátor v nepřijatém rámci, epoch 18 jeho hlášená hodnota. DS-Δ2 NO VALID RESPONSE neprokazuje zničení, vypnutí ani absenci vysílání. EPOCH TYPE KEY GENERATION je údaj konzole; skutečná platnost generací, autoritativní referenční manifest a příčina nesouladu nejsou ověřeny. Možná souvislost s dřívějším SEED_REBOOT DS-01 je hypotéza, nikoli potvrzený mechanismus či rozhodnutí hráče. Čtení neprovádí synchronizaci ani konvergenci."
+        },
+        "validation_log": {
+          "event": "000072",
+          "terminal": "COMMS CONTROL-01",
+          "view": "AUTHENTICATION VALIDATION TRACE",
+          "scope": "LATEST HANDSHAKE ATTEMPT",
+          "steps": [
+            {
+              "step": "Frame integrity",
+              "status": "PASS"
+            },
+            {
+              "step": "Protocol compatibility",
+              "status": "PASS"
+            },
+            {
+              "step": "Peer membership lookup",
+              "status": "PASS"
+            },
+            {
+              "step": "Key generation comparison",
+              "status": "MISMATCH"
+            },
+            {
+              "step": "Transition record lookup",
+              "status": "NOT FOUND"
+            },
+            {
+              "step": "Peer signature verification",
+              "status": "SKIPPED"
+            },
+            {
+              "step": "Handshake completion",
+              "status": "REJECTED"
+            }
+          ],
+          "pending_transition": {
+            "reference": "SEED_00A1/G18",
+            "from_generation": 17,
+            "to_generation": 18,
+            "announcement": "RECEIVED",
+            "signed_record": "MISSING"
+          },
+          "recommendation": "SEE COMMUNICATION LOG FOR TRANSFER HISTORY",
+          "certainty": "Pozorovaný výpis lokálního systému. PASS u integrity, protokolu a membership lookup neznamená kryptograficky ověřenou identitu. Podle trace se ověření podpisu přeskočilo po nenalezení přechodového záznamu; neprokazuje platnost podpisu nebo generace 18. Hlášené přijetí oznámení není přijetí autentizovaného přechodového záznamu. Skutečný obsah, umístění, příčina nedostupnosti a platnost SEED_00A1/G18 neověřeny."
         }
       },
       "observed_by": "kara",
@@ -1381,8 +1426,87 @@
           "RESYNCHRONIZATION"
         ],
         "resynchronization_access": "LOCKED; ADDITIONAL AUTHORIZATION REQUIRED",
-        "selected_function": null,
-        "certainty": "Výpis místní diagnostiky, konfigurace tří členů není ověření jejich přítomnosti či dosažitelnosti. DS-01 je tvrzený vzdálený identifikátor v nepřijatém rámci, epoch 18 jeho hlášená hodnota. DS-Δ2 NO VALID RESPONSE neprokazuje zničení, vypnutí ani absenci vysílání. EPOCH TYPE KEY GENERATION je údaj konzole; skutečná platnost generací, autoritativní referenční manifest a příčina nesouladu nejsou ověřeny. Možná souvislost s dřívějším SEED_REBOOT DS-01 je hypotéza, nikoli potvrzený mechanismus či rozhodnutí hráče. Čtení neprovádí synchronizaci ani konvergenci."
+        "selected_function": {
+          "number": 3,
+          "name": "VALIDATION LOG",
+          "event": "000072"
+        },
+        "certainty": "Výpis místní diagnostiky, konfigurace tří členů není ověření jejich přítomnosti či dosažitelnosti. DS-01 je tvrzený vzdálený identifikátor v nepřijatém rámci, epoch 18 jeho hlášená hodnota. DS-Δ2 NO VALID RESPONSE neprokazuje zničení, vypnutí ani absenci vysílání. EPOCH TYPE KEY GENERATION je údaj konzole; skutečná platnost generací, autoritativní referenční manifest a příčina nesouladu nejsou ověřeny. Možná souvislost s dřívějším SEED_REBOOT DS-01 je hypotéza, nikoli potvrzený mechanismus či rozhodnutí hráče. Čtení neprovádí synchronizaci ani konvergenci.",
+        "last_detail_review": {
+          "event": "000072",
+          "order": [
+            "EPOCH DETAILS",
+            "VALIDATION LOG"
+          ]
+        }
+      },
+      "epoch_details_report": {
+        "event": "000072",
+        "terminal": "COMMS CONTROL-01",
+        "protocol": "DAWN-SECURE-V2",
+        "mode": "LOCAL DIAGNOSTICS",
+        "key_authority": "SEED_00A1",
+        "local_generation": 17,
+        "local_manifest": "AVAILABLE",
+        "local_trust_anchor": "PRESENT",
+        "announced_generation": 18,
+        "transition_record": "NOT CACHED",
+        "reference_validation": "UNAVAILABLE",
+        "update_policy": {
+          "signed_transition_record": "REQUIRED",
+          "staging_before_activation": "SUPPORTED",
+          "manifest_export": "AVAILABLE",
+          "automatic_key_replacement": "DISABLED"
+        },
+        "export_performed": false,
+        "staging_performed": false,
+        "configuration_changed": false,
+        "certainty": "Pozorovaný lokální výpis, nikoli nezávislé ověření důvěryhodnosti lokálního anchoru či autority SEED_00A1, autenticity gen 18 nebo funkčnosti exportu/stagingu. Označení SEED_00A1 odpovídá dříve čtenému _SEED.cfg DS-01 (history.md); konkrétní obsah potřebných klíčů v zálohách neověřen. Žádný export, import, staging, změna klíčů ani aktivace."
+      },
+      "validation_log_report": {
+        "event": "000072",
+        "terminal": "COMMS CONTROL-01",
+        "view": "AUTHENTICATION VALIDATION TRACE",
+        "scope": "LATEST HANDSHAKE ATTEMPT",
+        "steps": [
+          {
+            "step": "Frame integrity",
+            "status": "PASS"
+          },
+          {
+            "step": "Protocol compatibility",
+            "status": "PASS"
+          },
+          {
+            "step": "Peer membership lookup",
+            "status": "PASS"
+          },
+          {
+            "step": "Key generation comparison",
+            "status": "MISMATCH"
+          },
+          {
+            "step": "Transition record lookup",
+            "status": "NOT FOUND"
+          },
+          {
+            "step": "Peer signature verification",
+            "status": "SKIPPED"
+          },
+          {
+            "step": "Handshake completion",
+            "status": "REJECTED"
+          }
+        ],
+        "pending_transition": {
+          "reference": "SEED_00A1/G18",
+          "from_generation": 17,
+          "to_generation": 18,
+          "announcement": "RECEIVED",
+          "signed_record": "MISSING"
+        },
+        "recommendation": "SEE COMMUNICATION LOG FOR TRANSFER HISTORY",
+        "certainty": "Pozorovaný výpis lokálního systému. PASS u integrity, protokolu a membership lookup neznamená kryptograficky ověřenou identitu. Podle trace se ověření podpisu přeskočilo po nenalezení přechodového záznamu; neprokazuje platnost podpisu nebo generace 18. Hlášené přijetí oznámení není přijetí autentizovaného přechodového záznamu. Skutečný obsah, umístění, příčina nedostupnosti a platnost SEED_00A1/G18 neověřeny."
       }
     },
     "drone_arrival": {

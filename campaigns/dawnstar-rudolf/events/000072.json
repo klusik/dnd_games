@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 71,
+  "revision": 72,
+  "day": 19,
+  "type": "comms_control_epoch_details_and_validation_log",
+  "player_action": "„To dává rozum, nebudeme to přepisovat,“ pokynu. Podívám se tedy do [2] a [3], co tam uvidíme, společně s karou se nad tím zamyslíme.",
+  "dm_response": "Rudolf postupně otevřel EPOCH DETAILS a po návratu VALIDATION LOG. EPOCH DETAILS (000072): DAWN-SECURE-V2, KEY AUTHORITY SEED_00A1, LOCAL GENERATION 17, LOCAL MANIFEST AVAILABLE, LOCAL TRUST ANCHOR PRESENT, ANNOUNCED GENERATION 18, TRANSITION RECORD NOT CACHED, REFERENCE VALIDATION UNAVAILABLE. UPDATE POLICY: SIGNED TRANSITION RECORD REQUIRED, STAGING BEFORE ACTIVATION SUPPORTED, MANIFEST EXPORT AVAILABLE, AUTOMATIC KEY REPLACEMENT DISABLED. VALIDATION LOG (000072): latest handshake attempt, Frame integrity PASS; Protocol compatibility PASS; Peer membership lookup PASS; Key generation comparison MISMATCH; Transition record lookup NOT FOUND; Peer signature verification SKIPPED; Handshake completion REJECTED. PENDING TRANSITION: RECORD REF SEED_00A1/G18, FROM GENERATION 17, TO GENERATION 18, ANNOUNCEMENT RECEIVED, SIGNED RECORD MISSING. SEE COMMUNICATION LOG FOR TRANSFER HISTORY. Jde o údaje lokálního systému; identita vzdáleného uzlu, správná generace, důvěryhodnost anchoru, funkčnost stagingu/exportu a dostupnost podepsaného záznamu neověřeny. Kara souhlasila s nezasahováním: „Dobře, zatím jen čteme.“ U EPOCH DETAILS: „SEED_00A1. To označení už jsme někde viděli, ne? Myslím, že na DS-01.“ Označení je doloženo v dříve zálohovaném _SEED.cfg DS-01. U VALIDATION LOG: „Hele, ono to vlastně ani neověřilo podpis DS-01. Zastavilo se to ještě před tím, protože to nemá ten přechodový záznam.“ Dále: „Pokud máme lokální důvěryhodný klíč a seženeme správně podepsaný záznam, možná nám ani nebude vadit, že centrální validace není dostupná. To by mohl Δ-47 ověřit.“ Ukázala na SEED_00A1/G18: „Teď už alespoň víme, co konkrétně hledáme. Zkusila bych komunikační log, jestli tam není vidět, proč se ten záznam nepřenesl.“ Jde o hypotézu Kary, nikoli potvrzenou kompatibilitu dronu či možnost bezpečné offline validace. Zobrazeno orientační schéma přechodu mezi generacemi podle výpisu. Přibližně 2 minuty čtení a rozhovoru. Konzole zůstala v VALIDATION LOG.",
+  "rolls": [],
+  "changes": [
+    "Přečteny obě výslovně zadané diagnostické položky v pořadí EPOCH DETAILS, VALIDATION LOG; zachovány nové reporty, aktuální obrazovka VALIDATION LOG.",
+    "Získána konkrétní reference chybějícího podepsaného přechodu SEED_00A1/G18 a odkaz na COMMUNICATION LOG. Výpis hlásí lokální anchor, staging a export, nikoli jejich nezávislé ověření.",
+    "Kara četla oba výpisy společně s Rudolfem, aktualizovány její znalosti a návrhy. Hráč souhlasil s nepřepisováním klíčů.",
+    "Rutinní čtení a rozhovor bez hodu, přibližně +2 minuty. Žádný export, import, staging, připojení dronu, změna klíčů, konfigurace, poloh, zdraví, inventáře či doložené spotřeby. Žádná synchronizace ani konvergence."
+  ],
+  "sources": [
+    "events/000069.json",
+    "events/000070.json",
+    "events/000071.json",
+    "history.md",
+    "inventories/data.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
