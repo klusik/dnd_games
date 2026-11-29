@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 80,
+  "revision": 81,
+  "day": 19,
+  "type": "engineering_threshold_repair_brief",
+  "player_action": "„A co přesně od nás potřebujete? Stačí říci...“",
+  "dm_response": "Mercer: „Potřebuju nezávislý názor na ten rozvaděč. Už se v něm vrtám tak dlouho, že možná přehlížím něco úplně triviálního.“ Natočil displej přístroje k Rudolfovi se zjednodušeným schématem rozvodu: AUXILIARY POWER ONLINE, odbočka ostatní aktivní systémy, odpojený ochranný modul, za ním BULK DATA RX OFFLINE a DATA CENTER STORAGE UNREACHABLE. „Ochrana vybavovala i při malém zatížení. Nevím, jestli je vadný samotný ochranný modul, kabeláž nebo některé zařízení za ním.“ „Rudolfe, mohl byste prohlédnout rozvaděč a porovnat jeho stav s mými měřeními? Karo, vám bych ukázal historii poruch. A dron by nám mohl pomoct prohlédnout místa, kam se špatně dostává.“ Kara přikývla: „To zvládnu.“ Schéma a tvrzení Mercera jsou pozorované, skutečný stav napájení, přesné zapojení, typ ochrany, měření a příčina závady dosud neověřeny. Grafické rozmístění je zjednodušené. Žádný vstup, příkaz dronu, měření ani zásah do napájení. Skupina dosud před D-04. Kara souhlasila s analýzou historie, Rudolf nezahájil úkon, Δ-47 nedostal příkaz.",
+  "rolls": [],
+  "changes": [
+    "Mercer specifikoval požadované role a ukázal orientační schéma. Nové tvrzení o vybavování ochrany při malém zatížení je neověřené.",
+    "Kara souhlasila se studiem historie poruch, dosud ji nedostala. Rudolfův konkrétní úkon a příkaz dronu čekají na hráče.",
+    "Rutinní rozhovor bez hodu. Žádný vstup, měření, zásah, změna poloh, napájení, zdraví, inventáře, konfigurace nebo doložené spotřeby."
+  ],
+  "sources": [
+    "events/000074.json",
+    "events/000079.json",
+    "events/000080.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "characters/delta-47.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
