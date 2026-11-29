@@ -3,7 +3,7 @@
   "campaign_id": "dawnstar-rudolf",
   "id": "delta-47",
   "kind": "character_sheet",
-  "location": "DS-03, uvnitř COMMUNICATIONS CONTROL (D-02), u pracovního stolu",
+  "location": "DS-03, pravá chodba před D-04 ENGINEERING & MAINTENANCE, se skupinou",
   "status": "Provozuschopný",
   "functions": [
     "Scanning",
@@ -31,7 +31,7 @@
     "Extendable antenna array"
   ],
   "designation": "Δ-47",
-  "current_activity": "U pracovního stolu v COMMUNICATIONS CONTROL. Na Rudolfův dotaz natočil hlavici k němu a odpověděl ohledně možné asistence s analýzou a aktualizací klíčů, vyžaduje místní manifest a ověřenou referenci. Oprávnění k zápisu neověřena. Čeká na diagnostická data či další příkaz. Žádné připojení ke konzoli, manipulace s kufříkem, skenování ani EMP.",
+  "current_activity": "Na Kařin pokyn následoval skupinu z komunikačního střediska přes recepci pravou chodbou k D-04. Zastavil se se skupinou před dveřmi; žádný nový sken, diagnostika, EMP ani připojení.",
   "body": "Čtyřnohý nízký kloubový dron s otočnou hlavicí a vysouvací anténou; pozdější scény jej popisují i jako létající. Režim pohybu lze měnit jen podle doloženého vybavení, přesný pohon neověřen.",
   "original_designation": "SIRIUS MINING SECURITY NODE",
   "authorization": {

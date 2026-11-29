@@ -100,10 +100,10 @@
       },
       "kara_comment": "Některé systémy zřejmě fungují, možnost pozorování neověřena.",
       "current_positions": {
-        "event": "000071",
-        "rudolf": "Uvnitř COMMUNICATIONS CONTROL u hlavní konzole",
-        "kara": "Uvnitř COMMUNICATIONS CONTROL vedle Rudolfa u hlavní konzole",
-        "drone": "Uvnitř COMMUNICATIONS CONTROL u pracovního stolu, čeká na pokyn"
+        "event": "000076",
+        "rudolf": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, za Karou",
+        "kara": "Pravá chodba DS-03, u D-04 ENGINEERING & MAINTENANCE, před Rudolfem, hlaveň sklopená",
+        "drone": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, se skupinou"
       }
     },
     "drone_entered": true,
@@ -1528,6 +1528,14 @@
         },
         "configuration_changed": false,
         "certainty": "Kara přečetla lokální diagnostiku a slovně sdělila Rudolfovi, že přijímač větších datových přenosů a úložiště jsou napájeny ze stejné odpojené distribuční větve a rozvaděč se nachází v technické sekci. Jde o výpis systému; fyzický stav, příčina odpojení, průchodnost technické sekce, bezpečnost a možnost obnovení napájení nejsou ověřeny. Žádné ovládání napájení."
+      },
+      "last_attended": {
+        "event": "000076",
+        "last_observed_view": "POWER DISTRIBUTION",
+        "last_observed_session": "UNLOCKED",
+        "unattended": true,
+        "current_session_verified": false,
+        "configuration_changed": false
       }
     },
     "drone_arrival": {
@@ -1541,5 +1549,48 @@
       "diagnostics_started": false,
       "incident_observed": false
     }
+  },
+  "engineering_approach": {
+    "event": "000076",
+    "route": [
+      "COMMUNICATIONS CONTROL / D-02",
+      "Levý koridor",
+      "RECEPTION",
+      "Pravý koridor",
+      "Rozcestí k D-05 a D-04"
+    ],
+    "right_corridor_length_to_junction_m_approx": 15,
+    "observations": [
+      "Slabší osvětlení",
+      "Silné kabelové svazky pod stropem",
+      "Ventilační potrubí podél chodby",
+      "Vlevo směr PERSONNEL FACILITIES, vpravo ENGINEERING & MAINTENANCE"
+    ],
+    "door": {
+      "id": "D-04",
+      "visual_position": "PARTIALLY OPEN",
+      "lock_state": null,
+      "entered": false
+    },
+    "threshold": {
+      "light": "Nažloutlé světlo z místnosti",
+      "possible_source": "Přenosná pracovní svítilna, neověřeno",
+      "sounds": [
+        "Kovové cvaknutí",
+        "Krátké zakašlání"
+      ],
+      "kara_call": "Haló? Je tam někdo?",
+      "reply": "Kdo jste?",
+      "voice_description": "Tlumený, zní mužsky, zevnitř místnosti",
+      "speaker_visible": false,
+      "speaker_identity": null
+    },
+    "positions": {
+      "event": "000076",
+      "rudolf": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, za Karou",
+      "kara": "Pravá chodba DS-03, u D-04 ENGINEERING & MAINTENANCE, před Rudolfem, hlaveň sklopená",
+      "drone": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, se skupinou"
+    },
+    "certainty": "Přímá pozorování z chodby, nikoli úplný průzkum technické sekce. Totožnost, počet osob, původ hlasu, stav zámku, rozvaděče, případná rizika neověřeny."
   }
 }

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 75,
+  "revision": 76,
+  "day": 19,
+  "type": "engineering_approach_first_voice_contact",
+  "player_action": "„No dobře, dobře,“ usměju se na Karu, „tak pojďme :-)“",
+  "dm_response": "Skupina v pořadí Kara první, Rudolf a Δ-47 za ní opustila D-02 známou levou chodbou, prošla recepcí a pokračovala pravou chodbou asi 15 m k rozcestí. Slabší osvětlení, silné kabelové svazky pod stropem, ventilační potrubí po straně. Vlevo směrování k PERSONNEL FACILITIES, vpravo ENGINEERING & MAINTENANCE. Kara při obezřetném průzkumu Perception 18+3=21 zastavila skupinu před D-04. D-04 vizuálně pootevřené; nažloutlé světlo proniká z místnosti, přenosná svítilna je hypotéza. Zevnitř slyšitelné kovové cvaknutí a krátké zakašlání. Kara šeptem: „Někdo tam je.“ Sklopila hlaveň zbraně k podlaze, zavolala „Haló? Je tam někdo?“ Po několika sekundách ticha tlumený hlas z místnosti, zní mužsky: „Kdo jste?“ Mluvčí dosud neviděn, totožnost, počet osob, stav, výzbroj, skutečný původ hlasu, další dispozice, stav rozvaděče a zámku D-04 neověřeny. Skupina stojí před D-04, nikdo nevstoupil; Rudolfův způsob držení zbraně se nezměnil rozhodnutím DM. Čeká se na odpověď/akci hráče. Přibližně minuta přesunu. COMMS CONTROL ponechán bez dozoru, poslední obrazovka POWER DISTRIBUTION, aktuální relace neověřena.",
+  "rolls": [
+    {
+      "actor": "kara",
+      "skill": "Perception",
+      "dice": "1d20",
+      "roll": 18,
+      "modifier": 3,
+      "total": 21,
+      "outcome": "Úspěšné obezřetné pozorování před vstupem: světlo, zvuky, včasné zastavení a slovní kontakt; identita osoby neověřena."
+    }
+  ],
+  "changes": [
+    "Rudolf schválil skupinový postup, Kara vede, Δ-47 následoval. Aktualizovány polohy všech tří a přímá pozorování u D-04; historické výpisy dveří zachovány.",
+    "Kara při NPC hodu 21 včas zastavila před vstupem; navázala hlasový kontakt, mluvčí dosud neviděn. Její hlaveň sklopená; hráči nepřipsána změna postoje nebo zbraně.",
+    "COMMS CONTROL bez dozoru, poslední pozorovaný stav odemčená relace POWER DISTRIBUTION, nyní neověřeno. Kufřík ponechán zavřený a připojený.",
+    "Přibližně +1 minuta. Žádný vstup do technické sekce, zásah do rozvaděče, změna zdraví, inventáře, doložené spotřeby, konfigurace, synchronizace ani konvergence. Žádný čekající hráčův hod."
+  ],
+  "sources": [
+    "events/000048.json",
+    "events/000050.json",
+    "events/000057.json",
+    "events/000074.json",
+    "events/000075.json",
+    "characters/kara.json",
+    "characters/delta-47.json",
+    "world/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
