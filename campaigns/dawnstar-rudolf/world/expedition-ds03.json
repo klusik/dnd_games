@@ -1085,84 +1085,71 @@
         "session": "UNLOCKED",
         "authority": "LOCAL",
         "prompt": "ESC RETURN TO MAIN MENU",
-        "view": "COMMUNICATION LOG",
+        "view": "VERIFY RECORD SIGNATURE",
         "biometric_match": "CONFIRMED",
         "subject": "RDF-ΔK452",
         "classification": "R-CLASS",
         "diagnostic_access": "GRANTED",
         "control_operations": "SUBJECT TO ADDITIONAL AUTHORIZATION",
-        "communication_log": {
-          "event": "000089",
+        "transition_signature": {
+          "event": "000091",
           "terminal": "COMMS CONTROL-01",
-          "view": "COMMUNICATION LOG",
+          "protocol": "DAWN-SECURE-V2",
+          "view": "VERIFY RECORD SIGNATURE",
           "reference": "SEED_00A1/G18",
-          "entries": [
+          "from_generation": 17,
+          "to_generation": 18,
+          "checks": [
             {
-              "label": "BULK DATA RX",
-              "status": "RESTORED"
+              "name": "RECORD INTEGRITY",
+              "status": "PASS"
             },
             {
-              "label": "COMMS-INBOX",
-              "status": "ACCESSIBLE"
+              "name": "AUTHORITY MATCH",
+              "status": "PASS"
             },
             {
-              "label": "DEFERRED TRANSFER",
-              "status": "RESUMED"
+              "name": "LOCAL TRUST ANCHOR",
+              "status": "PASS"
             },
             {
-              "label": "BLOCK 04",
-              "status": "RECEIVED"
+              "name": "SIGNATURE VALIDATION",
+              "status": "PASS"
             },
             {
-              "label": "TRANSFER STATUS",
-              "status": "COMPLETE"
-            },
-            {
-              "label": "DATA INTEGRITY",
+              "name": "GENERATION SEQUENCE",
               "status": "PASS"
             }
           ],
-          "transfer": {
-            "expected_blocks": 4,
-            "received_blocks_reported": 4,
-            "missing_block": null,
-            "blocks_reported_received": [
-              "01",
-              "02",
-              "03",
-              "04"
-            ],
-            "status": "COMPLETE",
-            "retry": "RESUMED AUTOMATICALLY",
-            "storage": "DATA CENTER / COMMS-INBOX",
-            "storage_access": "ACCESSIBLE",
-            "data_integrity": "PASS"
-          },
-          "signature_validation": "PENDING",
-          "local_key_generation": 17,
-          "received_key_generation": 18,
+          "status": "TRANSITION RECORD VERIFIED",
+          "central_validation": "UNAVAILABLE",
+          "active_generation": 17,
           "options": [
             {
               "number": 1,
-              "name": "VIEW TRANSITION RECORD"
+              "name": "EXPORT CURRENT KEY MANIFEST"
             },
             {
               "number": 2,
-              "name": "VERIFY RECORD SIGNATURE"
+              "name": "PREPARE GENERATION UPDATE"
             }
           ],
           "prompt": "ESC RETURN TO MAIN MENU",
+          "manifest_exported": false,
+          "update_staged": false,
+          "update_activated": false,
           "configuration_changed": false,
-          "certainty": "Lokální výpis uvádí dokončení automaticky obnoveného přenosu a úspěšnou kontrolu datové integrity, nikoli kryptografickou autentizaci původu nebo nezávislé ověření obsahu. Žádný hráčův zásah do konfigurace, validace podpisu, staging ani aktivace."
+          "certainty": "Lokální systém hlásí kryptografické ověření přechodového záznamu proti uloženému trust anchoru. Centrální validace není dostupná, nezávislá důvěryhodnost anchoru, živá identita peerů a budoucí úspěch handshake neověřeny."
         }
       },
       "observed_by": "rudolf",
       "input_used": true,
       "authentication_attempted": true,
       "selected_function": {
-        "number": 4,
-        "name": "COMMUNICATION LOG",
-        "event": "000089",
+        "number": 2,
+        "name": "VERIFY RECORD SIGNATURE",
+        "parent": "COMMUNICATION LOG",
+        "event": "000091",
         "selected_by": "rudolf"
       },
       "configuration_changed": false,
@@ -1574,13 +1561,13 @@
         "certainty": "Kara přečetla lokální diagnostiku a slovně sdělila Rudolfovi, že přijímač větších datových přenosů a úložiště jsou napájeny ze stejné odpojené distribuční větve a rozvaděč se nachází v technické sekci. Jde o výpis systému; fyzický stav, příčina odpojení, průchodnost technické sekce, bezpečnost a možnost obnovení napájení nejsou ověřeny. Žádné ovládání napájení."
       },
       "last_attended": {
-        "event": "000089",
+        "event": "000091",
         "status": "ATTENDED",
         "observed_by": "rudolf",
-        "view": "COMMUNICATION LOG",
+        "view": "VERIFY RECORD SIGNATURE",
         "session": "UNLOCKED",
         "configuration_changed": false,
-        "certainty": "Otevřena nabídka, přečten nový výpis, žádná z dalších položek nebyla vybrána."
+        "certainty": "Lokální ověření dokončeno, žádná další položka zvolena."
       },
       "power_restoration_report": {
         "event": "000087",
@@ -1667,6 +1654,56 @@
         "prompt": "ESC RETURN TO MAIN MENU",
         "configuration_changed": false,
         "certainty": "Lokální výpis uvádí dokončení automaticky obnoveného přenosu a úspěšnou kontrolu datové integrity, nikoli kryptografickou autentizaci původu nebo nezávislé ověření obsahu. Žádný hráčův zásah do konfigurace, validace podpisu, staging ani aktivace."
+      },
+      "transition_signature_report": {
+        "event": "000091",
+        "terminal": "COMMS CONTROL-01",
+        "protocol": "DAWN-SECURE-V2",
+        "view": "VERIFY RECORD SIGNATURE",
+        "reference": "SEED_00A1/G18",
+        "from_generation": 17,
+        "to_generation": 18,
+        "checks": [
+          {
+            "name": "RECORD INTEGRITY",
+            "status": "PASS"
+          },
+          {
+            "name": "AUTHORITY MATCH",
+            "status": "PASS"
+          },
+          {
+            "name": "LOCAL TRUST ANCHOR",
+            "status": "PASS"
+          },
+          {
+            "name": "SIGNATURE VALIDATION",
+            "status": "PASS"
+          },
+          {
+            "name": "GENERATION SEQUENCE",
+            "status": "PASS"
+          }
+        ],
+        "status": "TRANSITION RECORD VERIFIED",
+        "central_validation": "UNAVAILABLE",
+        "active_generation": 17,
+        "options": [
+          {
+            "number": 1,
+            "name": "EXPORT CURRENT KEY MANIFEST"
+          },
+          {
+            "number": 2,
+            "name": "PREPARE GENERATION UPDATE"
+          }
+        ],
+        "prompt": "ESC RETURN TO MAIN MENU",
+        "manifest_exported": false,
+        "update_staged": false,
+        "update_activated": false,
+        "configuration_changed": false,
+        "certainty": "Lokální systém hlásí kryptografické ověření přechodového záznamu proti uloženému trust anchoru. Centrální validace není dostupná, nezávislá důvěryhodnost anchoru, živá identita peerů a budoucí úspěch handshake neověřeny."
       }
     },
     "drone_arrival": {
@@ -1705,7 +1742,7 @@
       "block_04": "OK",
       "signature_validation": "PENDING",
       "mercer_proposal": "VERIFY RECORD SIGNATURE",
-      "verification_started": false,
+      "verification_started": true,
       "case_check": {
         "operator": "Daniel Mercer",
         "action": "Zkontroloval připojení u pracovního stolu",
@@ -1713,7 +1750,14 @@
         "case_opened": false,
         "result_reported": null
       },
-      "certainty": "Rudolf sdělil výsledek, Mercer četl výpis; žádná další volba ani změna konfigurace pozorována."
+      "certainty": "Rudolf sdělil výsledek, Mercer četl výpis; žádná další volba ani změna konfigurace pozorována.",
+      "verification_result_event": "000091"
+    },
+    "post_verification_coordination": {
+      "event": "000091",
+      "mercer_proposal": "Zálohovat aktuální manifest, připravit aktualizaci a aktivovat až po kontrole.",
+      "kara_question": "Myslíš, že bychom potom mohli otevřít ten záznam o izolaci tvé paměti?",
+      "player_action_started": false
     }
   },
   "engineering_approach": {
@@ -1790,11 +1834,10 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000090",
-          "player_statement": "Vše zelené kromě SIGNATURE VALIDATION PENDING, čtvrtý blok OK.",
-          "mercer_response": "Výborně. Zkuste tu dvojku, VERIFY RECORD SIGNATURE. Tím se ještě žádné klíče nevymění.",
+          "event": "000091",
+          "mercer_response": "Takže máme platný přechodový záznam alespoň vůči místnímu důvěryhodnému klíči. Udělal bych zálohu stávajícího manifestu a připravil aktualizaci. Aktivaci bych provedl až po kontrole.",
           "question": null,
-          "certainty": "Mercer doporučil ověření podpisu, jeho tvrzení o účinku volby dosud nepotvrzeno provedením."
+          "certainty": "Odborné doporučení na základě hlášeného lokálního ověření, ne potvrzení výsledku budoucí aktualizace."
         }
       },
       "visible_equipment": {

@@ -52,7 +52,8 @@
     "Den 19, event 000087: Rudolf potvrdil připravenost a Mercer zapnul větev, oznámil shodu obou proudových čidel a že ochrana drží. Kara se zeptala na výpis komunikační konzole; Rudolf jí zatím jeho obsah nesdělil.",
     "Den 19, event 000088: Rudolf ohlásil obě služby ONLINE, ochranu NORMAL, větev ENERGIZED a relaci UNLOCKED. Kara navrhla kontrolu bloku 04 v COMMUNICATION LOG, Mercer doporučil před použitím kompletního záznamu ověřit podpis. Přenos a skutečná dostupnost obsahu zatím neověřeny.",
     "Den 19, event 000089: Rudolf požádal, aby přišli; Kara s Mercerem se vrátila do D-02. Slyšela Mercerovo hlášení o ustáleném proudu a že ochrana znovu nevybavila. Na stav čtvrtého bloku se zeptala Rudolfa, výsledek zatím nezná.",
-    "Den 19, event 000090: Rudolf oznámil dokončení čtvrtého bloku a SIGNATURE VALIDATION PENDING. Mercer navrhl ověření podpisu volbou 2 a přesunul se ke kufříku. Kara doufá v odemčení archivu, jde o očekávání, nikoli ověřený důsledek."
+    "Den 19, event 000090: Rudolf oznámil dokončení čtvrtého bloku a SIGNATURE VALIDATION PENDING. Mercer navrhl ověření podpisu volbou 2 a přesunul se ke kufříku. Kara doufá v odemčení archivu, jde o očekávání, nikoli ověřený důsledek.",
+    "Den 19, event 000091: Viděla lokální kontroly přechodu SEED_00A1/G18 PASS, centrální validace nedostupná a aktivní generace stále 17. Slyšela Mercerův návrh zálohy a stagingu. Možnost otevření archivu paměti zatím neověřena."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -63,11 +64,11 @@
     "Zjistit, zda jejich uváznutí bylo úmyslné, nebo následkem nehody; posoudit případné riziko návratu mezi lidi.",
     "Soustředit další pátrání na DS-03 a přístup k archivu paměti, vynechat nepodstatné odbočky a nespouštět konvergenci bez pochopení následků."
   ],
-  "last_question": null,
+  "last_question": "Myslíš, že bychom potom mohli otevřít ten záznam o izolaci tvé paměti?",
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Stojí vedle Rudolfa u konzole v D-02, zná dokončení přenosu a neověřený podpis. Sleduje obrazovku, očekává ověření. Výsledky historie poruch dosud nesdělila.",
+  "current_activity": "Stojí vedle Rudolfa u konzole v D-02, viděla úspěšné lokální ověření přechodového záznamu. Ptá se na možnost otevření záznamu o izolaci paměti.",
   "level": null,
   "xp": null,
   "species": "Human",

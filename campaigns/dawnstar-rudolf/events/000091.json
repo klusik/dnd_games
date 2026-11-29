@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 90,
+  "revision": 91,
+  "day": 19,
+  "type": "transition_record_signature_verified",
+  "player_action": "„Ok!“ a dávám [2]",
+  "dm_response": "Rudolf vybral [2] VERIFY RECORD SIGNATURE. Po několika sekundách konzole DAWN-SECURE-V2 zobrazila RECORD SEED_00A1/G18, TRANSITION GEN 17 → GEN 18, RECORD INTEGRITY PASS, AUTHORITY MATCH PASS, LOCAL TRUST ANCHOR PASS, SIGNATURE VALIDATION PASS, GENERATION SEQUENCE PASS, TRANSITION RECORD VERIFIED, CENTRAL VALIDATION UNAVAILABLE, ACTIVE GENERATION 17. Nabídka [1] EXPORT CURRENT KEY MANIFEST, [2] PREPARE GENERATION UPDATE, ESC RETURN TO MAIN MENU. Kara: „Prošlo to!“ Usmála se a lehce poplácala Rudolfa po rameni. Daniel od kufříku: „Takže máme platný přechodový záznam alespoň vůči místnímu důvěryhodnému klíči. Udělal bych zálohu stávajícího manifestu a připravil aktualizaci. Aktivaci bych provedl až po kontrole.“ Kara se k Rudolfovi naklonila a potichu se zeptala: „Myslíš, že bychom potom mohli otevřít ten záznam o izolaci tvé paměti?“ Lokální výpis hlásí úspěšné ověření podpisu proti uloženému trust anchoru; jeho nezávislá důvěryhodnost a centrální validace nejsou potvrzeny. Ověření záznamu není ověřením živé identity peerů ani úspěšným handshake. Aktualizace nebyla připravena ani aktivována, export neproveden, žádná změna generace, synchronizace nebo konvergence. Daniel zůstává u pracovního stolu, Kara vedle Rudolfa a Δ-47 čeká na pokyn.",
+  "rolls": [],
+  "changes": [
+    "Rudolf spustil ověření podpisu přechodového záznamu SEED_00A1/G18. Lokální konzole hlásí pět kontrol PASS a TRANSITION RECORD VERIFIED; centrální validace nedostupná.",
+    "Nová nabídka umožňuje export aktuálního manifestu nebo přípravu aktualizace. Ani jedna položka zatím nebyla zvolena. Aktivní generace 17 nezměněna.",
+    "Kara viděla výsledek a zeptala se na možnost otevření záznamu o izolaci paměti. Mercer doporučil zálohu a staging před aktivací.",
+    "Rutinní ověření několik sekund, bez hodu, změny poloh, zdraví, inventářů, konfigurace, ruční synchronizace nebo konvergence."
+  ],
+  "sources": [
+    "events/000069.json",
+    "events/000072.json",
+    "events/000089.json",
+    "events/000090.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
