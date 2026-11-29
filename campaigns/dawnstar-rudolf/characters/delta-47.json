@@ -33,7 +33,7 @@
     "Extendable antenna array"
   ],
   "designation": "Δ-47",
-  "current_activity": "Na Rudolfův pokyn připravil servisní rozhraní. Uložena ověřená záloha manifestu gen 17 v chráněné paměti; přesný objem a volná kapacita neznámé. Čeká u konzole na další pokyn.",
+  "current_activity": "Na Rudolfův pokyn se připojil k servisnímu rozhraní a stáhl celý dostupný archiv izolace paměti RDF-ΔK452; kontrola úplnosti dokončena, stojí u konzole. Obsah neanalyzován; předchozí manifest gen 17 a data zachovány.",
   "body": "Čtyřnohý nízký kloubový dron s otočnou hlavicí a vysouvací anténou; pozdější scény jej popisují i jako létající. Režim pohybu lze měnit jen podle doloženého vybavení, přesný pohon neověřen.",
   "original_designation": "SIRIUS MINING SECURITY NODE",
   "authorization": {
@@ -163,5 +163,18 @@
     "compatibility": "PASS",
     "capacity": "SUFFICIENT",
     "inventory_item_id": "ds03-gen17-manifest-backup"
+  },
+  "last_memory_archive_export": {
+    "event": "000097",
+    "archive": "Memory Isolation Archive",
+    "subject": "RDF-ΔK452",
+    "source_node": "DS-Δ2",
+    "storage": "Δ-47",
+    "transfer": "COMPLETE",
+    "export_completeness": "VERIFIED",
+    "exact_size_bytes": null,
+    "content_analyzed": false,
+    "offline_access_tested": false,
+    "inventory_item_id": "ds03-memory-isolation-export"
   }
 }

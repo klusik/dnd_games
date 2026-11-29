@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 96,
+  "revision": 97,
+  "day": 19,
+  "type": "memory_archive_export_and_lodging_offer",
+  "player_action": "„No tak to je paráda. Co jsme tedy vlastně všechno teď získali?“, podívám na Daniela. Ke Kaře: „Jop, vidím to,“ řeknu šeptem, „stáhneme to do drona...“ a pokynu dronovi, aby ty informace (celý archiv) stáhl k sobě. „A vlastně... celý den na nohou, jestli se té jízdě sem dá říkat na nohou. Dá se tu někde složit hlava, vlastně? Rádi bychom,“ podívám se na Karu, jestli souhlasí, „si tu alespoň trošku odpočinuli. Máte tu nějaké zásoby? Jídlo nějaké vezeme z centrální stanice.“",
+  "dm_response": "Rudolf požádal Daniela o vysvětlení výsledku, šeptem se domluvil s Karou na stažení celého archivu do Δ-47 a dal dronu pokyn. Daniel vysvětlil, že byla obnovena zabezpečená komunikace mezi třemi uzly se stejnou generací klíčů a zpřístupnily se některé dříve uzamčené záznamy; spojení mimo planetu neověřeno. Δ-47 využil servisní rozhraní konzole a během přibližně čtyř minut stáhl celý dostupný Memory Isolation Archive subjektu RDF-ΔK452 z DS-Δ2. Přenos 100 %, úplnost exportu ověřena, uloženo v Δ-47, obsah dosud neanalyzován. Kara sledovala přenos a tiše Rudolfovi řekla: „Tak ho konečně máme. Projdeme si ho potom někde v klidu.“ Rudolf sdělil, že jsou na nohou celý den, zeptal se na možnost odpočinku a zásoby, uvedl, že nějaké jídlo vezou z centrální stanice. Daniel: „Jistě. V pravém křídle máme ubikace, sprchy a malou kuchyňku. Dvě volná lůžka vám určitě najdu. Pitnou vodu mám, nějaké trvanlivé potraviny taky. Jen už mi pomalu dochází výběr.“ Kara se zasmála: „Pokud máte funkční sprchu, tak jste mě přesvědčil.“ Daniel: „Teplá voda taky funguje. Vlastně jste první návštěva po pěkně dlouhé době.“ Vstal, vzal diagnostický přístroj a nabídl: „Pojďte, ukážu vám, kde byste mohli přespat.“ Ubikace odpovídají směrovkám a lokálnímu schématu D-05, jejich současný stav, dostupnost lůžek, vody, sprch a potravin jsou zatím Mercerovým sdělením, nikoli přímým pozorováním či inventurou. Hráč dosud neodešel z D-02, nesnědl jídlo, nenapil se ani nezahájil odpočinek. Obsah exportu včetně autorizačního záznamu nebyl zkoumán, export není obnovením paměti nebo spuštěním konvergence. Původní kopie DS-Δ2 na 4B a záloha manifestu gen 17 zachovány; čitelnost exportu bez sítě dosud netestována, velikost a přesná zbývající kapacita dronu neurčeny.",
+  "rolls": [],
+  "changes": [
+    "Daniel objasnil obnovenou tříuzlovou komunikaci, klíče a přístup k archivům; vnější uplink zůstává neověřen.",
+    "Na výslovný pokyn hráče Δ-47 stáhl úplný dostupný Memory Isolation Archive RDF-ΔK452, ověřil úplnost exportu. Nová kopie evidována v datovém inventáři a sheetu dronu, dřívější zálohy zachovány.",
+    "Kara souhlasí s pozdější analýzou archivu v klidu a má zájem o odpočinek a sprchu. Daniel nabídl dvě lůžka v personálním zázemí, pitnou vodu a potraviny, uvedl funkční teplou vodu. Nabídl doprovod; zásoby a stav zázemí zatím neověřeny.",
+    "Přibližně +4 minuty stahování a krátký rozhovor, bez hodu. Nikdo neodešel z D-02; Daniel vstal u vedlejší konzole. Žádný odpočinek, potvrzená spotřeba, změna aktivních klíčů, analýza obsahu, konvergence ani obnova vzpomínek."
+  ],
+  "sources": [
+    "events/000048.json",
+    "events/000093.json",
+    "events/000095.json",
+    "events/000096.json",
+    "world/expedition-ds03.json",
+    "characters/delta-47.json",
+    "characters/kara.json",
+    "inventories/data.json",
+    "inventories/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

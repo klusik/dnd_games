@@ -58,7 +58,8 @@
     "Den 19, event 000093: Δ-47 je použitelný pro zálohu manifestu gen 17; kontrolní součet kopie ověřen. Gen 18 připravena, aktivní stále 17, náhled hlásí dostupný lokální rollback. Aktivace vyžaduje R-CLASS biometrii; Daniel tvrdí, že oprávnění nemá. Rudolf zatím neprovedl biometrické potvrzení.",
     "Den 19, event 000094: Rudolf Danielovi sdělil, že neví, odkud má R-class, a usuzuje na dřívější vysoká oprávnění. Oba chtějí objasnit minulost; Kara požádala o otevřenost. Mercer se ptá na vzpomínky na vedení projektu. Gen 18 stále neaktivována.",
     "Den 19, event 000095: Rudolf sdělil Mercerovi, že jej ani jiné osoby z doby před havárií osobně nepoznává a zná jen jména z registrů; vyjádřil mu důvěru. Mercer si Rudolfa nevybavuje, uvedl Wardovou jako vedoucí stanice a navrhl později hledat její služební záznamy. Kara navrhla společnou rekapitulaci znalostí po dokončení práce, Mercer souhlasil.",
-    "Den 19, event 000096: Rudolf autorizoval aktivaci gen 18. Viděla COMMS_SYNC COMPLETE, peer authentication VERIFIED, Memory Isolation Archive ACCESS AVAILABLE, Convergence NOT INITIATED; pozornost Rudolfa obrátila na dostupnost archivu. Jeho obsah zatím nečetla. Všichni souhlasí s pozdějším společným rozhovorem."
+    "Den 19, event 000096: Rudolf autorizoval aktivaci gen 18. Viděla COMMS_SYNC COMPLETE, peer authentication VERIFIED, Memory Isolation Archive ACCESS AVAILABLE, Convergence NOT INITIATED; pozornost Rudolfa obrátila na dostupnost archivu. Jeho obsah zatím nečetla. Všichni souhlasí s pozdějším společným rozhovorem.",
+    "Den 19, event 000097: Δ-47 stáhl celý dostupný archiv izolace paměti RDF-ΔK452, úplnost exportu ověřena, obsah zatím neanalyzován. Daniel nabízí dvě lůžka v pravém křídle, teplou sprchu, pitnou vodu, trvanlivé potraviny a doprovod. Kara souhlasí s odpočinkem, nic zatím nespotřebováno."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -73,7 +74,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Vstala a stojí vedle Rudolfa u hlavní konzole D-02. Viděla úspěšné dokončení COMMS_SYNC a dostupnost archivu izolace paměti, ukázala Rudolfovi na výpis. Archiv zatím neotevřen. Společný rozhovor všemi odsouhlasen, nezahájen.",
+  "current_activity": "U hlavní konzole s Rudolfem a Δ-47, sledovala dokončení exportu archivu. Navrhuje analýzu později v klidu, souhlasí s možností odpočinku v personálním zázemí; dosud neodešla z D-02.",
   "level": null,
   "xp": null,
   "species": "Human",

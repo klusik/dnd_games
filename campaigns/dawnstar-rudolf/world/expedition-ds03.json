@@ -1085,76 +1085,44 @@
         ],
         "session": "UNLOCKED",
         "authority": "LOCAL",
-        "prompt": "OPEN MEMORY ISOLATION ARCHIVE",
-        "view": "COMMS_SYNC RESULT",
+        "prompt": "EXPORT COMPLETE",
+        "view": "MEMORY ARCHIVE EXPORT RESULT",
         "biometric_match": "CONFIRMED",
         "subject": "RDF-ΔK452",
         "classification": "R-CLASS",
         "diagnostic_access": "GRANTED",
         "control_operations": "SUBJECT TO ADDITIONAL AUTHORIZATION",
-        "activation_result": {
-          "event": "000096",
+        "archive_export": {
+          "event": "000097",
           "terminal": "COMMS CONTROL-01",
-          "protocol": "DAWN-SECURE-V2",
-          "view": "COMMS_SYNC RESULT",
-          "reference": "SEED_00A1/G18",
-          "activation": {
-            "credential_presented": true,
-            "required_class": "R-CLASS",
-            "result": "AUTHORIZED",
-            "active_generation": 18,
-            "previous_generation": 17,
-            "rollback_performed": false,
-            "backup_preserved": true
-          },
-          "topology": "TRIPLE-NODE",
-          "nodes": [
-            {
-              "id": "DS-01",
-              "role": "CONFIGURED PEER",
-              "generation": 18,
-              "authentication": "VERIFIED",
-              "response": "RECEIVED"
-            },
-            {
-              "id": "DS-03",
-              "role": "LOCAL NODE",
-              "generation": 18,
-              "authentication": "LOCAL"
-            },
-            {
-              "id": "DS-Δ2",
-              "role": "CONFIGURED PEER",
-              "generation": 18,
-              "authentication": "VERIFIED",
-              "response": "RECEIVED"
-            }
-          ],
-          "comms_sync": "COMPLETE",
-          "peer_authentication": "VERIFIED",
-          "archive": {
-            "name": "Memory Isolation Archive",
-            "subject": "RDF-ΔK452",
-            "access": "AVAILABLE",
-            "link_available": true,
-            "opened": false,
-            "contents_read": false
-          },
-          "convergence": "NOT INITIATED",
+          "archive": "Memory Isolation Archive",
+          "subject": "RDF-ΔK452",
+          "source_node": "DS-Δ2",
+          "destination": "Δ-47",
+          "scope": "Celý dostupný archiv izolace paměti tohoto subjektu",
+          "transfer": "COMPLETE",
+          "progress_percent": 100,
+          "export_completeness": "VERIFIED",
+          "exact_size_bytes": null,
+          "content_analyzed": false,
+          "authorization_record_read": false,
+          "offline_access_tested": false,
+          "existing_data_deleted": false,
+          "prior_backups_preserved": true,
+          "active_configuration_changed": false,
+          "convergence_started": false,
           "memory_restoration_started": false,
-          "central_validation_retested": false,
-          "external_uplink_retested": false,
-          "active_configuration_changed": true,
-          "certainty": "Pozorované přijetí biometrie a systémový výsledek gen 18 a lokální tříuzlové autentizace; centrální validace a vnější uplink nebyly znovu testovány. Samotný archiv a jeho obsah nebyly ještě otevřeny."
+          "elapsed_minutes_approx": 4,
+          "certainty": "Pozorovaný úspěšný export do dronu a kontrola úplnosti; obsah ani offline čitelnost dosud neověřeny."
         }
       },
       "observed_by": "rudolf",
       "input_used": true,
       "authentication_attempted": true,
       "selected_function": {
-        "name": "ACTIVATE GENERATION UPDATE / COMMS_SYNC",
-        "event": "000096",
-        "selected_by": "Rudolf authorization; Daniel Mercer performed peer authentication"
+        "name": "MEMORY ISOLATION ARCHIVE EXPORT",
+        "event": "000097",
+        "selected_by": "Δ-47 on Rudolf instruction"
       },
       "configuration_changed": true,
       "certainty": "Kara vizuálně přečetla obrazovku a sdělila Rudolfovi podstatné údaje. SERVICE INTERFACE CONNECTED a fyzické propojení kufříku mohou souviset, ale identita zařízení, datový tok, funkčnost antén a příčina neúplné synchronizace dosud neověřeny.",
@@ -1565,14 +1533,13 @@
         "certainty": "Kara přečetla lokální diagnostiku a slovně sdělila Rudolfovi, že přijímač větších datových přenosů a úložiště jsou napájeny ze stejné odpojené distribuční větve a rozvaděč se nachází v technické sekci. Jde o výpis systému; fyzický stav, příčina odpojení, průchodnost technické sekce, bezpečnost a možnost obnovení napájení nejsou ověřeny. Žádné ovládání napájení."
       },
       "last_attended": {
-        "event": "000096",
+        "event": "000097",
         "status": "ATTENDED",
         "observed_by": "rudolf",
-        "view": "COMMS_SYNC RESULT",
+        "view": "MEMORY ARCHIVE EXPORT RESULT",
         "session": "UNLOCKED",
-        "configuration_changed": true,
-        "active_configuration_changed": true,
-        "certainty": "Aktivace a autentizace dokončeny, odkaz na archiv dosud neotevřen."
+        "configuration_changed": false,
+        "certainty": "Export dokončen; obsah archivu nečten."
       },
       "power_restoration_report": {
         "event": "000087",
@@ -1815,6 +1782,29 @@
         "external_uplink_retested": false,
         "active_configuration_changed": true,
         "certainty": "Pozorované přijetí biometrie a systémový výsledek gen 18 a lokální tříuzlové autentizace; centrální validace a vnější uplink nebyly znovu testovány. Samotný archiv a jeho obsah nebyly ještě otevřeny."
+      },
+      "memory_archive_export": {
+        "event": "000097",
+        "terminal": "COMMS CONTROL-01",
+        "archive": "Memory Isolation Archive",
+        "subject": "RDF-ΔK452",
+        "source_node": "DS-Δ2",
+        "destination": "Δ-47",
+        "scope": "Celý dostupný archiv izolace paměti tohoto subjektu",
+        "transfer": "COMPLETE",
+        "progress_percent": 100,
+        "export_completeness": "VERIFIED",
+        "exact_size_bytes": null,
+        "content_analyzed": false,
+        "authorization_record_read": false,
+        "offline_access_tested": false,
+        "existing_data_deleted": false,
+        "prior_backups_preserved": true,
+        "active_configuration_changed": false,
+        "convergence_started": false,
+        "memory_restoration_started": false,
+        "elapsed_minutes_approx": 4,
+        "certainty": "Pozorovaný úspěšný export do dronu a kontrola úplnosti; obsah ani offline čitelnost dosud neověřeny."
       }
     },
     "drone_arrival": {
@@ -1906,7 +1896,8 @@
         "player_accepted": true,
         "started": false,
         "personnel_lead": "Služební záznamy Dr. Heleny Wardové; dostupnost neověřena"
-      }
+      },
+      "archive_export_event": "000097"
     },
     "update_authorization": {
       "event": "000093",
@@ -1923,6 +1914,29 @@
         "activation_credential_presented": false
       },
       "activation_event": "000096"
+    },
+    "lodging_offer": {
+      "event": "000097",
+      "offered_by": "Daniel Mercer",
+      "location": "Pravé křídlo / D-05 PERSONNEL FACILITIES",
+      "beds_offered": 2,
+      "facilities_reported": [
+        "ubikace",
+        "sprchy",
+        "malá kuchyňka",
+        "funkční teplá voda"
+      ],
+      "supplies_reported": [
+        "pitná voda",
+        "trvanlivé potraviny"
+      ],
+      "exact_supplies": null,
+      "kara_agrees_to_rest": true,
+      "guide_offered": true,
+      "player_followed": false,
+      "rest_started": false,
+      "consumption_confirmed": false,
+      "certainty": "Mercerova nabídka a popis; stav zařízení, počet volných lůžek a množství zásob dosud osobně neověřeny."
     }
   },
   "engineering_approach": {
@@ -1979,7 +1993,7 @@
         "appearance": "Muž v tmavém pracovním skafandru, průhledné hledí, krátké prošedivělé vlasy a strniště",
         "held_object": "V pravé ruce předmět podobný diagnostickému přístroji, funkce neověřena",
         "initial_position": "U vnitřní strany rámu D-04, levá ruka opřená o rám",
-        "current_position": "Uvnitř COMMUNICATIONS CONTROL D-02 sedí u vedlejší konzole",
+        "current_position": "Uvnitř COMMUNICATIONS CONTROL D-02 stojí u vedlejší konzole s diagnostickým přístrojem",
         "identity": {
           "claimed_name": "Daniel Mercer",
           "claimed_role": "Maintenance Technician",
@@ -1999,10 +2013,11 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000096",
-          "mercer_response": "Autorizace prošla. Generace osmnáct je aktivní. DS-01 odpovídá. Podpis sedí. Tak komunikační část máme hotovou. Mimochodem, jak dlouho už jste dneska na nohou? Já bych si docela rád dal něco k pití.",
-          "question": "Jak dlouho už jste dneska na nohou?",
-          "certainty": "Pozorovaná práce a výpověď Mercera. Autentizaci uzlů potvrzuje místní výpis; není ověřen centrální uplink."
+          "event": "000097",
+          "player_question": "Co jsme získali? Je kde odpočívat a jsou tu zásoby?",
+          "mercer_response": "Tříuzlová zabezpečená komunikace obnovena, přístup k dříve uzamčeným záznamům, spojení mimo planetu neověřeno. Ubikace, sprchy, kuchyňka, dvě volná lůžka, pitná voda, trvanlivé potraviny. Nabízí doprovod.",
+          "question": null,
+          "certainty": "Technický výsledek odpovídá konzoli; ubytování a zásoby zatím pouze vlastní sdělení Mercera."
         }
       },
       "visible_equipment": {
@@ -2197,21 +2212,21 @@
       }
     },
     "positions": {
-      "event": "000096",
+      "event": "000097",
       "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
       "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 u Rudolfa u hlavní konzole",
-      "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 u konzole, servisní rozhraní připraveno",
-      "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 sedí u vedlejší konzole"
+      "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 u servisního rozhraní konzole po exportu",
+      "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 stojí u vedlejší konzole, nabízí doprovod do D-05"
     },
     "certainty": "Kara vstoupila do D-04, Rudolf a Δ-47 se vrátili do D-02; rozvod zatím nezapnut, čeká na potvrzení.",
     "monitoring_split": {
       "event": "000086",
       "positions": {
-        "event": "000096",
+        "event": "000097",
         "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
         "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 u Rudolfa u hlavní konzole",
-        "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 u konzole, servisní rozhraní připraveno",
-        "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 sedí u vedlejší konzole"
+        "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 u servisního rozhraní konzole po exportu",
+        "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 stojí u vedlejší konzole, nabízí doprovod do D-05"
       },
       "route": [
         "D-04",
@@ -2230,7 +2245,7 @@
         "last_message": "Jo, za chvilku jsme tam."
       },
       "fault_history_review_result": null,
-      "last_update_event": "000096",
+      "last_update_event": "000097",
       "post_restoration_coordination": {
         "event": "000088",
         "reported_by": "Rudolf",
