@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 94,
+  "revision": 95,
+  "day": 19,
+  "type": "mercer_trust_and_personnel_discussion",
+  "player_action": "k Danieli: „Popravdě, nikdoho neznám. Znám jména z registrů, která jsem viděl, včetně toho vašeho, ale nemám tušení, kdo jste, resp. dokud jsem vás neviděl. Teď sice vím, kdo jste, ale pořád netuším, jestli jsme se znali či nikoliv, budu vám ale věřit.“",
+  "dm_response": "Rudolf řekl Danielovi, že nikoho osobně nezná, pouze jména z registrů včetně jeho; neví, zda se znali před havárií, ale vyjádřil mu důvěru. Daniel přikývl: „Já si vás taky nevybavuju. Ale jestli jste pracoval ve výzkumu, klidně jsme se mohli celou dobu míjet. Já dostával servisní požadavky, většinou ani nevím, kdo je původně zadával.“ Opřel se rukou o okraj konzole: „Tuhle stanici vedla doktorka Helena Wardová. Jestli jste procházel personální registr, nejspíš jste narazil i na její jméno. Mohli bychom se později podívat do jejích služebních záznamů. Třeba s vámi někdy jednala.“ Kara si přisunula židli a posadila se: „Danieli, až tohle dokončíme, měli bychom si všichni tři pořádně sednout a říct si, co vlastně o celé situaci víme. Vy jste tu přece taky nějakou dobu odříznutý od ostatních.“ Daniel: „To bych docela uvítal.“ Wardová jako vedoucí odpovídá dříve přečtenému lokálnímu registru, Mercerovy vzpomínky na práci jsou jeho vlastní tvrzení. Dostupnost služebních záznamů a dřívější vztahy neověřeny. Hráč zatím nepřiložil dlaň; čtečka stále čeká na potvrzení aktivace, aktivní gen 17, staging 18. Žádná nová technická operace, konvergence ani změna inventáře.",
+  "rolls": [],
+  "changes": [
+    "Rudolf sdělil Danielovi, že zná jména z registrů, nevybavuje si osobní známost a vyjádřil důvěru.",
+    "Mercer uvedl, že si Rudolfa nevybavuje, pracoval se servisními požadavky a vedoucí stanice byla Dr. Helena Wardová (shoda s lokálním registrem). Navrhl později prověřit její služební záznamy; dostupnost neověřena.",
+    "Kara si přisunula židli a posadila se, navrhla po dokončení práce společné sdílení znalostí. Mercer nabídku přijal; rozhovor dosud nezačal.",
+    "Bez biometrického potvrzení, aktivace, hodu, změny zdraví, inventáře, synchronizace nebo konvergence. Krátký rozhovor, přesný čas neurčen."
+  ],
+  "sources": [
+    "events/000053.json",
+    "events/000054.json",
+    "events/000078.json",
+    "events/000094.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

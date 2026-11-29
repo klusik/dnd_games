@@ -1835,7 +1835,15 @@
           "activation_awaiting_biometric": true
         }
       },
-      "kara_question_answered": true
+      "kara_question_answered": true,
+      "proposed_later_debrief": {
+        "event": "000095",
+        "proposed_by": "Kara",
+        "mercer_accepted": true,
+        "player_accepted": null,
+        "started": false,
+        "personnel_lead": "Služební záznamy Dr. Heleny Wardové; dostupnost neověřena"
+      }
     },
     "update_authorization": {
       "event": "000093",
@@ -1847,10 +1855,9 @@
       "knowledge_basis": "Mercer ví o provedení SEED_REBOOT a pozoroval odemčenou konzoli a diagnostiku; rozsah oprávnění nezná.",
       "certainty": "Požadavek konzole a Mercerovo vlastní tvrzení; skutečná oprávnění neověřena.",
       "last_discussion": {
-        "event": "000094",
-        "player_intent": "Objasnit minulost i přes riziko nepříjemných zjištění.",
-        "activation_credential_presented": false,
-        "mercer_question": "Vybavujete si někoho z lidí, kteří tady pracovali, třeba z vedení projektu?"
+        "event": "000095",
+        "player_intent": "Vyjádřil důvěru Mercerovi; nevybavuje si osobní známost.",
+        "activation_credential_presented": false
       }
     }
   },
@@ -1928,11 +1935,11 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000094",
-          "player_statement": "R-class znám, původ nevím; nejspíš jsem tu měl vysoká oprávnění. Chceme přijít na kloub minulosti.",
-          "mercer_response": "Počkejte, vy si opravdu nepamatujete, jakou funkci jste tady zastával? Máte přístup k systémům, ke kterým se já jako technik nedostanu, a přitom nevíte proč? Zajímavé. A vybavujete si vůbec někoho z lidí, kteří tady pracovali? Třeba někoho z vedení projektu?",
-          "question": "Vybavujete si někoho z lidí, kteří tady pracovali, třeba z vedení projektu?",
-          "certainty": "Mercer zná Rudolfovo sdělení o R-class a předchozí činnosti; rozsah skutečných oprávnění k aktivaci, jeho vlastní minulost a historie implantátu dosud neověřeny."
+          "event": "000095",
+          "player_statement": "Nikoho osobně neznám, znám jména z registrů včetně vašeho; nevím, zda jsme se znali, ale budu vám věřit.",
+          "mercer_response": "Já si vás taky nevybavuju. Pokud jste pracoval ve výzkumu, mohli jsme se míjet. Dostával jsem servisní požadavky, většinou neznám jejich původní zadavatele. Tuhle stanici vedla Dr. Helena Wardová. Později můžeme zkusit její služební záznamy.",
+          "question": null,
+          "certainty": "Mercerova vlastní výpověď; jméno a funkce Wardové odpovídají lokálnímu registru. Dostupnost záznamů, skutečné dřívější známosti a jeho identita nadále neověřeny."
         }
       },
       "visible_equipment": {
