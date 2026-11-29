@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 77,
+  "revision": 78,
+  "day": 19,
+  "type": "engineering_threshold_self_identification",
+  "player_action": "„Popravdě, je to trošku složitější. My,“ podíváš se na Karu, „jsme zde ztroskotali. Ale nejspíš už jsme tu byli, jen... si to moc nevybavujeme.“",
+  "dm_response": "Rudolf sdělil neznámému muži, že s Karou zde ztroskotali, pravděpodobně tu již byli, ale moc si to nevybavují. Žádná jména, délka pobytu, podrobnosti amnézie, implantátu, archivu, lodi nebo záměrů mu zatím nebyly sděleny. Muž překvapeně povytáhl obočí. „Ztroskotali? Tady na planetě?“ Kara přikývla. Muž spustil ruku s diagnostickým přístrojem podél těla a pozorněji si oba prohlédl. „Daniel Mercer, technik údržby. Vás dva si tedy nevybavuju, ale já většinou pracuju tady nebo venku u antén. S lidmi z výzkumu jsem moc do styku nepřicházel.“ Odkašlal si. „Promiňte, já už nějakou dobu doufám, že sem někdo přiletí. Na centrálu se nemůžu dovolat.“ Podíval se střídavě na Rudolfa a Karu. „Jak dlouho už jste na téhle planetě?“ Vlastní představení odpovídá dřívějšímu profilu P-004, nezávislé ověření identity ani ostatních tvrzení dosud neproběhlo. Nikdo ze skupiny nevstoupil.",
+  "rolls": [],
+  "changes": [
+    "Rudolf sdělil muži omezené informace o ztroskotání a nejasných vzpomínkách na předchozí pobyt. Kara přikývla.",
+    "Muž se představil jako Daniel Mercer, technik údržby; uloženo jeho vlastní tvrzení a otázka na délku pobytu, nikoli potvrzená totožnost, role nebo motivace. Vazba na AUTH-019 a kufřík neověřena.",
+    "Rutinní rozhovor bez hodu. Žádný vstup ani rozhodnutí za hráče, změna poloh skupiny, zdraví, inventáře, konfigurace, napájení, klíčů, synchronizace či konvergence."
+  ],
+  "sources": [
+    "events/000054.json",
+    "events/000076.json",
+    "events/000077.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

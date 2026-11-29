@@ -1583,7 +1583,14 @@
       "reply": "Kdo jste?",
       "voice_description": "Tlumený, zní mužsky, zevnitř místnosti",
       "speaker_visible": true,
-      "speaker_identity": null,
+      "speaker_identity": {
+        "claimed_name": "Daniel Mercer",
+        "claimed_role": "Maintenance Technician",
+        "source": "SELF_IDENTIFICATION",
+        "event": "000078",
+        "matches_local_profile": "P-004",
+        "verified": false
+      },
       "contact": {
         "event": "000077",
         "player_greeting": "Dobrý den, můžeme vstoupit? Nejsme nepřátelé.",
@@ -1592,7 +1599,14 @@
         "held_object": "V pravé ruce předmět podobný diagnostickému přístroji, funkce neověřena",
         "initial_position": "U vnitřní strany rámu D-04, levá ruka opřená o rám",
         "current_position": "Ustoupil trochu na vnitřní stranu dveří",
-        "identity": null,
+        "identity": {
+          "claimed_name": "Daniel Mercer",
+          "claimed_role": "Maintenance Technician",
+          "source": "SELF_IDENTIFICATION",
+          "event": "000078",
+          "matches_local_profile": "P-004",
+          "verified": false
+        },
         "possible_identity": {
           "name": "Daniel Mercer",
           "basis": "Vizuální podobnost s profilem z recepce, pouze Rudolf profil četl",
@@ -1600,9 +1614,25 @@
         },
         "entry_permission": "VERBAL; CONDITIONAL WEAPONS LOWERED",
         "reply": "Dobře, pojďte dál. Ale držte prosím zbraně dole.",
-        "question": "Vy jste od Siriusu? Poslali vás kvůli té poruše?",
+        "question": "Jak dlouho už jste na téhle planetě?",
         "group_entered": false,
-        "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje."
+        "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
+        "latest_exchange": {
+          "event": "000078",
+          "rudolf_disclosure": "Rudolf sdělil neznámému muži, že s Karou zde ztroskotali, pravděpodobně tu již byli, ale moc si to nevybavují. Žádná jména, délka pobytu, podrobnosti amnézie, implantátu, archivu, lodi nebo záměrů mu zatím nebyly sděleny.",
+          "claimed_name": "Daniel Mercer",
+          "claimed_role": "technik údržby",
+          "claims": [
+            "Rudolfa ani Karu si nevybavuje",
+            "Pracuje převážně v technické sekci nebo u antén",
+            "S výzkumníky moc nepřicházel do styku",
+            "Nějakou dobu doufá v přílet někoho",
+            "Nemůže se dovolat na centrálu"
+          ],
+          "observed_action": "Spustil ruku s přístrojem podél těla, prohlédl si oba, odkašlal si.",
+          "question": "Jak dlouho už jste na téhle planetě?",
+          "certainty": "Vlastní tvrzení mluvčího, odpovídající jméno a role v lokální cache neprokazují totožnost ani pravdivost ostatních tvrzení. Vazba na AUTH-019 a kufřík není potvrzena."
+        }
       }
     },
     "positions": {
@@ -1611,6 +1641,6 @@
       "kara": "Pravá chodba DS-03, u D-04 ENGINEERING & MAINTENANCE, před Rudolfem, hlaveň sklopená",
       "drone": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, se skupinou"
     },
-    "certainty": "Pozorování před D-04, vizuální kontakt s neidentifikovaným mužem a podmíněné slovní pozvání. Nikdo ze skupiny dosud nevstoupil; identita, zámek, další osoby, vnitřní dispozice, rozvaděč a rizika neověřeny."
+    "certainty": "Pozorování před D-04; muž se ústně identifikoval jako Daniel Mercer, technik údržby, odpovídá profilu P-004 bez nezávislé identifikace. Nikdo ze skupiny nevstoupil. Výzbroj, další osoby, vnitřní dispozice a rozvaděč neověřeny."
   }
 }
