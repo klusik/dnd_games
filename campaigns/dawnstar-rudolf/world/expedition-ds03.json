@@ -1694,6 +1694,26 @@
       "console_view": "POWER DISTRIBUTION",
       "console_session": "UNLOCKED",
       "no_new_visible_incident": true
+    },
+    "transfer_report_exchange": {
+      "event": "000090",
+      "reported_by": "Rudolf",
+      "received_by": [
+        "Kara",
+        "Daniel Mercer"
+      ],
+      "block_04": "OK",
+      "signature_validation": "PENDING",
+      "mercer_proposal": "VERIFY RECORD SIGNATURE",
+      "verification_started": false,
+      "case_check": {
+        "operator": "Daniel Mercer",
+        "action": "Zkontroloval připojení u pracovního stolu",
+        "cable_disconnected": false,
+        "case_opened": false,
+        "result_reported": null
+      },
+      "certainty": "Rudolf sdělil výsledek, Mercer četl výpis; žádná další volba ani změna konfigurace pozorována."
     }
   },
   "engineering_approach": {
@@ -1750,7 +1770,7 @@
         "appearance": "Muž v tmavém pracovním skafandru, průhledné hledí, krátké prošedivělé vlasy a strniště",
         "held_object": "V pravé ruce předmět podobný diagnostickému přístroji, funkce neověřena",
         "initial_position": "U vnitřní strany rámu D-04, levá ruka opřená o rám",
-        "current_position": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem a Karou",
+        "current_position": "Uvnitř COMMUNICATIONS CONTROL D-02 u pracovního stolu s kufříkem",
         "identity": {
           "claimed_name": "Daniel Mercer",
           "claimed_role": "Maintenance Technician",
@@ -1770,11 +1790,11 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000085",
-          "player_question": "Co teď?",
-          "mercer_response": "Mercer: „Teď namontuju náhradní modul a zkontroluju, jestli ochrana funguje správně. Pak můžeme zkusit obnovit napájení.“ Během několika minut dokončil výměnu a vestavěný test proběhl bez chyby. Hlavní větev nezapnul. „Rudolfe, potřeboval bych vás teď v komunikačním středisku. Až obnovím napájení, řeknete mi, jestli se rozběhne příjem dat a jestli konzole zase vidí úložiště.“ Kara: „Já můžu zůstat tady s Danielem a podívat se na tu historii poruch. Budeme na komunikátorech. Vezmi si Δ-47, kdybys potřeboval něco řešit u konzole.“",
+          "event": "000090",
+          "player_statement": "Vše zelené kromě SIGNATURE VALIDATION PENDING, čtvrtý blok OK.",
+          "mercer_response": "Výborně. Zkuste tu dvojku, VERIFY RECORD SIGNATURE. Tím se ještě žádné klíče nevymění.",
           "question": null,
-          "certainty": "Náhrada namontována a vestavěný test dle Mercera prošel; celý rozvod a služby pod zátěží neověřeny. Izolovaný test 000084 je historický záznam."
+          "certainty": "Mercer doporučil ověření podpisu, jeho tvrzení o účinku volby dosud nepotvrzeno provedením."
         }
       },
       "visible_equipment": {
@@ -1969,21 +1989,21 @@
       }
     },
     "positions": {
-      "event": "000089",
+      "event": "000090",
       "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
-      "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem a Mercerem",
+      "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 vedle Rudolfa u konzole",
       "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem",
-      "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02"
+      "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 u pracovního stolu s kufříkem"
     },
     "certainty": "Kara vstoupila do D-04, Rudolf a Δ-47 se vrátili do D-02; rozvod zatím nezapnut, čeká na potvrzení.",
     "monitoring_split": {
       "event": "000086",
       "positions": {
-        "event": "000089",
+        "event": "000090",
         "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
-        "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem a Mercerem",
+        "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 vedle Rudolfa u konzole",
         "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem",
-        "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02"
+        "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 u pracovního stolu s kufříkem"
       },
       "route": [
         "D-04",
@@ -2002,7 +2022,7 @@
         "last_message": "Jo, za chvilku jsme tam."
       },
       "fault_history_review_result": null,
-      "last_update_event": "000089",
+      "last_update_event": "000090",
       "post_restoration_coordination": {
         "event": "000088",
         "reported_by": "Rudolf",

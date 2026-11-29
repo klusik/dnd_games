@@ -51,7 +51,8 @@
     "Den 19, event 000086: Rudolf schválil rozdělení a odešel s Δ-47 do D-02. Kara vstoupila za Mercerem do D-04, ohlásila jeho připravenost a požádala Rudolfa o potvrzení. Zpětný příjem dosud neověřen, větev nezapnuta.",
     "Den 19, event 000087: Rudolf potvrdil připravenost a Mercer zapnul větev, oznámil shodu obou proudových čidel a že ochrana drží. Kara se zeptala na výpis komunikační konzole; Rudolf jí zatím jeho obsah nesdělil.",
     "Den 19, event 000088: Rudolf ohlásil obě služby ONLINE, ochranu NORMAL, větev ENERGIZED a relaci UNLOCKED. Kara navrhla kontrolu bloku 04 v COMMUNICATION LOG, Mercer doporučil před použitím kompletního záznamu ověřit podpis. Přenos a skutečná dostupnost obsahu zatím neověřeny.",
-    "Den 19, event 000089: Rudolf požádal, aby přišli; Kara s Mercerem se vrátila do D-02. Slyšela Mercerovo hlášení o ustáleném proudu a že ochrana znovu nevybavila. Na stav čtvrtého bloku se zeptala Rudolfa, výsledek zatím nezná."
+    "Den 19, event 000089: Rudolf požádal, aby přišli; Kara s Mercerem se vrátila do D-02. Slyšela Mercerovo hlášení o ustáleném proudu a že ochrana znovu nevybavila. Na stav čtvrtého bloku se zeptala Rudolfa, výsledek zatím nezná.",
+    "Den 19, event 000090: Rudolf oznámil dokončení čtvrtého bloku a SIGNATURE VALIDATION PENDING. Mercer navrhl ověření podpisu volbou 2 a přesunul se ke kufříku. Kara doufá v odemčení archivu, jde o očekávání, nikoli ověřený důsledek."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -62,11 +63,11 @@
     "Zjistit, zda jejich uváznutí bylo úmyslné, nebo následkem nehody; posoudit případné riziko návratu mezi lidi.",
     "Soustředit další pátrání na DS-03 a přístup k archivu paměti, vynechat nepodstatné odbočky a nespouštět konvergenci bez pochopení následků."
   ],
-  "last_question": "Tak co, máme ten čtvrtý blok?",
+  "last_question": null,
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Po krátkém monitoringu napájecí větve přišla s Mercerem po známé trase do D-02. Čeká na Rudolfovo sdělení výsledku přenosu čtvrtého bloku; nový výpis dosud nečetla. Výsledky historie poruch zatím nesdělila.",
+  "current_activity": "Stojí vedle Rudolfa u konzole v D-02, zná dokončení přenosu a neověřený podpis. Sleduje obrazovku, očekává ověření. Výsledky historie poruch dosud nesdělila.",
   "level": null,
   "xp": null,
   "species": "Human",

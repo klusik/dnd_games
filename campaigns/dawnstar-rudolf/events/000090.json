@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 89,
+  "revision": 90,
+  "day": 19,
+  "type": "completed_transfer_report_to_companions",
+  "player_action": "„Vypadá to všechno zeleně, až na 'signature validation', kde se čeká. Ale čtvrtý blok je OK!“",
+  "dm_response": "Rudolf sdělil Kaře a Mercerovi, že čtvrtý blok je OK a ověření podpisu zůstává PENDING. Kara se spokojeně usmála a poděkovala Danielovi: „Tak přece jen jsme se někam dostali. Díky, Danieli.“ Daniel přistoupil ke konzoli, přečetl výpis a přikývl: „Výborně. Zkuste tu dvojku, VERIFY RECORD SIGNATURE. Tím se ještě žádné klíče nevymění.“ Přesunul se k pracovnímu stolu se svým kufříkem a zkontroloval připojení, aniž odpojil kabel. Kara: „Jestli ověření projde, mohli bychom konečně odemknout ten archiv. Docela mě zajímá, co se v něm tak pečlivě snažili zabezpečit.“ Zůstala vedle Rudolfa a sleduje obrazovku. Mercerův výrok o funkci ověření je jeho odborné tvrzení, Kařino očekávání je hypotéza, nikoli záruka odemčení. Hráč dosud nevybral žádnou další položku; podpis PENDING, lokální generace 17. Kufřík zavřený a připojený, bez odpojení nebo doložené změny provozu. Δ-47 bez nového pokynu.",
+  "rolls": [],
+  "changes": [
+    "Rudolf sdělil výsledek přenosu Kaře a Mercerovi; oba znají dokončení čtvrtého bloku a stav PENDING.",
+    "Mercer přečetl výpis, doporučil ověřit podpis přes položku 2 a přešel k pracovnímu stolu zkontrolovat připojení kufříku; kabel neodpojil.",
+    "Kara zůstává u Rudolfa, vyjádřila naději na odemčení archivu. Žádné ověření podpisu, změna klíčů, synchronizace, konvergence ani nový pokyn dronu.",
+    "Krátký rozhovor a pohyb v místnosti, přesný čas neurčen; bez hodu, změny zdraví či inventáře."
+  ],
+  "sources": [
+    "events/000072.json",
+    "events/000088.json",
+    "events/000089.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
