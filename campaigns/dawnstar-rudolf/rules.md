@@ -15,3 +15,6 @@ Platí layout_version 2. Odkazy v state.json jsou relativní ke kampani, všechn
 - Pro nespecializovaný atributový, záchranný nebo útočný hod používej relevantní modifikátor, pokud není doložen celkový skill. Pro střelbu výchozí DEX, pro nůž STR nebo DEX podle použití; damage podle výstroje, bez automatického dalšího bonusu. Iniciativa DEX, není-li doloženo jinak.
 - HP a AC Rudolfa, číselné hodnoty Kary a drona, munice a výchozí bojové postupy mají výslovně označený prospektivní původ v audit.md a modulech. Jde o dočasnou hratelnou baseline, nikoliv o obnovené historické měření. Nezaváděj další nezdůvodněné statistiky pro archivní osoby. GAMMA-six bez samostatného těla nemá HP ani AC.
 
+## Vypravěčský styl
+
+Pro dramaturgii a tempo kampaně platí `dm-style.md` načtený ze stejného SHA. Tento dokument nemění domácí herní mechaniku, skryté DC, kontrolu hráče nad vlastní postavou ani autoritu savegamu.

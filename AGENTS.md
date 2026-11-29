@@ -15,3 +15,7 @@ Neznámé údaje ukládej jako null nebo explicitně neověřené. Rozpor zaznam
 Při uložení drž záznam původní akce, výsledek, změny a nový stav. Potvrď uložení jen po úspěšném zápisu a ověření nové hlavy větve. Při selhání označ checkpoint jako neuložený a nabídni přenositelný JSON. Při souběžné změně načti stav znovu a neslučuj odlišné tahy automaticky.
 
 Pro modulární kampaně s layout_version 2 je state.json manifest kompletního snapshotu. Načti odkazy na relevantní sheety, inventáře, NPC, vozidla a výpravu ze stejného SHA. Neukládej paralelní inline kopie. V jednom commitu ulož state, nový event a pouze skutečně změněné moduly. Staré inline kampaně nadále fungují. Pro návrat do dawnstar-rudolf použij campaigns/dawnstar-rudolf/resume-prompt.md a aktuální main.
+
+## Styl kampaně Dawnstar
+
+Pro kampaň `dawnstar-rudolf` vždy načti ze stejného aktuálního SHA také `campaigns/dawnstar-rudolf/dm-style.md`. Jde o závazné vypravěčské pokyny pro DM, nikoli o kánon, nový herní event ani pravidla jiné kampaně. Aplikuj je od následujícího herního tahu, bez oznámení plánovaných zvratů hráči. Herní mechaniky a autorita checkpointu zůstávají beze změny.
