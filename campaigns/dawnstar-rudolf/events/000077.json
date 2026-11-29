@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 76,
+  "revision": 77,
+  "day": 19,
+  "type": "engineering_threshold_nonhostile_contact",
+  "player_action": "„Tvl... co ječíš, jsme ho mohli alespoň překvapit...,“ otočím se na karu. „Dobrý den,“ zavolám do místnosti, „můžeme vstoupit? Nejsme nepřátelé...“",
+  "dm_response": "Rudolf kritizoval Kařino předchozí zavolání s tím, že mohli člověka překvapit. Kara tiše odpověděla: „A riskovat, že po nás vystřelí, když ho překvapíme? Radši ne.“ Rudolf zavolal do místnosti, pozdravil, požádal o vstup a sdělil, že nejsou nepřátelé. Zevnitř se ozvalo šoupání bot a několik kroků, dveře se pomalu více pootevřely. Objevil se muž v tmavém pracovním skafandru s průhledným hledím, krátké prošedivělé vlasy, strniště, v pravé ruce předmět vypadající jako diagnostický přístroj, levou se opíral o rám dveří. Rudolf mohl rozpoznat podobnost s dříve zobrazeným profilem Daniela Mercera, nikoli potvrdit totožnost. Muž si prohlédl Rudolfa, Karu a dron: „Dobře, pojďte dál. Ale držte prosím zbraně dole.“ Trochu ustoupil ode dveří. „Vy jste od Siriusu? Poslali vás kvůli té poruše?“ Kara drží hlaveň dole a čeká na Rudolfovu odpověď. Nikdo ze skupiny zatím nevstoupil, Rudolfovi nepřipsána změna držení zbraně. Mužova totožnost a bezpečnost neověřeny. Žádný vstup do místnosti ani změna konfigurace.",
+  "rolls": [],
+  "changes": [
+    "Kara reagovala na výtku a vysvětlila vlastní postup; žádná změna jejího postoje ke zbrani.",
+    "Muž více pootevřel D-04, poprvé se ukázal, Rudolf zaznamenal podobnost s profilem Daniela Mercera bez ověření identity. Muž dal podmíněné slovní pozvání a položil otázku na Sirius a poruchu.",
+    "Rutinní rozhovor bez hodu, skupina stále před D-04. Žádné rozhodnutí za hráče, změna zdraví, inventáře, doložené spotřeby, napájení, klíčů, synchronizace či konvergence."
+  ],
+  "sources": [
+    "events/000054.json",
+    "events/000076.json",
+    "characters/kara.json",
+    "world/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

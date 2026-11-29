@@ -38,7 +38,8 @@
     "Den 19, event 000073: společně s Rudolfem přečetla COMMUNICATION LOG. Podle lokálního výpisu oznámení SEED_00A1/G18 přijato, 3 ze 4 bloků přechodového záznamu přijaty, chybí 04, BULK DATA RX receive service offline a retry deferred, částečný záznam evidován v nedostupném DATA CENTER / COMMS-INBOX. Úloha AUTH-019 má evidovaný účel FAULT ISOLATION. Kara vyslovila hypotézu, že neznámý člověk zkoumal stejnou poruchu, a navrhla zjistit možnost obnovy potřebných služeb bez restartu stanice. Skutečná dostupnost, obsah, podpis, příčina a motiv neověřeny.",
     "Den 19, event 000074: Rudolf řekl, že neví jak dál a je unavený. Kara jej podpořila a sama v jeho existující relaci přečetla POWER DISTRIBUTION bez změny nastavení. Podle výpisu BULK DATA RX a DATA CENTER STORAGE sdílejí odpojenou distribuční větev s rozvaděčem v ENGINEERING & MAINTENANCE. Příčinu, skutečný stav a možnost obnovy nezná. Navrhla průzkum rozvaděče, případně odpočinek.",
     "Den 19, event 000075: Rudolf vyjádřil potřebu vyčistit hlavu a navrhl společný či samostatný průzkum rozvaděče s možností nechat Karu a Δ-47 u konzole. Kara upřednostňuje společný postup včetně dronu vzhledem k neověřenému prostoru a možné přítomnosti neznámého člověka, nabídla se jít první. Případné rozdělení až po zjištění stavu rozvaděče. Žádný nový důkaz o poloze osoby.",
-    "Den 19, event 000076: skupina prošla k D-04; Kara Perception 18+3=21 zaznamenala pootevřené dveře, nažloutlé světlo, kovové cvaknutí a zakašlání. Na její oslovení odpověděl hlas znějící mužsky „Kdo jste?“. Mluvčí neviděn, totožnost a stav technické sekce neznámé."
+    "Den 19, event 000076: skupina prošla k D-04; Kara Perception 18+3=21 zaznamenala pootevřené dveře, nažloutlé světlo, kovové cvaknutí a zakašlání. Na její oslovení odpověděl hlas znějící mužsky „Kdo jste?“. Mluvčí neviděn, totožnost a stav technické sekce neznámé.",
+    "Den 19, event 000077: po Rudolfově pozdravu se ve dveřích D-04 objevil muž v tmavém pracovním skafandru s průhledným hledím, krátkými prošedivělými vlasy, strništěm a předmětem podobným diagnostickému přístroji. Pozval je dovnitř se zbraněmi dole, ptá se na Sirius a poruchu. Kara jeho identitu nezná; profil Mercera na recepci sama nečetla. Vysvětlila Rudolfovi, že raději navázala hlasový kontakt než riskovala překvapení neznámé osoby."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -53,7 +54,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Vede skupinu, při průzkumu se zastavila u D-04, upozornila Rudolfa, sklopila hlaveň zbraně k podlaze a zavolala do místnosti. Po odpovědi neznámého hlasu čeká u dveří. Svítilna zapnutá.",
+  "current_activity": "Před D-04, hlaveň zbraně sklopená, svítilna zapnutá. Tiše vysvětlila, proč předtím zavolala, viděla muže a slyšela podmíněné pozvání a otázku ohledně Siriusu. Čeká na Rudolfovu odpověď, dosud nevstoupila.",
   "level": null,
   "xp": null,
   "species": "Human",

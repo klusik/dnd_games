@@ -1568,7 +1568,7 @@
     ],
     "door": {
       "id": "D-04",
-      "visual_position": "PARTIALLY OPEN",
+      "visual_position": "PARTIALLY OPEN; WIDER THAN AT INITIAL CONTACT",
       "lock_state": null,
       "entered": false
     },
@@ -1582,8 +1582,28 @@
       "kara_call": "Haló? Je tam někdo?",
       "reply": "Kdo jste?",
       "voice_description": "Tlumený, zní mužsky, zevnitř místnosti",
-      "speaker_visible": false,
-      "speaker_identity": null
+      "speaker_visible": true,
+      "speaker_identity": null,
+      "contact": {
+        "event": "000077",
+        "player_greeting": "Dobrý den, můžeme vstoupit? Nejsme nepřátelé.",
+        "speaker_visible": true,
+        "appearance": "Muž v tmavém pracovním skafandru, průhledné hledí, krátké prošedivělé vlasy a strniště",
+        "held_object": "V pravé ruce předmět podobný diagnostickému přístroji, funkce neověřena",
+        "initial_position": "U vnitřní strany rámu D-04, levá ruka opřená o rám",
+        "current_position": "Ustoupil trochu na vnitřní stranu dveří",
+        "identity": null,
+        "possible_identity": {
+          "name": "Daniel Mercer",
+          "basis": "Vizuální podobnost s profilem z recepce, pouze Rudolf profil četl",
+          "verified": false
+        },
+        "entry_permission": "VERBAL; CONDITIONAL WEAPONS LOWERED",
+        "reply": "Dobře, pojďte dál. Ale držte prosím zbraně dole.",
+        "question": "Vy jste od Siriusu? Poslali vás kvůli té poruše?",
+        "group_entered": false,
+        "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje."
+      }
     },
     "positions": {
       "event": "000076",
@@ -1591,6 +1611,6 @@
       "kara": "Pravá chodba DS-03, u D-04 ENGINEERING & MAINTENANCE, před Rudolfem, hlaveň sklopená",
       "drone": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, se skupinou"
     },
-    "certainty": "Přímá pozorování z chodby, nikoli úplný průzkum technické sekce. Totožnost, počet osob, původ hlasu, stav zámku, rozvaděče, případná rizika neověřeny."
+    "certainty": "Pozorování před D-04, vizuální kontakt s neidentifikovaným mužem a podmíněné slovní pozvání. Nikdo ze skupiny dosud nevstoupil; identita, zámek, další osoby, vnitřní dispozice, rozvaděč a rizika neověřeny."
   }
 }
