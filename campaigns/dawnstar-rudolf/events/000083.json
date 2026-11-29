@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 82,
+  "revision": 83,
+  "day": 19,
+  "type": "engineering_diagnostic_trace_resolved",
+  "player_action": "Hodil jsem 17",
+  "dm_response": "Výrazný úspěch: Engineering 17+5=22. Rudolf při studiu podrobnějšího schématu rozpoznal, že obě čidla nezávisle měří proud stejné větve. Mercer otevřel rozšířený záznam poslední poruchy: SENSOR A INPUT VALID, SENSOR B REFERENCE OUT OF RANGE, SENSOR B INPUT INVALID, PROTECTION CONTROLLER FAILSAFE TRIP. Ve spojení s předchozím trace (A 3,2 A, B 18,7 A) jde o silnou stopu k závadě měřicího kanálu B, nikoli doložené proudové přetížení. Ochrana podle záznamu reagovala na nedůvěryhodné kontrolní měření. Podezřelé jsou referenční obvod B, jeho konektor nebo vlastní měřicí elektronika. Bez fyzické kontroly nelze potvrdit přesnou příčinu, skutečný proud či bezpečnost obnovení napájení. Mercer si přečetl stavové příznaky a pokýval hlavou. „Sakra. Já se celou dobu díval na hodnoty proudu. Tohle jsem přehlédl.“ „Mám tu náhradní měřicí modul. Jestli je problém skutečně v něm, nemuseli bychom ani shánět další součástky.“ Zobrazeny tři dříve uložené vzorky a rozšířené stavové příznaky. Analýza cca 2 minuty, žádný fyzický zásah.",
+  "rolls": [
+    {
+      "actor": "rudolf",
+      "skill": "Engineering",
+      "dice": "1d20",
+      "roll": 17,
+      "modifier": 5,
+      "total": 22,
+      "outcome": "Výrazný úspěch: Engineering 17+5=22. Rudolf při studiu podrobnějšího schématu rozpoznal, že obě čidla nezávisle měří proud stejné větve. Mercer otevřel rozšířený záznam poslední poruchy: SENSOR A INPUT VALID, SENSOR B REFERENCE OUT OF RANGE, SENSOR B INPUT INVALID, PROTECTION CONTROLLER FAILSAFE TRIP. Ve spojení s předchozím trace (A 3,2 A, B 18,7 A) jde o silnou stopu k závadě měřicího kanálu B, nikoli doložené proudové přetížení. Ochrana podle záznamu reagovala na nedůvěryhodné kontrolní měření. Podezřelé jsou referenční obvod B, jeho konektor nebo vlastní měřicí elektronika. Bez fyzické kontroly nelze potvrdit přesnou příčinu, skutečný proud či bezpečnost obnovení napájení."
+    }
+  ],
+  "changes": [
+    "Vyhodnocen čekající hod Engineering 17+5=22 a zrušen pending z 000082. Výrazný úspěch zúžil závadu na měřicí kanál B, fyzická příčina zatím nepotvrzena.",
+    "Získán rozšířený historický diagnostický výpis s neplatnou referencí kanálu B a failsafe trip. Mercer uvedl, že má náhradní měřicí modul; jeho dostupnost, stav a kompatibilita neověřeny.",
+    "Přibližně 2 minuty analýzy, žádný vstup do D-04, nový pokyn dronu, fyzické měření, změna napájení, klíčů, konfigurace, zdraví, inventáře, doložené spotřeby ani aktivace denní schopnosti."
+  ],
+  "sources": [
+    "events/000081.json",
+    "events/000082.json",
+    "world/expedition-ds03.json",
+    "characters/rudolf.json",
+    "rules.md",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
