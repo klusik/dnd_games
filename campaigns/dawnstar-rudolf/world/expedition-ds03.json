@@ -1665,8 +1665,9 @@
           {
             "actor": "rudolf",
             "task": "Prohlédnout rozvaděč a porovnat jeho stav s Mercerovými měřeními",
-            "accepted": null,
-            "started": false
+            "accepted": true,
+            "started": true,
+            "scope": "Zahájen pouze rozbor předloženého schématu a diagnostického záznamu z chodby; fyzická prohlídka rozvaděče dosud nezahájena."
           },
           {
             "actor": "kara",
@@ -1681,9 +1682,60 @@
             "started": false
           }
         ],
-        "measurements_shown": false,
+        "measurements_shown": true,
         "verified": false,
         "certainty": "Schéma a tvrzení Mercera jsou pozorované, skutečný stav napájení, přesné zapojení, typ ochrany, měření a příčina závady dosud neověřeny. Grafické rozmístění je zjednodušené. Žádný vstup, příkaz dronu, měření ani zásah do napájení."
+      },
+      "diagnostic_trace": {
+        "event": "000082",
+        "source": "Mercerův ruční diagnostický přístroj, rozšířené funkční schéma a poslední zaznamenané vybavení ochrany",
+        "observed_by": [
+          "rudolf"
+        ],
+        "schematic": {
+          "input": "AUXILIARY POWER",
+          "protective_module": {
+            "elements": [
+              "CONTACTOR",
+              "SENSOR A",
+              "SENSOR B",
+              "CONTROLLER"
+            ],
+            "sensor_a": "Proud větve",
+            "sensor_b": "Kontrolní měření",
+            "sensor_signals_to": "CONTROLLER"
+          },
+          "downstream": [
+            "BULK DATA RX",
+            "DATA STORAGE"
+          ],
+          "diagram_type": "Zjednodušené funkční schéma, nikoli přesný elektrický výkres"
+        },
+        "trace": {
+          "time_reference": "Poslední vybavení ochrany, relativní čas",
+          "samples": [
+            {
+              "relative_time_seconds": -2,
+              "sensor_a_amp": 3.1,
+              "sensor_b_amp": 3
+            },
+            {
+              "relative_time_seconds": -1,
+              "sensor_a_amp": 3.2,
+              "sensor_b_amp": 3.1
+            },
+            {
+              "relative_time_seconds": -0.1,
+              "sensor_a_amp": 3.2,
+              "sensor_b_amp": 18.7
+            }
+          ],
+          "event": "PROTECTION TRIP",
+          "fault": "CURRENT SENSE DISAGREEMENT"
+        },
+        "mercer_statement": "Tady jsou ty poslední hodnoty. Pořád mi ale není jasné, jestli mám věřit prvnímu čidlu, druhému, nebo ani jednomu.",
+        "certainty": "Údaje z historického diagnostického záznamu předloženého Mercerem. Nejde o nové nezávislé měření skutečného proudu ani potvrzení příčiny poruchy, kalibrace, časové shody kanálů nebo bezpečnosti zapnutí. Rudolf zatím analyzuje schéma a trace z chodby; žádný vstup ani fyzická kontrola nebo zásah.",
+        "diagnosis": null
       }
     },
     "positions": {
@@ -1692,6 +1744,6 @@
       "kara": "Pravá chodba DS-03, u D-04 ENGINEERING & MAINTENANCE, před Rudolfem, hlaveň sklopená",
       "drone": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, se skupinou"
     },
-    "certainty": "Skupina před D-04, Mercer předložil zjednodušené schéma a požádal o pomoc. Viditelný rozvaděč dosud neprozkoumán, žádná naměřená data ani historie poruch nepředloženy. Nikdo ze skupiny nevstoupil."
+    "certainty": "Mercer předložil funkční schéma a historický trace. Příčina, správnost údajů, fyzický stav a bezpečnost zapnutí neověřeny. Rudolf čeká na vyhodnocení Engineering. Skupina před D-04."
   }
 }

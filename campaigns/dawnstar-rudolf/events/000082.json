@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 81,
+  "revision": 82,
+  "day": 19,
+  "type": "engineering_diagnostic_trace_pending",
+  "player_action": "„Zkusím,“ zahledím se do schémat, která ukázal a detailně se začnu soustředit a hledat příčinu.",
+  "dm_response": "Mercer natočil diagnostický přístroj k Rudolfovi, ukázal rozšířené funkční schéma s CONTACTOR, SENSOR A (proud větve), SENSOR B (kontrolní měření) a CONTROLLER. Záznam posledního vybavení: relativní čas −2,0 s A 3,1 A/B 3,0 A; −1,0 s A 3,2 A/B 3,1 A; −0,1 s A 3,2 A/B 18,7 A. PROTECTION TRIP, CURRENT SENSE DISAGREEMENT. Mercer neví, kterému čidlu věřit. Rudolf zahájil detailní rozbor schématu a hodnot. Čeká Engineering 1d20+5. Údaje z historického diagnostického záznamu předloženého Mercerem. Nejde o nové nezávislé měření skutečného proudu ani potvrzení příčiny poruchy, kalibrace, časové shody kanálů nebo bezpečnosti zapnutí. Rudolf zatím analyzuje schéma a trace z chodby; žádný vstup ani fyzická kontrola nebo zásah. Hráčův hod Engineering 1d20+5 čeká na vyhodnocení, dron zatím nepomáhá. Žádná schopnost spotřebována.",
+  "rolls": [],
+  "changes": [
+    "Mercer předložil detailnější funkční schéma a zaznamenané údaje obou čidel před posledním vybavením ochrany.",
+    "Rudolf zahájil analýzu. Uložen čekající Engineering 1d20+5, bez skrytých prahů; dosud bez výsledku.",
+    "Skupina stále před D-04. Žádná fyzická manipulace, změna napájení, konfigurace, zdraví, inventáře, doložené číselné spotřeby ani příkaz dronu."
+  ],
+  "sources": [
+    "events/000074.json",
+    "events/000079.json",
+    "events/000081.json",
+    "rules.md",
+    "characters/rudolf.json",
+    "world/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
