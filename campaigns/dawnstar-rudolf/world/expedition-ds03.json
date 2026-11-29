@@ -1757,7 +1757,25 @@
       "event": "000091",
       "mercer_proposal": "Zálohovat aktuální manifest, připravit aktualizaci a aktivovat až po kontrole.",
       "kara_question": "Myslíš, že bychom potom mohli otevřít ten záznam o izolaci tvé paměti?",
-      "player_action_started": false
+      "player_action_started": false,
+      "latest_plan": {
+        "event": "000092",
+        "steps": [
+          "Export současného manifestu gen 17 a pokud možno nezávislá záloha",
+          "Příprava gen 18",
+          "Kontrola možnosti návratu",
+          "Pouze po kontrole a rozhodnutí hráče aktivace a autentizace uzlů"
+        ],
+        "kara_proposal": "Δ-47 jako nezávislé záložní úložiště",
+        "drone_compatibility_verified": false,
+        "drone_capacity_verified": false,
+        "rollback_verified": false,
+        "mercer_assistance_offered": true,
+        "additional_authorization_possible": true,
+        "player_approved_execution": false,
+        "execution_started": false
+      },
+      "kara_question_answered": true
     }
   },
   "engineering_approach": {
@@ -1814,7 +1832,7 @@
         "appearance": "Muž v tmavém pracovním skafandru, průhledné hledí, krátké prošedivělé vlasy a strniště",
         "held_object": "V pravé ruce předmět podobný diagnostickému přístroji, funkce neověřena",
         "initial_position": "U vnitřní strany rámu D-04, levá ruka opřená o rám",
-        "current_position": "Uvnitř COMMUNICATIONS CONTROL D-02 u pracovního stolu s kufříkem",
+        "current_position": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole s Rudolfem a Karou",
         "identity": {
           "claimed_name": "Daniel Mercer",
           "claimed_role": "Maintenance Technician",
@@ -1834,10 +1852,11 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000091",
-          "mercer_response": "Takže máme platný přechodový záznam alespoň vůči místnímu důvěryhodnému klíči. Udělal bych zálohu stávajícího manifestu a připravil aktualizaci. Aktivaci bych provedl až po kontrole.",
+          "event": "000092",
+          "player_question": "Danieli, a co byste teď tedy navrhoval?",
+          "mercer_response": "Export gen 17, nezávislá záloha, staging gen 18, kontrola možnosti návratu, po kontrole aktivace a autentizace uzlů. Nabízí provést Rudolfa postupem; případná autorizace hráče.",
           "question": null,
-          "certainty": "Odborné doporučení na základě hlášeného lokálního ověření, ne potvrzení výsledku budoucí aktualizace."
+          "certainty": "Navržený postup, nikoli potvrzená dostupnost rollbacku, kompatibilita dronu nebo oprávnění."
         }
       },
       "visible_equipment": {
@@ -2032,21 +2051,21 @@
       }
     },
     "positions": {
-      "event": "000090",
+      "event": "000092",
       "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
       "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 vedle Rudolfa u konzole",
       "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem",
-      "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 u pracovního stolu s kufříkem"
+      "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole"
     },
     "certainty": "Kara vstoupila do D-04, Rudolf a Δ-47 se vrátili do D-02; rozvod zatím nezapnut, čeká na potvrzení.",
     "monitoring_split": {
       "event": "000086",
       "positions": {
-        "event": "000090",
+        "event": "000092",
         "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
         "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 vedle Rudolfa u konzole",
         "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem",
-        "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 u pracovního stolu s kufříkem"
+        "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole"
       },
       "route": [
         "D-04",
@@ -2065,7 +2084,7 @@
         "last_message": "Jo, za chvilku jsme tam."
       },
       "fault_history_review_result": null,
-      "last_update_event": "000090",
+      "last_update_event": "000092",
       "post_restoration_coordination": {
         "event": "000088",
         "reported_by": "Rudolf",

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 91,
+  "revision": 92,
+  "day": 19,
+  "type": "mercer_generation_update_plan",
+  "player_action": "„To jo,“ řeknu Kaře. „Danieli, a co byste teď tedy navrhoval?“",
+  "dm_response": "Rudolf odpověděl Kaře kladně na otázku ohledně možnosti otevření archivu paměti a požádal Daniela o návrh dalšího postupu. Daniel se vrátil od pracovního stolu ke konzoli: „Nejdřív bych exportoval současný manifest generace 17, ideálně i na nějaké vaše nezávislé úložiště. Potom bych připravil generaci 18 a zkontroloval, jestli máme možnost návratu k původní konfiguraci, kdyby se něco pokazilo.“ Ukázal na obrazovku: „Jestli bude všechno v pořádku, aktivujeme novou generaci a zkusíme autentizaci ostatních uzlů. Centrální validace sice není dostupná, ale s lokálně ověřeným podpisem máme alespoň rozumný výchozí bod.“ Kara se obrátila k Δ-47: „Nemohl by nám dron posloužit jako nezávislé záložní úložiště?“ Daniel přikývl: „Pokud má dostatek paměti a kompatibilní rozhraní, určitě. Rudolfe, můžu vás celou aktualizací provést. Jen budu potřebovat vaši autorizaci, pokud si ji systém vyžádá.“ Jde o návrh a podmíněná odborná očekávání, nikoli ověřené možnosti rollbacku, exportu do dronu nebo oprávnění. Rudolf dosud neschválil provedení aktualizace, zálohy ani připojení dronu. Žádný příkaz dronu, žádná volba menu ani zásah do kufříku. Aktivní gen 17, konvergence nepovolena.",
+  "rolls": [],
+  "changes": [
+    "Rudolf kladně reagoval na Kařinu otázku o možnosti otevření archivu, nikoli souhlasem s konvergencí nebo obnovením paměti.",
+    "Daniel se přesunul od pracovního stolu ke konzoli a navrhl zálohu gen 17, staging gen 18, kontrolu možnosti návratu, teprve potom případnou aktivaci a autentizaci uzlů. Nabídl provést hráče postupem; další autorizace může být nutná.",
+    "Kara navrhla využít Δ-47 jako nezávislé úložiště; kompatibilita, volná kapacita a způsob exportu neověřeny. Dron bez nového příkazu.",
+    "Konzole stále VERIFY RECORD SIGNATURE; bez exportu, stagingu, změny klíčů či synchronizace. Bez hodu, změny inventáře, zdraví nebo doložené spotřeby. Krátký rozhovor, přesný čas neurčen."
+  ],
+  "sources": [
+    "events/000072.json",
+    "events/000090.json",
+    "events/000091.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
