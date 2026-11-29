@@ -1598,7 +1598,7 @@
         "appearance": "Muž v tmavém pracovním skafandru, průhledné hledí, krátké prošedivělé vlasy a strniště",
         "held_object": "V pravé ruce předmět podobný diagnostickému přístroji, funkce neověřena",
         "initial_position": "U vnitřní strany rámu D-04, levá ruka opřená o rám",
-        "current_position": "Ustoupil trochu na vnitřní stranu dveří",
+        "current_position": "Uvnitř technické sekce u rozvaděče",
         "identity": {
           "claimed_name": "Daniel Mercer",
           "claimed_role": "Maintenance Technician",
@@ -1618,10 +1618,11 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000084",
-          "mercer_response": "Rudolf zpochybnil možnost poznat vadný modul zvenku a navrhl jej odpojit. Mercer: „Zvenku možná uvidíme poškozený konektor, ale jinak máte pravdu. Samotným odpojením toho čidla ale nic neprokážeme. Bez něj ochrana stejně nedovolí větev zapnout.“ „Mám tu servisní testovací přípravek. Porovnám původní modul s náhradním mimo hlavní rozvod. Tím vyloučíme vliv připojených zařízení.“ Mercer se z vlastní iniciativy pustil do práce uvnitř technické sekce, ponechal větev izolovanou, vyjmul podezřelý modul a provedl rutinní srovnávací diagnostiku mimo rozvaděč. Po přibližně čtyřech minutách se vrátil k prahu s výsledky: původní modul REFERENCE B OUT OF RANGE, FAIL; náhradní REFERENCE B VALID, PASS. „Tak jste měl pravdu. Původní modul vykazuje stejnou chybu i mimo rozvaděč. Náhradní prošel.“ Kara se usmála: „Tak konečně něco, co se dá jednoduše vyměnit.“ Mercer: „Teď ještě ověřit, že je to jediná závada. Ale tohle je rozhodně dobrý začátek.“",
+          "event": "000085",
+          "player_question": "Co teď?",
+          "mercer_response": "Mercer: „Teď namontuju náhradní modul a zkontroluju, jestli ochrana funguje správně. Pak můžeme zkusit obnovit napájení.“ Během několika minut dokončil výměnu a vestavěný test proběhl bez chyby. Hlavní větev nezapnul. „Rudolfe, potřeboval bych vás teď v komunikačním středisku. Až obnovím napájení, řeknete mi, jestli se rozběhne příjem dat a jestli konzole zase vidí úložiště.“ Kara: „Já můžu zůstat tady s Danielem a podívat se na tu historii poruch. Budeme na komunikátorech. Vezmi si Δ-47, kdybys potřeboval něco řešit u konzole.“",
           "question": null,
-          "certainty": "Rudolf a Kara viděli výsledky předložené Mercerem, nikoli celý postup uvnitř rozvaděče. Původní jednotka dle srovnávacího testu vykazuje chybu i mimo rozvaděč, náhradní za stejných deklarovaných podmínek prošla. Silná podpora lokalizace závady do původní jednotky, nikoli nezávislé ověření přesného vadného dílu, kompatibility náhrady po montáži, nepřítomnosti souběžné poruchy nebo bezpečnosti obnovení napájení."
+          "certainty": "Náhrada namontována a vestavěný test dle Mercera prošel; celý rozvod a služby pod zátěží neověřeny. Izolovaný test 000084 je historický záznam."
         }
       },
       "visible_equipment": {
@@ -1791,6 +1792,28 @@
         "protection_bypassed": false,
         "duration_minutes_approx": 4,
         "certainty": "Rudolf a Kara viděli výsledky předložené Mercerem, nikoli celý postup uvnitř rozvaděče. Původní jednotka dle srovnávacího testu vykazuje chybu i mimo rozvaděč, náhradní za stejných deklarovaných podmínek prošla. Silná podpora lokalizace závady do původní jednotky, nikoli nezávislé ověření přesného vadného dílu, kompatibility náhrady po montáži, nepřítomnosti souběžné poruchy nebo bezpečnosti obnovení napájení."
+      },
+      "module_replacement": {
+        "event": "000085",
+        "operator": "Daniel Mercer (self-identification, not independently verified)",
+        "original_module": "REMOVED",
+        "replacement_module": "INSTALLED",
+        "built_in_protection_self_test": "PASS",
+        "branch_power": "DISCONNECTED",
+        "downstream_under_load_tested": false,
+        "protection_bypassed": false,
+        "duration_minutes_approx": null,
+        "source": "Mercerova rutinní práce a sdělený výsledek testu",
+        "certainty": "Náhrada namontována a vestavěný test dle Mercera prošel; celý rozvod a služby pod zátěží neověřeny. Izolovaný test 000084 je historický záznam.",
+        "next_plan": {
+          "mercer": "Obnovit napájení pod vlastním dohledem po dohodě",
+          "rudolf": "Návrat ke COMMS CONTROL-01 a sledování služeb",
+          "kara": "Zůstat s Mercerem, studovat historii poruch",
+          "drone": "Následovat Rudolfa",
+          "communications": "Osobní komunikátory, spojení dosud nevyzkoušeno",
+          "player_accepted": false,
+          "started": false
+        }
       }
     },
     "positions": {
@@ -1799,6 +1822,6 @@
       "kara": "Pravá chodba DS-03, u D-04 ENGINEERING & MAINTENANCE, před Rudolfem, hlaveň sklopená",
       "drone": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, se skupinou"
     },
-    "certainty": "Mercer provedl izolovaný test a vrátil se k prahu. Původní modul vyjmutý, náhradní nenamontovaný, podle výsledku pravděpodobná závada původní jednotky. Skupina nevstoupila, bezpečnost obnovy napájení neověřena."
+    "certainty": "Náhradní modul namontován, vestavěný test prošel, větev odpojená. Skupina před D-04, rozdělení dosud nepotvrzeno."
   }
 }

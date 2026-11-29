@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 84,
+  "revision": 85,
+  "day": 19,
+  "type": "engineering_module_replacement_and_monitoring_plan",
+  "player_action": "„Co teď?“, zeptám se Mercera",
+  "dm_response": "Mercer: „Teď namontuju náhradní modul a zkontroluju, jestli ochrana funguje správně. Pak můžeme zkusit obnovit napájení.“ Během několika minut dokončil výměnu a vestavěný test proběhl bez chyby. Hlavní větev nezapnul. „Rudolfe, potřeboval bych vás teď v komunikačním středisku. Až obnovím napájení, řeknete mi, jestli se rozběhne příjem dat a jestli konzole zase vidí úložiště.“ Kara: „Já můžu zůstat tady s Danielem a podívat se na tu historii poruch. Budeme na komunikátorech. Vezmi si Δ-47, kdybys potřeboval něco řešit u konzole.“ Náhrada namontována a vestavěný test dle Mercera prošel; celý rozvod a služby pod zátěží neověřeny. Izolovaný test 000084 je historický záznam. Žádný pohyb skupiny ani zapnutí větve.",
+  "rolls": [],
+  "changes": [
+    "Mercer samostatně namontoval náhradní modul a provedl vestavěný test; napájení větve neobnoveno.",
+    "Navrženo rozdělení skupiny při obnově provozu; Kara souhlasí se svou rolí, Rudolf dosud nezvolil, žádný nový příkaz dronu.",
+    "Několik minut, přesný čas neurčen. Žádný hráčův hod, změna zdraví, inventáře, klíčů ani konvergence."
+  ],
+  "sources": [
+    "events/000083.json",
+    "events/000084.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
