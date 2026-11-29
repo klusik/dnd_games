@@ -5,7 +5,7 @@
   "kind": "character_sheet",
   "portrait_ref": "characters/portraits/delta-47.webp",
   "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz.",
-  "location": "DS-03, uvnitř D-05 PERSONNEL FACILITIES u psacího stolu v nabídnutém pokoji",
+  "location": "DS-03, uvnitř D-05 PERSONNEL FACILITIES ve společenské místnosti se skupinou",
   "status": "Provozuschopný",
   "functions": [
     "Scanning",
@@ -33,7 +33,7 @@
     "Extendable antenna array"
   ],
   "designation": "Δ-47",
-  "current_activity": "Chronologicky seřadil a předložil Rudolfovi a Kaře všech sedm čitelných záznamů Memory Isolation Archive přes lokálně připojený Kařin datapad. Binární zálohu zachoval bez spuštění či interpretace.",
+  "current_activity": "Odpojen od Kařina datapadu, následoval skupinu do společenské místnosti. Archiv i dřívější data zachovány; bez nového pokynu.",
   "body": "Čtyřnohý nízký kloubový dron s otočnou hlavicí a vysouvací anténou; pozdější scény jej popisují i jako létající. Režim pohybu lze měnit jen podle doloženého vybavení, přesný pohon neověřen.",
   "original_designation": "SIRIUS MINING SECURITY NODE",
   "authorization": {

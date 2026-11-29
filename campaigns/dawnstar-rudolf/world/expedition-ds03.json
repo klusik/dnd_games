@@ -1903,8 +1903,9 @@
         "proposed_by": "Kara",
         "mercer_accepted": true,
         "player_accepted": true,
-        "started": false,
-        "personnel_lead": "Služební záznamy Dr. Heleny Wardové; dostupnost neověřena"
+        "started": true,
+        "personnel_lead": "Služební záznamy Dr. Heleny Wardové; dostupnost neověřena",
+        "started_event": "000106"
       },
       "archive_export_event": "000097"
     },
@@ -2004,7 +2005,7 @@
         "appearance": "Muž v tmavém pracovním skafandru, průhledné hledí, krátké prošedivělé vlasy a strniště",
         "held_object": "V pravé ruce předmět podobný diagnostickému přístroji, funkce neověřena",
         "initial_position": "U vnitřní strany rámu D-04, levá ruka opřená o rám",
-        "current_position": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena",
+        "current_position": "Sedí u jídelního stolu ve společenské místnosti D-05, rozebraný diagnostický přístroj odsunutý stranou",
         "identity": {
           "claimed_name": "Daniel Mercer",
           "claimed_role": "Maintenance Technician",
@@ -2024,10 +2025,27 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000098",
-          "mercer_response": "Tady můžete být oba. Dveře se dají zevnitř zamknout. Klidně. Já zatím postavím vodu na čaj.",
+          "event": "000106",
+          "mercer_response": "Přes dva roky na DS-03, původně půlroční kontrakt dvakrát prodloužen. Pracoval s Nadiou, ostatní dle něj odjeli na pokyn Wardové asi před měsícem služebním terénním vozidlem, měl udržet stanici v provozu. Cíl nezná, od té doby bez kontaktu. Zachytil požadavky DS-01.",
           "question": null,
-          "certainty": "Nabídnutý pokoj a lůžka pozorovány, vnitřní zámek a funkčnost vody zatím neověřeny."
+          "certainty": "Svědectví Mercera, nikoli nezávislé ověření odjezdu, doby pobytu, cíle nebo osudu ostatních."
+        },
+        "personnel_departure_account": {
+          "event": "000106",
+          "reported_by": "Daniel Mercer",
+          "station_assignment_years_approx": 2,
+          "assignment_more_than_two_years": true,
+          "initial_contract_months": 6,
+          "reported_contract_extensions": 2,
+          "former_colleague": "Nadia Chen",
+          "last_seen_other_personnel_approx": "Asi před měsícem",
+          "departure_authority": "Dr. Helena Ward",
+          "transport_reported": "Služební terénní vozidlo",
+          "destination": null,
+          "instruction": "Udržet stanici v provozu do jejich návratu",
+          "subsequent_contact_reported": false,
+          "transport_available_to_mercer_reported": false,
+          "independently_verified": false
         }
       },
       "visible_equipment": {
@@ -2222,21 +2240,21 @@
       }
     },
     "positions": {
-      "event": "000105",
-      "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
-      "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 stojí s prázdným hrnkem",
-      "drone": "V nabídnutém pokoji D-05 u stolu, připojen k datapadu Kary",
-      "mercer": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena"
+      "event": "000106",
+      "rudolf": "Uvnitř D-05 PERSONNEL FACILITIES ve společenské místnosti u jídelního stolu",
+      "kara": "Sedí u jídelního stolu s Danielem ve společenské místnosti D-05",
+      "drone": "Ve společenské místnosti D-05 se skupinou, odpojen od datapadu",
+      "mercer": "Sedí u jídelního stolu ve společenské místnosti D-05, rozebraný diagnostický přístroj odsunutý stranou"
     },
     "certainty": "Kara vstoupila do D-04, Rudolf a Δ-47 se vrátili do D-02; rozvod zatím nezapnut, čeká na potvrzení.",
     "monitoring_split": {
       "event": "000086",
       "positions": {
-        "event": "000105",
-        "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
-        "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 stojí s prázdným hrnkem",
-        "drone": "V nabídnutém pokoji D-05 u stolu, připojen k datapadu Kary",
-        "mercer": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena"
+        "event": "000106",
+        "rudolf": "Uvnitř D-05 PERSONNEL FACILITIES ve společenské místnosti u jídelního stolu",
+        "kara": "Sedí u jídelního stolu s Danielem ve společenské místnosti D-05",
+        "drone": "Ve společenské místnosti D-05 se skupinou, odpojen od datapadu",
+        "mercer": "Sedí u jídelního stolu ve společenské místnosti D-05, rozebraný diagnostický přístroj odsunutý stranou"
       },
       "route": [
         "D-04",
@@ -2255,7 +2273,7 @@
         "last_message": "Jo, za chvilku jsme tam."
       },
       "fault_history_review_result": null,
-      "last_update_event": "000105",
+      "last_update_event": "000106",
       "post_restoration_coordination": {
         "event": "000088",
         "reported_by": "Rudolf",
@@ -2454,16 +2472,22 @@
           "cups": 1,
           "volume": null,
           "source": "Zásoby DS-03",
-          "player_finished": false
+          "player_finished": false,
+          "cup_returned_to_sink": true
+        },
+        "mercer_poured_tea": {
+          "event": "000106",
+          "amount": null,
+          "consumed": false
         }
       }
     },
     "positions": {
-      "event": "000105",
-      "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
-      "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 stojí s prázdným hrnkem",
-      "drone": "V nabídnutém pokoji D-05 u stolu, připojen k datapadu Kary",
-      "mercer": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena"
+      "event": "000106",
+      "rudolf": "Uvnitř D-05 PERSONNEL FACILITIES ve společenské místnosti u jídelního stolu",
+      "kara": "Sedí u jídelního stolu s Danielem ve společenské místnosti D-05",
+      "drone": "Ve společenské místnosti D-05 se skupinou, odpojen od datapadu",
+      "mercer": "Sedí u jídelního stolu ve společenské místnosti D-05, rozebraný diagnostický přístroj odsunutý stranou"
     },
     "certainty": "Vstup a popsané prostory přímo pozorovány, nikoli podrobná prohlídka. Funkčnost zámku pokoje, sprchy, vody a stav zásob dosud neověřeny.",
     "joint_archive_review": {
@@ -2493,7 +2517,7 @@
         "kara_proposal": "Zeptat se Daniela na význam Supervisor-5, případné další personální registry a jeho zkušenosti před poruchou.",
         "document_closed_on_datapad": true,
         "mercer_informed": false,
-        "discussion_with_mercer_started": false
+        "discussion_with_mercer_started": true
       },
       "disclosure_discussion": {
         "event": "000104",
@@ -2507,9 +2531,23 @@
           "kara_position": "Připomíná možnost strachu neinformované osoby, souhlasí s dosavadní spoluprací, navrhuje nejprve vyslechnout Danielův příběh.",
           "disclosure_performed": false,
           "return_to_mercer_proposed": true,
-          "player_followed": false
+          "player_followed": true,
+          "return_event": "000106"
         }
       }
+    },
+    "debrief": {
+      "event": "000106",
+      "participants": [
+        "Rudolf",
+        "Kara",
+        "Daniel Mercer"
+      ],
+      "location": "Společenská místnost D-05",
+      "mercer_account": "engineering_approach.threshold.contact.personnel_departure_account",
+      "archive_disclosed": false,
+      "implant_disclosed": false,
+      "kara_supervisor_role_disclosed": false
     }
   }
 }

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 105,
+  "revision": 106,
+  "day": 19,
+  "type": "mercer_debrief_and_personnel_departure_account",
+  "player_action": "„jo, ten, já už se z těch řeckých písmenek zblázním“ :-D\n\n„Jop, jdeme za ním, uvidíme, co nám řekne.“ Zvednu se z postele a zamířím ke dveřím.",
+  "dm_response": "Rudolf žertoval o řeckých písmenech, souhlasil s návratem za Danielem a vstal z lůžka. Kara se zasmála: „Tak jim budeme říkat jednička, trojka a zbytek.“ Δ-47 ukončil lokální připojení k jejímu datapadu a následoval je do společenské místnosti D-05. Daniel seděl u jídelního stolu s rozebraným diagnostickým přístrojem, odložil šroubovák, odsunul součástky a zeptal se, zda si odpočinuli. Kara odložila prázdný hrnek do dřezu, přisedla si a zeptala se, jak dlouho na stanici pracuje a kde jsou ostatní. Daniel: „Něco přes dva roky. Původně jsem sem měl přijet jen na půlroční kontrakt, ale dvakrát mi ho prodloužili. Pracoval jsem hlavně s Nadiou Chenovou. Ona měla na starosti síť a software, já antény, zesilovače a fyzickou infrastrukturu.“ Nalil si zbytek čaje z konvice. „Naposledy jsem ostatní viděl asi před měsícem. Wardová tehdy rozhodla o přesunu personálu. Mně dala za úkol udržet komunikační stanici v provozu do jejich návratu. Myslel jsem, že je to záležitost několika dní. Od té doby se mi nikdo neozval.“ Na Kařinu otázku, kam měli namířeno, odpověděl: „To mi neřekla. Měli jsme tu služební terénní vozidlo, kterým odjeli. Já zůstal bez dopravy a s nefunkčním spojením.“ Ukázal na diagnostický přístroj: „Když jsem pak zachytil nové požadavky z DS-01, poprvé po dlouhé době jsem měl důvod si myslet, že někde ještě někdo pracuje. No a pak jste se objevili vy.“ Jeho popis délky kontraktu, posledního setkání, rozhodnutí Wardové, účelu pobytu, odjezdu ostatních a absence dopravy je nové svědectví NPC, nikoli nezávisle potvrzená historie; spolupráce s Nadiou a odborné role odpovídají dříve čteným profilům P-004 a P-005. Přesný čas přesunu personálu, jeho cíl, stav a poloha ostatních neověřeny. Daniel dosud nedostal žádné informace o soukromém archivu, implantátu ani Kařině archivní roli. Rudolfův další příjem čaje nepotvrzen, Kara odložila prázdný hrnek. Přesun a krátký rozhovor, přibližně dvě minuty. Žádný hod, změna zdraví, klíčů, implantátu, dat ani expedičních zásob.",
+  "rolls": [],
+  "changes": [
+    "Rudolf, Kara a Δ-47 přešli z dvoulůžkového pokoje do společenské místnosti D-05; Daniel nalezen u jídelního stolu, Kara přisedla, dron odpojen od datapadu, uložený archiv zachován.",
+    "Zahájen dříve dohodnutý společný rozhovor. Kara se zeptala na Danielovu práci a osud ostatních.",
+    "Daniel tvrdí, že na DS-03 pracuje přes dva roky, měl původně půlroční kontrakt dvakrát prodloužený, spolupracoval s Nadiou Chenovou; role odpovídají personálnímu registru. Podle něj ostatní odjeli služebním terénním vozidlem asi před měsícem po rozhodnutí Wardové; měl držet stanici v provozu, cíl přesunu nezná, žádná následná zpráva. Zatím nezávisle neověřeno.",
+    "Danielovi žádné nové osobní údaje nebo obsah archivu nesděleny. Kara odložila prázdný hrnek, Daniel si nalil čaj, konzumace Rudolfa nezaznamenána. Bez hodu, nové konvergence či změny zásob a zdraví."
+  ],
+  "sources": [
+    "events/000053.json",
+    "events/000054.json",
+    "events/000078.json",
+    "events/000079.json",
+    "events/000095.json",
+    "events/000098.json",
+    "events/000105.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "characters/delta-47.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
