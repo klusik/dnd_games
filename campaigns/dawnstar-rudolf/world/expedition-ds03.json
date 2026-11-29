@@ -2004,7 +2004,7 @@
         "appearance": "Muž v tmavém pracovním skafandru, průhledné hledí, krátké prošedivělé vlasy a strniště",
         "held_object": "V pravé ruce předmět podobný diagnostickému přístroji, funkce neověřena",
         "initial_position": "U vnitřní strany rámu D-04, levá ruka opřená o rám",
-        "current_position": "Naposledy odešel do kuchyňky D-05; dle Kary tam připravil čaj, aktuální poloha neověřena",
+        "current_position": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena",
         "identity": {
           "claimed_name": "Daniel Mercer",
           "claimed_role": "Maintenance Technician",
@@ -2222,21 +2222,21 @@
       }
     },
     "positions": {
-      "event": "000099",
+      "event": "000100",
       "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
-      "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 na druhém lůžku",
+      "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu s datapadem",
       "drone": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu",
-      "mercer": "Naposledy odešel do kuchyňky D-05; dle Kary tam připravil čaj, aktuální poloha neověřena"
+      "mercer": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena"
     },
     "certainty": "Kara vstoupila do D-04, Rudolf a Δ-47 se vrátili do D-02; rozvod zatím nezapnut, čeká na potvrzení.",
     "monitoring_split": {
       "event": "000086",
       "positions": {
-        "event": "000099",
+        "event": "000100",
         "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
-        "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 na druhém lůžku",
+        "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu s datapadem",
         "drone": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu",
-        "mercer": "Naposledy odešel do kuchyňky D-05; dle Kary tam připravil čaj, aktuální poloha neověřena"
+        "mercer": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena"
       },
       "route": [
         "D-04",
@@ -2255,7 +2255,7 @@
         "last_message": "Jo, za chvilku jsme tam."
       },
       "fault_history_review_result": null,
-      "last_update_event": "000099",
+      "last_update_event": "000100",
       "post_restoration_coordination": {
         "event": "000088",
         "reported_by": "Rudolf",
@@ -2391,16 +2391,40 @@
         "prepared_reported_by": "Kara",
         "location": "Kuchyňka D-05",
         "player_consumed": false,
-        "station_water_quantity": null
+        "station_water_quantity": null,
+        "delivery": {
+          "event": "000100",
+          "delivered_by": "Kara",
+          "cups": 2,
+          "location": "Psací stůl v nabídnutém dvoulůžkovém pokoji",
+          "player_consumed": false,
+          "kara_consumed": false,
+          "station_water_quantity": null
+        }
       }
     },
     "positions": {
-      "event": "000099",
+      "event": "000100",
       "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
-      "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 na druhém lůžku",
+      "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu s datapadem",
       "drone": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu",
-      "mercer": "Naposledy odešel do kuchyňky D-05; dle Kary tam připravil čaj, aktuální poloha neověřena"
+      "mercer": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena"
     },
-    "certainty": "Vstup a popsané prostory přímo pozorovány, nikoli podrobná prohlídka. Funkčnost zámku pokoje, sprchy, vody a stav zásob dosud neověřeny."
+    "certainty": "Vstup a popsané prostory přímo pozorovány, nikoli podrobná prohlídka. Funkčnost zámku pokoje, sprchy, vody a stav zásob dosud neověřeny.",
+    "joint_archive_review": {
+      "event": "000100",
+      "participants": [
+        "Rudolf",
+        "Kara"
+      ],
+      "archive_prepared": true,
+      "kara_explicitly_agrees": true,
+      "private_review_requested_by": "Kara",
+      "proposed_first_record": "Autorizační žádost o izolaci paměti",
+      "record_presence_verified": false,
+      "review_started": false,
+      "mercer_in_room": false,
+      "content_disclosed_to_mercer": false
+    }
   }
 }

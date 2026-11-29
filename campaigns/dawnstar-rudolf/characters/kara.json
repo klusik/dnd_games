@@ -61,7 +61,8 @@
     "Den 19, event 000096: Rudolf autorizoval aktivaci gen 18. Viděla COMMS_SYNC COMPLETE, peer authentication VERIFIED, Memory Isolation Archive ACCESS AVAILABLE, Convergence NOT INITIATED; pozornost Rudolfa obrátila na dostupnost archivu. Jeho obsah zatím nečetla. Všichni souhlasí s pozdějším společným rozhovorem.",
     "Den 19, event 000097: Δ-47 stáhl celý dostupný archiv izolace paměti RDF-ΔK452, úplnost exportu ověřena, obsah zatím neanalyzován. Daniel nabízí dvě lůžka v pravém křídle, teplou sprchu, pitnou vodu, trvanlivé potraviny a doprovod. Kara souhlasí s odpočinkem, nic zatím nespotřebováno.",
     "Den 19, event 000098: S Danielem prošli do personálního zázemí D-05, viděli společenskou místnost a pokoj se dvěma lůžky. Daniel nabízí čaj a uvádí možnost zamknout pokoj zevnitř. Kara navrhla sprchu; žádný odpočinek ani spotřeba zatím.",
-    "Den 19, event 000099: Rudolf chce archiv pročíst pouze společně s Karou. Δ-47 dokončil rozbalení a offline ověření souborů, žádný obsah nebyl interpretován. Rudolf spal asi hodinu, Kara se osprchovala, Daniel dle jejího sdělení připravil čaj."
+    "Den 19, event 000099: Rudolf chce archiv pročíst pouze společně s Karou. Δ-47 dokončil rozbalení a offline ověření souborů, žádný obsah nebyl interpretován. Rudolf spal asi hodinu, Kara se osprchovala, Daniel dle jejího sdělení připravil čaj.",
+    "Den 19, event 000100: Rudolf chce archiv číst pouze s Karou a pokud ona sama chce. Kara výslovně souhlasila, chce zjistit, kdo rozhodl o izolaci a proč, a zda rozhodovali sami. Přinesla čaj a navrhla začít autorizační žádostí. Žádný soubor neotevřen."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -72,11 +73,11 @@
     "Zjistit, zda jejich uváznutí bylo úmyslné, nebo následkem nehody; posoudit případné riziko návratu mezi lidi.",
     "Soustředit další pátrání na DS-03 a přístup k archivu paměti, vynechat nepodstatné odbočky a nespouštět konvergenci bez pochopení následků."
   ],
-  "last_question": "Tak co, vyspáno?",
+  "last_question": null,
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Po sprše sedí na druhém lůžku, používá svůj datapad. Počkala na Rudolfovo probuzení, archiv nečetla. Chce jej analyzovat společně s Rudolfem.",
+  "current_activity": "Po potvrzení vlastního zájmu objasnit izolaci paměti přinesla dva hrnky čaje do pokoje. Sedí u psacího stolu s datapadem, navrhuje společně a zatím soukromě prozkoumat autorizační žádost o izolaci. Archiv zatím nečten.",
   "level": null,
   "xp": null,
   "species": "Human",

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 99,
+  "revision": 100,
+  "day": 19,
+  "type": "kara_joint_archive_review_agreement",
+  "player_action": "„No, po hodině... lepší než po nula :-P Každopádně dron tady by snad už měl mít rozbaleno a analyzováno, chtěl jsem s tím počkat, až tu budeš. Chci vědět, že to chceš vidět stejně jako já. Anebo můžeme nejdřív na čaj, jak chceš :-)“",
+  "dm_response": "Rudolf řekl Kaře, že hodinový odpočinek byl lepší než žádný, připomněl připravený archiv a zdůraznil, že ho chce vidět společně s ní a pouze pokud o to sama stojí. Nabídl nejdřív čaj podle její preference. Kara odložila datapad: „Chci. Možná se na to netěším úplně stejně jako ty, ale chci vědět, co se tehdy stalo. Hlavně jestli jsme o tom opravdu rozhodovali sami.“ Podívala se na drona: „A děkuju, že jsi na mě počkal.“ Vstala a řekla: „Víš co? Přinesu nám čaj sem. Danielovi řeknu, že za ním za chvíli přijdeme. Tohle bych si zatím radši prohlédla jen s tebou.“ Za několik minut se vrátila se dvěma hrnky čaje, položila je na psací stůl, přisunula židli, vzala datapad a navrhla: „Začala bych tou žádostí o izolaci paměti. Jestli tam skutečně je, mohli bychom konečně zjistit, kdo o tom rozhodl a proč.“ Žádný konkrétní soubor zatím neotevřen. Dron archiv rozbalil a ověřil technickou dostupnost v minulém tahu, obsah dosud nebyl interpretován. Kara výslovně chce společnou soukromou analýzu, Daniel není přítomen v pokoji a obsah mu nebyl sdělen. Přesný obsah rozhovoru Kary s Danielem mimo pokoj ani jeho aktuální poloha nejsou Rudolfovi známy. Dva hrnky čaje přineseny, konzumace dosud nepotvrzena; množství vody ze stanice neznámé, expediční zásoby beze změny. Krátký rozhovor a donesení čaje, přibližně tři minuty. Bez hodu, změny zdraví, klíčů nebo konvergence.",
+  "rolls": [],
+  "changes": [
+    "Kara výslovně potvrdila vlastní zájem objasnit okolnosti izolace paměti a ocenila, že Rudolf počkal.",
+    "Kara přinesla dva hrnky čaje do dvoulůžkového pokoje. Chce zatím analyzovat archiv soukromě s Rudolfem, pozdější společný rozhovor s Danielem není odvolán.",
+    "Navrhla začít autorizačním záznamem žádosti o izolaci paměti. Jeho existence v exportu a obsah zatím neověřeny; rozbalený archiv čeká na společné čtení.",
+    "Rudolf a Δ-47 zůstali v pokoji; Kara nyní u psacího stolu, Daniel mimo pokoj, jeho přesná poloha neověřena.",
+    "Přibližně +3 minuty, bez hodu, potvrzené konzumace, změny expedičních zásob, zdraví, klíčů, implantátu či konvergence."
+  ],
+  "sources": [
+    "events/000003.json",
+    "events/000004.json",
+    "events/000008.json",
+    "events/000095.json",
+    "events/000097.json",
+    "events/000099.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
