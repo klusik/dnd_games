@@ -5,7 +5,7 @@
   "kind": "character_sheet",
   "portrait_ref": "characters/portraits/delta-47.webp",
   "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz.",
-  "location": "DS-03, uvnitř D-05 PERSONNEL FACILITIES se skupinou",
+  "location": "DS-03, uvnitř D-05 PERSONNEL FACILITIES u psacího stolu v nabídnutém pokoji",
   "status": "Provozuschopný",
   "functions": [
     "Scanning",
@@ -33,7 +33,7 @@
     "Extendable antenna array"
   ],
   "designation": "Δ-47",
-  "current_activity": "Po dokončeném exportu odpojil servisní konektor od konzole v D-02, následoval Rudolfa a ostatní do D-05. Uložená data zachována, čeká na další pokyn.",
+  "current_activity": "Na Rudolfův pokyn dokončil rozbalení Memory Isolation Archive, kontrolu integrity a offline dostupnosti. Původní archiv a ostatní data zachovány. Čeká na společnou analýzu Rudolfa a Kary.",
   "body": "Čtyřnohý nízký kloubový dron s otočnou hlavicí a vysouvací anténou; pozdější scény jej popisují i jako létající. Režim pohybu lze měnit jen podle doloženého vybavení, přesný pohon neověřen.",
   "original_designation": "SIRIUS MINING SECURITY NODE",
   "authorization": {
@@ -176,5 +176,19 @@
     "content_analyzed": false,
     "offline_access_tested": false,
     "inventory_item_id": "ds03-memory-isolation-export"
+  },
+  "last_archive_preparation": {
+    "event": "000099",
+    "inventory_item_id": "ds03-memory-isolation-export",
+    "operation": "OFFLINE EXTRACTION",
+    "status": "COMPLETE",
+    "file_integrity": "VERIFIED",
+    "offline_read_access": "AVAILABLE",
+    "original_archive_preserved": true,
+    "other_data_preserved": true,
+    "content_interpreted": false,
+    "content_disclosed_to_mercer": false,
+    "awaiting_joint_review": true,
+    "exact_expanded_size_bytes": null
   }
 }

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 98,
+  "revision": 99,
+  "day": 19,
+  "type": "short_rest_and_offline_archive_preparation",
+  "player_action": "„Užijte si to oba, já si sprchu dám... za chvíli... možná až se vzbudím, pardon.“ a praštím s sebou přes lůžko. Drona si vezmu k sobě a dám mu pokyn, ať zatím rozbalí archiv s daty. Data si projdu pak společně s Karou, nechci to dělat bez ní.",
+  "dm_response": "Rudolf popřál Kaře a Danielovi, ať si sprchu a čaj užijí, ulehl na nabídnuté lůžko a přivolal Δ-47. Dal dronu pokyn rozbalit archiv, obsah si chce prohlédnout společně s Karou, nikoli bez ní. Kara: „V pohodě, odpočiň si. Však nám ten archiv nikam neuteče.“ Δ-47 se usadil vedle psacího stolu a zahájil rozbalení. Kara odešla do sprchy, Daniel do kuchyňky. Rudolf slyšel kroky a tekoucí vodu, pak usnul. Probudil se přibližně po hodině. Kara sedí na druhém lůžku, má ještě trochu vlhké vlasy a prohlíží si něco na svém datapadu. „Tak co, vyspáno? Sprcha je mimochodem výborná.“ Δ-47 oznámil dokončené rozbalení Memory Isolation Archive, ověřenou integritu souborů, dostupnost rozbalených dat bez sítě a zachování původního archivu. Obsah nebyl interpretován ani zpřístupněn Danielovi, žádný konkrétní záznam přečten hráčem či Karou, žádné přehrání nebo spuštění uložených dat. Kara: „Počkala jsem na tebe. Daniel nám připravil čaj, je v kuchyňce.“ Hráč je vzhůru na lůžku, krátký odpočinek přibližně jedna hodina, stále den 19; žádné nové denní obnovení schopností, HP beze změny (14/14). Daniel odešel do kuchyňky, aktuální poloha po dobu spánku neověřena; čaj podle Kary připravený. Kara se podle jejího sdělení osprchovala, což odpovídá mokrým vlasům. Hráč se nesprchoval, nejedl ani nepil. Žádný odečet z expedičních zásob; množství použité vody stanice neznámé. Δ-47 zůstává v pokoji, zachoval i manifest generace 17 a další dřívější data. Žádná konvergence, reintegrace paměti či změna implantátu.",
+  "rolls": [],
+  "changes": [
+    "Rudolf ulehl a přibližně hodinu spal, krátký odpočinek dokončen; den 19, HP a denní schopnosti beze změny.",
+    "Δ-47 na výslovný pokyn rozbalil dostupný Memory Isolation Archive a ověřil integritu a offline dostupnost dat. Původní archiv a ostatní data zachována, žádná interpretace nebo přehrávání obsahu.",
+    "Kara odešla do sprchy a je po návratu v pokoji u druhého lůžka. Podle jejího sdělení Daniel připravil čaj v kuchyňce. Obsah archivu nečetla; čeká na společnou analýzu.",
+    "Rudolf, Kara a dron v nabídnutém dvoulůžkovém pokoji D-05. Daniel naposledy odešel do kuchyňky, přesná nynější poloha neověřena.",
+    "Žádný hod, konzumace hráče, spotřeba expedičních zásob, změna klíčů, konvergence, obnova paměti ani zásah do implantátu."
+  ],
+  "sources": [
+    "events/000097.json",
+    "events/000098.json",
+    "world/expedition-ds03.json",
+    "characters/rudolf.json",
+    "characters/kara.json",
+    "characters/delta-47.json",
+    "inventories/data.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

@@ -5,7 +5,7 @@
   "kind": "character_sheet",
   "portrait_ref": "characters/portraits/kara.webp",
   "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz.",
-  "location": "DS-03, uvnitř D-05 PERSONNEL FACILITIES u nabídnutého pokoje",
+  "location": "DS-03, uvnitř D-05 PERSONNEL FACILITIES v nabídnutém pokoji",
   "role": "Spojenkyně, analýza biologických vzorků",
   "relationship": "Vzájemná důvěra, společná historie; samostatná osobnost",
   "health": null,
@@ -60,7 +60,8 @@
     "Den 19, event 000095: Rudolf sdělil Mercerovi, že jej ani jiné osoby z doby před havárií osobně nepoznává a zná jen jména z registrů; vyjádřil mu důvěru. Mercer si Rudolfa nevybavuje, uvedl Wardovou jako vedoucí stanice a navrhl později hledat její služební záznamy. Kara navrhla společnou rekapitulaci znalostí po dokončení práce, Mercer souhlasil.",
     "Den 19, event 000096: Rudolf autorizoval aktivaci gen 18. Viděla COMMS_SYNC COMPLETE, peer authentication VERIFIED, Memory Isolation Archive ACCESS AVAILABLE, Convergence NOT INITIATED; pozornost Rudolfa obrátila na dostupnost archivu. Jeho obsah zatím nečetla. Všichni souhlasí s pozdějším společným rozhovorem.",
     "Den 19, event 000097: Δ-47 stáhl celý dostupný archiv izolace paměti RDF-ΔK452, úplnost exportu ověřena, obsah zatím neanalyzován. Daniel nabízí dvě lůžka v pravém křídle, teplou sprchu, pitnou vodu, trvanlivé potraviny a doprovod. Kara souhlasí s odpočinkem, nic zatím nespotřebováno.",
-    "Den 19, event 000098: S Danielem prošli do personálního zázemí D-05, viděli společenskou místnost a pokoj se dvěma lůžky. Daniel nabízí čaj a uvádí možnost zamknout pokoj zevnitř. Kara navrhla sprchu; žádný odpočinek ani spotřeba zatím."
+    "Den 19, event 000098: S Danielem prošli do personálního zázemí D-05, viděli společenskou místnost a pokoj se dvěma lůžky. Daniel nabízí čaj a uvádí možnost zamknout pokoj zevnitř. Kara navrhla sprchu; žádný odpočinek ani spotřeba zatím.",
+    "Den 19, event 000099: Rudolf chce archiv pročíst pouze společně s Karou. Δ-47 dokončil rozbalení a offline ověření souborů, žádný obsah nebyl interpretován. Rudolf spal asi hodinu, Kara se osprchovala, Daniel dle jejího sdělení připravil čaj."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -71,11 +72,11 @@
     "Zjistit, zda jejich uváznutí bylo úmyslné, nebo následkem nehody; posoudit případné riziko návratu mezi lidi.",
     "Soustředit další pátrání na DS-03 a přístup k archivu paměti, vynechat nepodstatné odbočky a nespouštět konvergenci bez pochopení následků."
   ],
-  "last_question": "Já bych si asi dala nejdřív tu sprchu. Nevadí?",
+  "last_question": "Tak co, vyspáno?",
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Přešla s ostatními do D-05 a prohlédla si nabídnutý pokoj. Navrhla, že by si dala nejprve sprchu, ptá se Rudolfa. Archiv dosud neanalyzován; neodpočívá.",
+  "current_activity": "Po sprše sedí na druhém lůžku, používá svůj datapad. Počkala na Rudolfovo probuzení, archiv nečetla. Chce jej analyzovat společně s Rudolfem.",
   "level": null,
   "xp": null,
   "species": "Human",

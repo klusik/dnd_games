@@ -1943,10 +1943,11 @@
       "kara_agrees_to_rest": true,
       "guide_offered": true,
       "player_followed": true,
-      "rest_started": false,
+      "rest_started": true,
       "consumption_confirmed": false,
       "certainty": "Mercerova nabídka a popis; stav zařízení, počet volných lůžek a množství zásob dosud osobně neověřeny.",
-      "arrival_event": "000098"
+      "arrival_event": "000098",
+      "rest_event": "000099"
     }
   },
   "engineering_approach": {
@@ -2003,7 +2004,7 @@
         "appearance": "Muž v tmavém pracovním skafandru, průhledné hledí, krátké prošedivělé vlasy a strniště",
         "held_object": "V pravé ruce předmět podobný diagnostickému přístroji, funkce neověřena",
         "initial_position": "U vnitřní strany rámu D-04, levá ruka opřená o rám",
-        "current_position": "Uvnitř D-05 PERSONNEL FACILITIES u nabídnutého pokoje",
+        "current_position": "Naposledy odešel do kuchyňky D-05; dle Kary tam připravil čaj, aktuální poloha neověřena",
         "identity": {
           "claimed_name": "Daniel Mercer",
           "claimed_role": "Maintenance Technician",
@@ -2221,21 +2222,21 @@
       }
     },
     "positions": {
-      "event": "000098",
-      "rudolf": "Uvnitř D-05 PERSONNEL FACILITIES u otevřeného nabídnutého dvoulůžkového pokoje",
-      "kara": "Uvnitř D-05 PERSONNEL FACILITIES u Rudolfa",
-      "drone": "Uvnitř D-05 PERSONNEL FACILITIES se skupinou, odpojen od konzole",
-      "mercer": "Uvnitř D-05 PERSONNEL FACILITIES u nabídnutého pokoje"
+      "event": "000099",
+      "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
+      "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 na druhém lůžku",
+      "drone": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu",
+      "mercer": "Naposledy odešel do kuchyňky D-05; dle Kary tam připravil čaj, aktuální poloha neověřena"
     },
     "certainty": "Kara vstoupila do D-04, Rudolf a Δ-47 se vrátili do D-02; rozvod zatím nezapnut, čeká na potvrzení.",
     "monitoring_split": {
       "event": "000086",
       "positions": {
-        "event": "000098",
-        "rudolf": "Uvnitř D-05 PERSONNEL FACILITIES u otevřeného nabídnutého dvoulůžkového pokoje",
-        "kara": "Uvnitř D-05 PERSONNEL FACILITIES u Rudolfa",
-        "drone": "Uvnitř D-05 PERSONNEL FACILITIES se skupinou, odpojen od konzole",
-        "mercer": "Uvnitř D-05 PERSONNEL FACILITIES u nabídnutého pokoje"
+        "event": "000099",
+        "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
+        "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 na druhém lůžku",
+        "drone": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu",
+        "mercer": "Naposledy odešel do kuchyňky D-05; dle Kary tam připravil čaj, aktuální poloha neověřena"
       },
       "route": [
         "D-04",
@@ -2254,7 +2255,7 @@
         "last_message": "Jo, za chvilku jsme tam."
       },
       "fault_history_review_result": null,
-      "last_update_event": "000098",
+      "last_update_event": "000099",
       "post_restoration_coordination": {
         "event": "000088",
         "reported_by": "Rudolf",
@@ -2358,26 +2359,47 @@
         "Rudolf",
         "Kara"
       ],
-      "rest_started": false
+      "rest_started": true,
+      "last_rest": {
+        "event": "000099",
+        "person": "Rudolf",
+        "duration_hours_approx": 1,
+        "completed": true,
+        "awake": true,
+        "mechanical_effects": "HP a denní schopnosti beze změny"
+      }
     },
     "hygiene": {
       "location": "Krátká chodba od společenské místnosti",
       "reported_available": true,
-      "function_tested": false
+      "function_tested": false,
+      "kara_shower": {
+        "event": "000099",
+        "completed_reported": true,
+        "observed_wet_hair": true,
+        "certainty": "Sdělení Kary a její viditelný stav po návratu"
+      }
     },
     "supplies": {
       "drinking_water_reported": true,
       "nonperishable_food_reported": true,
       "quantity": null,
       "tea_preparation_offered": true,
-      "consumed": false
+      "consumed": false,
+      "tea": {
+        "event": "000099",
+        "prepared_reported_by": "Kara",
+        "location": "Kuchyňka D-05",
+        "player_consumed": false,
+        "station_water_quantity": null
+      }
     },
     "positions": {
-      "event": "000098",
-      "rudolf": "Uvnitř D-05 PERSONNEL FACILITIES u otevřeného nabídnutého dvoulůžkového pokoje",
-      "kara": "Uvnitř D-05 PERSONNEL FACILITIES u Rudolfa",
-      "drone": "Uvnitř D-05 PERSONNEL FACILITIES se skupinou, odpojen od konzole",
-      "mercer": "Uvnitř D-05 PERSONNEL FACILITIES u nabídnutého pokoje"
+      "event": "000099",
+      "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
+      "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 na druhém lůžku",
+      "drone": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu",
+      "mercer": "Naposledy odešel do kuchyňky D-05; dle Kary tam připravil čaj, aktuální poloha neověřena"
     },
     "certainty": "Vstup a popsané prostory přímo pozorovány, nikoli podrobná prohlídka. Funkčnost zámku pokoje, sprchy, vody a stav zásob dosud neověřeny."
   }

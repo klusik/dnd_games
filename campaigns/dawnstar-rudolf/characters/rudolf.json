@@ -184,5 +184,14 @@
     "attributes_and_skills": "Nejnovější save rudolf_dawnstar_updated.txt a revize 29; žádné přepočítávání starších skillů.",
     "restored_features": "ChatGPT log.txt:2115-2124,5996,6132,15050-15052,15165-15175",
     "mechanical_defaults": "HP, AC a výchozí způsob útoku jsou explicitní prospektivní DM baseline, nikoli historická jistota."
+  },
+  "last_short_rest": {
+    "event": "000099",
+    "day": 19,
+    "hours_approx": 1,
+    "location": "D-05 PERSONNEL FACILITIES",
+    "completed": true,
+    "hp_changed": false,
+    "daily_abilities_reset": false
   }
 }
