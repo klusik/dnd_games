@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 95,
+  "revision": 96,
+  "day": 19,
+  "type": "generation_18_activation_and_comms_sync_completion",
+  "player_action": "„Jo, jak říká Kara, já byh to taky uvítal.“ Podívám se na Daniela: „Takže biometrické potvrzení, jdeme na to...“ a přiložím ruku. OOC: Načíst aktualizovanou metodiku z main (AGENTS.md, system/protocol.md, rules.md, dm-style.md, resume-prompt.md) a aplikovat ji bez prozrazení zápletek.",
+  "dm_response": "Rudolf souhlasil se společným pozdějším rozhovorem, potvrdil úmysl aktivovat novou generaci a přiložil ruku k biometrické čtečce. Čtečka pípla, kontrolka zezelenala. Daniel: „Autorizace prošla. Generace osmnáct je aktivní.“ Posadil se k vedlejší konzoli a v rámci dohodnutého postupu zahájil ověření komunikace mezi uzly. Asi po minutě: „DS-01 odpovídá. Podpis sedí.“ Kara vstala a přišla ke konzoli. Zanedlouho přišla i platná odpověď DS-Δ2. Výpis hlásí DS-01, DS-03 a DS-Δ2 synchronizované v gen 18, COMMS_SYNC COMPLETE, Peer authentication VERIFIED, Memory Isolation Archive ACCESS AVAILABLE, Convergence NOT INITIATED. Kara chytila Rudolfa za předloktí, ukázala na dostupnost archivu: „Rudolfe, podívej!“ Daniel se opřel v židli: „Tak komunikační část máme hotovou.“ Promnul si oči, protáhl ramena: „Mimochodem, jak dlouho už jste dneska na nohou? Já bych si docela rád dal něco k pití.“ Na hlavní konzoli se zpřístupnil odkaz na archiv izolace paměti subjektu RDF-ΔK452, lze jej otevřít přímo odsud. Hráč jej zatím neotevřel. Úspěch lokální autorizace, aktivace a handshake potvrzen systémovým výpisem, centrální validace nebyla znovu zkoušena, globální uplink není potvrzen. Žádná konvergence, obnova paměti ani změna implantátu. Přesná délka úkonu neznámá, řádově několik minut. Δ-47 zůstává u konzole, záloha gen 17 nedotčena. Bez hodu. OOC: Na žádost hráče byly znovu přečteny AGENTS.md, system/protocol.md, rules.md, dm-style.md a resume-prompt.md ze stejného aktuálního SHA; metodika sama nemění kánon ani mechaniky.",
+  "rolls": [],
+  "changes": [
+    "Rudolf schválil pozdější společný rozhovor a výslovně přiložil ruku k biometrické čtečce; autorizace aktivace přijata.",
+    "Gen 18 aktivní na DS-03; v dohodnutém rozsahu Mercer provedl autentizaci peerů. Výpis hlásí oba vzdálené uzly ověřené v gen 18 a COMMS_SYNC COMPLETE. Není to potvrzení obnovy centrálního uplinku.",
+    "Na hlavní konzoli dostupný odkaz na Memory Isolation Archive RDF-ΔK452, stav ACCESS AVAILABLE. Samotný archiv zatím neotevřen, jeho obsah ani autorizační záznam izolace paměti nepřečten. Cíl obnovení COMMS_SYNC dosažen.",
+    "Kara vstala ze židle a přišla k Rudolfovi u hlavní konzole; Daniel sedí u vedlejší konzole, požádal o běžný rozhovor ohledně doby bdění a vyjádřil přání napít se. Dříve navržený debrief všemi třemi odsouhlasen, dosud nezahájen.",
+    "Bez konvergence, obnovy vzpomínek, zásahu do implantátu, změny zdraví nebo inventáře. Rutinní schválená operace bez hodu, žádný čekající hod."
+  ],
+  "sources": [
+    "events/000062.json",
+    "events/000069.json",
+    "events/000072.json",
+    "events/000091.json",
+    "events/000092.json",
+    "events/000093.json",
+    "events/000095.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
