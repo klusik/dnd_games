@@ -2222,9 +2222,9 @@
       }
     },
     "positions": {
-      "event": "000101",
+      "event": "000105",
       "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
-      "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu s datapadem",
+      "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 stojí s prázdným hrnkem",
       "drone": "V nabídnutém pokoji D-05 u stolu, připojen k datapadu Kary",
       "mercer": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena"
     },
@@ -2232,9 +2232,9 @@
     "monitoring_split": {
       "event": "000086",
       "positions": {
-        "event": "000101",
+        "event": "000105",
         "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
-        "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu s datapadem",
+        "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 stojí s prázdným hrnkem",
         "drone": "V nabídnutém pokoji D-05 u stolu, připojen k datapadu Kary",
         "mercer": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena"
       },
@@ -2255,7 +2255,7 @@
         "last_message": "Jo, za chvilku jsme tam."
       },
       "fault_history_review_result": null,
-      "last_update_event": "000101",
+      "last_update_event": "000105",
       "post_restoration_coordination": {
         "event": "000088",
         "reported_by": "Rudolf",
@@ -2448,13 +2448,20 @@
           "source": "Původní čaj ze zásob DS-03",
           "taste_unchanged": true,
           "chemical_composition_verified": false
+        },
+        "kara_finished": {
+          "event": "000105",
+          "cups": 1,
+          "volume": null,
+          "source": "Zásoby DS-03",
+          "player_finished": false
         }
       }
     },
     "positions": {
-      "event": "000101",
+      "event": "000105",
       "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
-      "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu s datapadem",
+      "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 stojí s prázdným hrnkem",
       "drone": "V nabídnutém pokoji D-05 u stolu, připojen k datapadu Kary",
       "mercer": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena"
     },
@@ -2493,7 +2500,15 @@
         "kara_willing_to_disclose_own_supervisor_role": true,
         "rudolf_memory_and_implant_disclosure": "Na rozhodnutí Rudolfa",
         "disclosure_to_mercer_performed": false,
-        "mercer_present": false
+        "mercer_present": false,
+        "latest": {
+          "event": "000105",
+          "player_position": "Důvěra v Daniela, zvažuje sdělit všechna zjištění, včetně implantátu; definitivní rozsah neurčen.",
+          "kara_position": "Připomíná možnost strachu neinformované osoby, souhlasí s dosavadní spoluprací, navrhuje nejprve vyslechnout Danielův příběh.",
+          "disclosure_performed": false,
+          "return_to_mercer_proposed": true,
+          "player_followed": false
+        }
       }
     }
   }

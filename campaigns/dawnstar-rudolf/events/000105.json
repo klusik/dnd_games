@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 104,
+  "revision": 105,
+  "day": 19,
+  "type": "discussion_of_trust_and_disclosure",
+  "player_action": "„Asi tak :-)“ Usměju se na Karu.\n\n„Co se těch vzpomínek týče, řekl bych mu všechno krom Omega Six... asi. Nebo možná i to, však je to jedno. Co se nejhoršího může stát? Buď o tom něco ví a třeba nám pomůže, anebo o tom ví a čeká na možnost, jak se nás zbavit. Anebo o tom neví a pak mu bude jedno, jestli se to dozví či nikoliv, ne?“\n\nZamyslím se. „A Daniel nevypadá, nepůsobí, že by byl nějaký... zlořád či tak něco, prostě týpek s technikou, no.“ :-)",
+  "dm_response": "Rudolf se usmál na Karu a uvažoval o sdělení téměř všech zjištění Danielovi, případně i informací o implantátu. Popsal několik možných reakcí Daniela a svůj dojem, že jde spíše o běžného technika. Kara jej opravila: „GAMMA-six myslíš? OMEGA je ten uzamčený oddíl,“ a usmála se. „Ale ještě je tu čtvrtá možnost. Že o tom nic neví, dozví se to od nás a začne se nás bát. Já nevím, jak běžné takové implantáty mezi zaměstnanci Siriusu byly.“ Dopila čaj, položila hrnek na stůl. „Jinak s tebou souhlasím. Daniel nám zatím pomáhal a docela dost jsme toho společně dokázali. Jen bych mu nejdřív nechala prostor, aby nám sám něco pověděl. Celou dobu se totiž bavíme hlavně o nás dvou.“ Vstala, vzala prázdný hrnek, usmála se: „Tak co, půjdeme za naším technikem?“ Rudolfovo sdělení je úvaha, nikoli závazné rozhodnutí o rozsahu předávaných informací. Daniel dosud nebyl informován. Kara dopila původní čaj, přesný objem neznámý, Rudolfův hrnek nebyl potvrzen jako dopitý. Nikdo ještě neopustil pokoj, archiv ani implantát nezměněny. Bez hodu nebo nového pozorovaného příznaku. Krátký rozhovor, přesný čas neurčen.",
+  "rolls": [],
+  "changes": [
+    "Rudolf vyjádřil příznivý dojem z Daniela a zvažuje otevřené sdílení zjištění včetně informací o implantátu, rozsah zatím neurčil definitivně.",
+    "Kara připomněla rozdíl mezi GAMMA-six a OMEGA, upozornila na možnou reakci člověka neznalého implantátu a navrhla nejdřív vyslechnout Danielův vlastní příběh.",
+    "Kara dopila svůj čaj, vstala s prázdným hrnkem a pozvala Rudolfa k návratu za Danielem. Rudolf zatím neodešel, jeho hrnek není potvrzen jako dopitý.",
+    "Danielovi zatím nebyly sděleny žádné další informace; archiv, HP, implantát, denní schopnosti, expediční zásoby beze změny. Bez hodu."
+  ],
+  "sources": [
+    "events/000095.json",
+    "events/000101.json",
+    "events/000104.json",
+    "characters/gamma-six.json",
+    "characters/kara.json",
+    "world/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
