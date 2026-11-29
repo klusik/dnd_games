@@ -1614,24 +1614,22 @@
         },
         "entry_permission": "VERBAL; CONDITIONAL WEAPONS LOWERED",
         "reply": "Dobře, pojďte dál. Ale držte prosím zbraně dole.",
-        "question": "Jak dlouho už jste na téhle planetě?",
+        "question": "Jak jste na tom s elektronikou?",
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000078",
-          "rudolf_disclosure": "Rudolf sdělil neznámému muži, že s Karou zde ztroskotali, pravděpodobně tu již byli, ale moc si to nevybavují. Žádná jména, délka pobytu, podrobnosti amnézie, implantátu, archivu, lodi nebo záměrů mu zatím nebyly sděleny.",
-          "claimed_name": "Daniel Mercer",
-          "claimed_role": "technik údržby",
+          "event": "000079",
+          "rudolf_and_kara_disclosure": "Rudolf sdělil Mercerovi, že našli 4B a DS-01, kde provedli reseed systémů pro obnovení provozu, a vyslovil hypotézu, že tím rozbili klíče ostatních uzlů. Kara následně sama sdělila, že v komunikačním středisku našli neúplný přechodový záznam s chybějícím posledním blokem. Délka pobytu, jména skupiny, implantát, archiv vzpomínek, zálohy ani detaily lodi nebyly sděleny.",
           "claims": [
-            "Rudolfa ani Karu si nevybavuje",
-            "Pracuje převážně v technické sekci nebo u antén",
-            "S výzkumníky moc nepřicházel do styku",
-            "Nějakou dobu doufá v přílet někoho",
-            "Nemůže se dovolat na centrálu"
+            "Pozoroval požadavky s novou generací klíčů a nevěděl, kdo probudil DS-01.",
+            "Zná neúplný přechodový záznam.",
+            "Tvrdí, že kufřík u komunikačního racku je jeho a používá jej k diagnostice provozu sítě.",
+            "Tvrdí, že odpojil jednu napájecí větev kvůli opakovanému vybavení ochrany a od té doby nemá přístup k části lokálních dat.",
+            "Domnívá se, že samotné klíče reseedem nejspíš nebyly rozbity."
           ],
-          "observed_action": "Spustil ruku s přístrojem podél těla, prohlédl si oba, odkašlal si.",
-          "question": "Jak dlouho už jste na téhle planetě?",
-          "certainty": "Vlastní tvrzení mluvčího, odpovídající jméno a role v lokální cache neprokazují totožnost ani pravdivost ostatních tvrzení. Vazba na AUTH-019 a kufřík není potvrzena."
+          "observed_action": "Zarazil se, podíval na přístroj, povzdechl si a ukázal přístrojem do technické sekce.",
+          "question": "Jestli se trochu vyznáte v elektronice, docela bych ocenil druhý pár rukou. Jak jste na tom?",
+          "certainty": "Tvrzení muže, který se představil jako Daniel Mercer, dosud nejsou nezávisle ověřena. Výpověď o kufříku a napájení odpovídá dříve pozorovaným servisním logům a výpisu odpojené větve, ale neprokazuje osobní použití AUTH-019, totožnost postavy na kamerovém záznamu, fyzickou příčinu vybavení ochrany, bezpečnost opětovného zapnutí ani správnou generaci klíčů."
         }
       }
     },
@@ -1641,6 +1639,6 @@
       "kara": "Pravá chodba DS-03, u D-04 ENGINEERING & MAINTENANCE, před Rudolfem, hlaveň sklopená",
       "drone": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, se skupinou"
     },
-    "certainty": "Pozorování před D-04; muž se ústně identifikoval jako Daniel Mercer, technik údržby, odpovídá profilu P-004 bez nezávislé identifikace. Nikdo ze skupiny nevstoupil. Výzbroj, další osoby, vnitřní dispozice a rozvaděč neověřeny."
+    "certainty": "Vizuální a slovní kontakt před D-04; vlastní tvrzení Mercera o kufříku, napájecí větvi a vybavování ochrany jsou neověřena, viz latest_exchange 000079. Nikdo ze skupiny nevstoupil."
   }
 }

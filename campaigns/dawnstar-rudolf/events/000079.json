@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 78,
+  "revision": 79,
+  "day": 19,
+  "type": "engineering_threshold_reseed_disclosure_and_repair_offer",
+  "player_action": "„Našli jsme 4B a pak biolaborku, DS-01, tam jsme reseedli systémy, aby se to nahodilo, ale vypadá to, že tím se rozbily klíče ke všemu ostatnímu...“",
+  "dm_response": "Rudolf sdělil Mercerovi, že našli 4B a DS-01, kde provedli reseed systémů pro obnovení provozu, a vyslovil hypotézu, že tím rozbili klíče ostatních uzlů. Kara následně sama sdělila, že v komunikačním středisku našli neúplný přechodový záznam s chybějícím posledním blokem. Délka pobytu, jména skupiny, implantát, archiv vzpomínek, zálohy ani detaily lodi nebyly sděleny. Mercer se zarazil: „Počkat. Vy jste spustili SEED_REBOOT na DS-01?“ Podíval se na diagnostický přístroj a znovu na oba. „Tak to jste mi právě vysvětlili jednu záhadu. Začaly sem chodit požadavky s novou generací klíčů a já vůbec netušil, kdo ten uzel probudil.“ Kara: „V komunikačním středisku jsme našli neúplný přechodový záznam. Chybí poslední blok.“ Mercer: „Ano, o tom vím. Ten kufřík u komunikačního racku je můj. Snažím se zjistit, co všechno ještě po síti prochází.“ Povzdechl si. „Ale klíče jste nejspíš nerozbili. Problém je tady v napájení. Musel jsem odpojit jednu větev, protože opakovaně vybavovala ochrana. Od té doby se nemůžu dostat ani k části místních dat.“ Ukázal přístrojem za sebe do technické místnosti. „Jestli se trochu vyznáte v elektronice, docela bych ocenil druhý pár rukou. Jak jste na tom?“ Tvrzení muže, který se představil jako Daniel Mercer, dosud nejsou nezávisle ověřena. Výpověď o kufříku a napájení odpovídá dříve pozorovaným servisním logům a výpisu odpojené větve, ale neprokazuje osobní použití AUTH-019, totožnost postavy na kamerovém záznamu, fyzickou příčinu vybavení ochrany, bezpečnost opětovného zapnutí ani správnou generaci klíčů. Skupina stále před prahem, žádná další akce.",
+  "rolls": [],
+  "changes": [
+    "Mercer obdržel informace o 4B, DS-01, SEED_REBOOT a od Kary o neúplném přechodovém záznamu. Délka pobytu ani citlivé podrobnosti neprozrazeny.",
+    "Mercer prohlásil kufřík za vlastní, přiznal odpojení větve kvůli vybavování ochrany a nabídl spolupráci. Tvrzení neověřena, příčina poruchy dosud nezjištěna.",
+    "Rutinní rozhovor bez hodu, Kara aktualizovala znalosti. Žádný vstup do technické sekce, změna poloh, konfigurace, napájení, zdraví, inventáře, doložené spotřeby, klíčů, synchronizace či konvergence."
+  ],
+  "sources": [
+    "events/000064.json",
+    "events/000067.json",
+    "events/000073.json",
+    "events/000074.json",
+    "events/000078.json",
+    "history.md",
+    "characters/kara.json",
+    "world/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
