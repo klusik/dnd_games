@@ -2411,6 +2411,29 @@
           "unit": "část hrnku",
           "source": "Zásoby DS-03; ne expediční zásoby",
           "certainty": "Rudolf usrkl, Kara se napila; žádný celý hrnek potvrzen."
+        },
+        "provenance_review": {
+          "event": "000103",
+          "reported_by": "Kara",
+          "prepared_by": "Daniel Mercer dle Kary",
+          "preparation_witnessed": false,
+          "tea_ready_in_pot_when_kara_arrived": true,
+          "poured_by": "Kara",
+          "cups_origin": "Skříňka, vypadaly čistě",
+          "cups_rinsed_by_kara": false,
+          "suspicious_activity_observed_by_kara": false,
+          "sensory_observation": {
+            "observer": "Rudolf",
+            "taste": "Mírně nahořklý, běžný černý čaj",
+            "unusual_aftertaste": false,
+            "mouth_burning": false,
+            "chemical_composition_verified": false,
+            "additional_sip": false
+          },
+          "certainty": "Kařino svědectví a Rudolfovy bezprostřední smyslové vjemy; neprokazují chemické složení ani nepřítomnost cizorodých látek.",
+          "kara_stopped_drinking": true,
+          "proposed_own_tea": true,
+          "own_tea_prepared": false
         }
       }
     },

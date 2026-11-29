@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 102,
+  "revision": 103,
+  "day": 19,
+  "type": "tea_provenance_and_sensory_check",
+  "player_action": "Zadívám se na Karu: „Kdo dělal ten čaj? Mělas ho celou dobu pod kontrolou? Byly hrnečky vymyté? Nebyla šance, že bydo toho Daniel... něco dal? Neříkám, že dal, ale chytla mě teď nějaká paranoia...“ a zkouším po chuti poznat, jestli tam něco v něm není.",
+  "dm_response": "Rudolf se Kary zeptal, kdo připravil čaj, zda ho měla stále pod kontrolou, zda byly hrnky vymyté a zda měl Daniel možnost do něj něco přidat. Výslovně neobvinil Daniela, vyjádřil vlastní podezření a zkoumal chuť již vypitého doušku. Kara položila hrnek: „Daniel ho uvařil, zatímco jsem byla ve sprše. Když jsem přišla do kuchyňky, byl už hotový v konvici. Oba hrnky jsem nalévala sama. Vzala jsem je ze skříňky, vypadaly čistě, ale znovu jsem je nevymývala.“ „Takže ne, celou dobu jsem ho pod kontrolou neměla. Nic podezřelého jsem ale neviděla.“ Rudolf vnímal mírně nahořklou chuť běžného černého čaje, žádnou neobvyklou pachuť ani pálení v ústech. Samotná chuť nevylučuje cizorodé látky, žádná chemická analýza ani další ochutnávání neprovedeny. Kara přitáhla svůj hrnek blíž, dále nepila. „Jestli chceš, uděláme si vlastní. Máme přece vodu ze základny. Nemusíme kvůli tomu Daniela hned z něčeho podezírat.“ Kařin popis přípravy je její svědectví, nikoli nezávisle ověřený průběh. Voda ze základny je v expedičních zásobách DBE/SRV, její přesné rozdělení a přítomnost v pokoji neověřeny. Nikdo neodešel, nový čaj nepřipraven, žádný další doušek Rudolfa, nový příznak ani mechanický postih. Žádný hod: dostupná běžná smyslová informace sama nezajišťuje spolehlivou detekci složení. Daniel není přítomen ani informován o podezření.",
+  "rolls": [],
+  "changes": [
+    "Rudolf se dotázal na původ čaje a možnost jeho kontaminace, nikoho neobvinil.",
+    "Kara popsala přípravu: Daniel uvařil čaj během její sprchy, ona nalila oba hrnky z konvice a čistě vypadající hrnky znovu nemyla. Neviděla celou přípravu ani nic podezřelého. Jde o její svědectví.",
+    "Rudolf při soustředění na chuť dřívějšího doušku nevnímá neobvyklou pachuť ani pálení, pouze mírně nahořklou chuť černého čaje. Chemické složení neověřeno; smyslový vjem nepotvrzuje bezpečnost.",
+    "Kara dále nepije a navrhuje případně připravit vlastní čaj z expediční vody. Návrh neproveden, zásoby beze změny, žádný další příjem tekutin, hod, změna HP, implantátu nebo konvergence."
+  ],
+  "sources": [
+    "events/000097.json",
+    "events/000099.json",
+    "events/000100.json",
+    "events/000102.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
