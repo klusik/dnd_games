@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 87,
+  "revision": 88,
+  "day": 19,
+  "type": "restoration_status_report_and_transfer_check_proposal",
+  "player_action": "„Vše vypadá rozběhnutě, online, online, normal, energized, session unlocked“, takže asi dobré, ne? Mám se vrátit?",
+  "dm_response": "Rudolf přes komunikátor sdělil stav obou služeb ONLINE, ochrany NORMAL, větve ENERGIZED a relace UNLOCKED a zeptal se, zda se má vrátit. Daniel: „Výborně, tak to vypadá, že jsme našli skutečnou příčinu výpadku. Ještě bych chvíli sledoval zatížení, ale kvůli tomu se vracet nemusíte.“ Kara: „Zůstaň zatím u konzole, prosím. Zkus se podívat do COMMUNICATION LOG, jestli se obnovil přenos toho čtvrtého bloku. My za tebou přijdeme, až tady skončíme.“ Daniel: „A pokud už máte všechny čtyři bloky, ověřte nejdřív podpis přechodového záznamu. Samotný příjem dat ještě neznamená, že je můžeme bezpečně použít.“ V komunikačním středisku je o poznání hlučněji kvůli nově běžícím ventilátorům; na displeji stále PROTECTION STATUS: NORMAL. Přenos, dostupnost obsahu a validace podpisu dosud neověřeny. Nikdo se nepřesunul, konzole zůstává na POWER DISTRIBUTION, žádný příkaz dronu ani manipulace s kufříkem. Návrhy NPC nejsou akcí hráče; čeká na jeho volbu.",
+  "rolls": [],
+  "changes": [
+    "Rudolf sdělil výsledky živého výpisu Kaře a Mercerovi.",
+    "Mercer navrhuje pokračovat v krátkém sledování zatížení u rozvaděče; Kara navrhuje Rudolfovi otevřít COMMUNICATION LOG a po dokončení monitoringu přijít za ním. Mercer doporučuje ověřit podpis před použitím úplného záznamu.",
+    "Ochrana na konzoli stále NORMAL. Žádný nový přenos, čtení obsahu ani validace podpisu nebyly ověřeny; žádná změna klíčů, synchronizace či konvergence.",
+    "Pozice skupiny beze změny, žádný čekající hod; pouze krátká radiová výměna, přesný čas neurčen."
+  ],
+  "sources": [
+    "events/000073.json",
+    "events/000085.json",
+    "events/000087.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

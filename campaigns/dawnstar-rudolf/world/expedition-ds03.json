@@ -1532,13 +1532,13 @@
         "certainty": "Kara přečetla lokální diagnostiku a slovně sdělila Rudolfovi, že přijímač větších datových přenosů a úložiště jsou napájeny ze stejné odpojené distribuční větve a rozvaděč se nachází v technické sekci. Jde o výpis systému; fyzický stav, příčina odpojení, průchodnost technické sekce, bezpečnost a možnost obnovení napájení nejsou ověřeny. Žádné ovládání napájení."
       },
       "last_attended": {
-        "event": "000087",
+        "event": "000088",
         "status": "ATTENDED",
         "observed_by": "rudolf",
         "view": "POWER DISTRIBUTION",
         "session": "UNLOCKED",
         "configuration_changed": false,
-        "certainty": "Živá stavová změna pozorována, jiné nabídky neotevřeny."
+        "certainty": "Ochrana stále NORMAL; jiné nabídky neotevřeny."
       },
       "power_restoration_report": {
         "event": "000087",
@@ -1891,10 +1891,31 @@
       "radio": {
         "kara_to_rudolf": "RECEIVED",
         "rudolf_to_kara": "RECEIVED",
-        "last_message": "U nás to zatím vypadá dobře. Co vidíš na konzoli?"
+        "last_message": "A pokud už máte všechny čtyři bloky, ověřte nejdřív podpis přechodového záznamu. Samotný příjem dat ještě neznamená, že je můžeme bezpečně použít."
       },
       "fault_history_review_result": null,
-      "last_update_event": "000087"
+      "last_update_event": "000088",
+      "post_restoration_coordination": {
+        "event": "000088",
+        "reported_by": "Rudolf",
+        "received_by": [
+          "Kara",
+          "Daniel Mercer"
+        ],
+        "reported_status": {
+          "branch": "ENERGIZED",
+          "bulk_data_rx": "ONLINE",
+          "data_center_storage": "ONLINE",
+          "protection": "NORMAL",
+          "session": "UNLOCKED"
+        },
+        "mercer_plan": "Krátce sledovat zatížení větve v D-04.",
+        "kara_plan": "Zůstat zatím u Mercera, přijít za Rudolfem po dokončení monitoringu.",
+        "proposed_player_action": "Otevřít COMMUNICATION LOG, ověřit přenos bloku 04 a případně podpis úplného přechodového záznamu.",
+        "player_action_started": false,
+        "protection_last_observed": "NORMAL",
+        "certainty": "Výsledky byly sděleny přes komunikátor; přenos a dlouhodobá stabilita dosud neověřeny."
+      }
     },
     "power_restoration": {
       "event": "000087",

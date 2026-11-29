@@ -49,7 +49,8 @@
     "Den 19, event 000084: slyšela Rudolfův návrh odpojit podezřelý modul a Mercerovo vysvětlení, že samotné odpojení nerozliší příčinu. Mercer po cca čtyřech minutách předložil srovnávací izolovaný test: původní modul REFERENCE B OUT OF RANGE / FAIL, náhradní VALID / PASS. Původní modul vyjmutý, náhradní nenamontovaný; stav dalších zařízení neověřen. Kara se potěšila, že se zřejmě jedná o vyměnitelnou jednotku. Sama nevstoupila, historii poruch zatím nedostala.",
     "Den 19, event 000085: Mercer namontoval náhradní modul, oznámil úspěšný vestavěný test, větev stále odpojená. Požádal Rudolfa o sledování komunikační konzole při obnově napájení. Kara navrhla zůstat s Mercerem, studovat historii poruch a poslat Δ-47 s Rudolfem. Provoz pod zátěží neověřen.",
     "Den 19, event 000086: Rudolf schválil rozdělení a odešel s Δ-47 do D-02. Kara vstoupila za Mercerem do D-04, ohlásila jeho připravenost a požádala Rudolfa o potvrzení. Zpětný příjem dosud neověřen, větev nezapnuta.",
-    "Den 19, event 000087: Rudolf potvrdil připravenost a Mercer zapnul větev, oznámil shodu obou proudových čidel a že ochrana drží. Kara se zeptala na výpis komunikační konzole; Rudolf jí zatím jeho obsah nesdělil."
+    "Den 19, event 000087: Rudolf potvrdil připravenost a Mercer zapnul větev, oznámil shodu obou proudových čidel a že ochrana drží. Kara se zeptala na výpis komunikační konzole; Rudolf jí zatím jeho obsah nesdělil.",
+    "Den 19, event 000088: Rudolf ohlásil obě služby ONLINE, ochranu NORMAL, větev ENERGIZED a relaci UNLOCKED. Kara navrhla kontrolu bloku 04 v COMMUNICATION LOG, Mercer doporučil před použitím kompletního záznamu ověřit podpis. Přenos a skutečná dostupnost obsahu zatím neověřeny."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -60,11 +61,11 @@
     "Zjistit, zda jejich uváznutí bylo úmyslné, nebo následkem nehody; posoudit případné riziko návratu mezi lidi.",
     "Soustředit další pátrání na DS-03 a přístup k archivu paměti, vynechat nepodstatné odbočky a nespouštět konvergenci bez pochopení následků."
   ],
-  "last_question": "U nás to zatím vypadá dobře. Co vidíš na konzoli?",
+  "last_question": null,
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Zůstává s Mercerem v D-04 při obnově napájení. Po jeho oznámení o zapnutí a shodě čidel žádá Rudolfa o stav na konzoli. Výsledek historie poruch zatím nesdělila.",
+  "current_activity": "Po Rudolfově hlášení úspěšného rozběhu služeb zůstává v D-04 s Mercerem při krátkém monitoringu zátěže. Navrhla Rudolfovi kontrolu přenosu čtvrtého bloku v COMMUNICATION LOG a oznámila, že za ním přijdou po dokončení práce. Výsledky historie poruch dosud nesdělila.",
   "level": null,
   "xp": null,
   "species": "Human",
