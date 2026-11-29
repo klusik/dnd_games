@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 107,
+  "revision": 108,
+  "day": 19,
+  "type": "mercer_interest_in_identity_records",
+  "player_action": "„Jo, taky nám to závidím,“ pousměju se směrem ke Kaře. „Měsíc tady v pustině a sám? Máte můj obdiv to takhle zvládnout. Bohužel ani jedno z těch jmen mi nic neříká, kromě záznamů z konzolí personálních databází.“\n\nPodívám se na Karu. „V tom terminálu před tím jsme našli dost informací o nás samotných, jak se podařilo znovu propojit všechny bloky. Za to bychom vám chtěli poděkovat.“\n\nTrošku čekám, jestli Daniel projeví zájem, abych tu myšlenku rozvinul.",
+  "dm_response": "Rudolf se pousmál na Karu, ocenil Danielovu schopnost zvládnout měsíc o samotě, uvedl, že jména zná pouze z personálních databází, a poděkoval mu za obnovení spojení, díky němuž s Karou získali informace sami o sobě. Vyčkal na Danielův zájem. Daniel mávl rukou: „Nemáte zač. Kdybyste nepřijeli, nejspíš bych tu pořád zkoušel rozchodit něco, co jsem sám opravit nemohl.“ Při zmínce o záznamech zpozorněl: „Počkejte, o vás samotných? Vy jste tedy oba byli součástí zdejšího projektu?“ Kara přikývla: „Podle dokumentů jsem měla oprávnění Supervisor-5. Víc si zatím nevybavuju.“ Daniel se zamyslel a odložil hrnek: „Supervisor-5? Tak to jste byla dost vysoko nade mnou. Co dalšího jste o sobě zjistili?“ Střídavě se díval na oba, projevil zájem. Danielovo porovnání úrovně oprávnění s jeho vlastní funkcí je jeho vyjádření, nikoli doložení přesné hierarchie, rozsahu pravomocí nebo znalosti Kařiny totožnosti. Získal informaci o Kařině archivně doloženém oprávnění a o existenci záznamů o obou. Obsah archivu, izolace paměti, implantát a další identifikátory mu dosud nebyly sděleny. Bez hodu, přesunu, změny zdraví, zásob, archivu či mechanického stavu. Krátký rozhovor, čas neurčen.",
+  "rolls": [],
+  "changes": [
+    "Rudolf poděkoval Danielovi, sdělil, že po synchronizaci s Karou získali informace o sobě, a vyčkal na jeho reakci.",
+    "Daniel projevil zájem a zeptal se na jejich účast v projektu a další zjištění.",
+    "Kara Danielovi sdělila vlastní archivní oprávnění Supervisor-5 a že si okolnosti nevybavuje. Daniel uvedl, že šlo o oprávnění vyšší než jeho vlastní; konkrétní rozsah a hierarchie neověřeny.",
+    "Obsah soukromého archivu, izolace paměti, implantát a další citlivé údaje zůstávají nesděleny; rozhodnutí o jejich sdělení náleží Rudolfovi. Bez hodu a změn mechanického stavu."
+  ],
+  "sources": [
+    "events/000101.json",
+    "events/000104.json",
+    "events/000105.json",
+    "events/000106.json",
+    "events/000107.json",
+    "characters/kara.json",
+    "world/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

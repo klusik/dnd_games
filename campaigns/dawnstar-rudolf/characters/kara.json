@@ -68,7 +68,8 @@
     "Den 19, event 000103: Rudolf se obává možné kontaminace čaje, Daniela neobvinil. Kara uvedla, že čaj připravil Daniel během její sprchy, ona jej nalila z konvice do dvou čistě vypadajících hrnků ze skříňky, které znovu nevymývala. Nic podezřelého neviděla, přípravu nepozorovala celou. Navrhla vlastní čaj, zatím nepřipraven.",
     "Den 19, event 000104: Rudolf odmítl připravovat nový čaj a rozhodl se Danielovi prozatím důvěřovat, oba se znovu napili. Kara je ochotna Danielovi říci o své roli supervizorky, sdělení údajů o Rudolfově paměti a implantátu nechává na něm. Daniel dosud neinformován.",
     "Den 19, event 000105: Rudolf zvažuje otevřené sdělení dosavadních zjištění Danielovi, včetně implantátu, rozsah ještě neurčil. Kara připomněla rozdíl mezi GAMMA-six a OMEGA a možnost, že neinformovaného člověka implantát vyděsí. Navrhla nejprve vyslechnout Danielův příběh. Dopila čaj a navrhla návrat za Danielem.",
-    "Den 19, event 000106: Mercer uvedl přes dva roky na DS-03, spolupráci s Nadiou Chenovou a odjezd ostatních asi před měsícem na pokyn Wardové, cíl nezná. Tvrdí, že měl stanici udržet v provozu a zůstal bez dopravy a spojení. Svědectví zatím neověřeno. Danielovi zatím neřekli nic o soukromém archivu ani implantátu."
+    "Den 19, event 000106: Mercer uvedl přes dva roky na DS-03, spolupráci s Nadiou Chenovou a odjezd ostatních asi před měsícem na pokyn Wardové, cíl nezná. Tvrdí, že měl stanici udržet v provozu a zůstal bez dopravy a spojení. Svědectví zatím neověřeno. Danielovi zatím neřekli nic o soukromém archivu ani implantátu.",
+    "Den 19, event 000108: Rudolf poděkoval Danielovi za obnovu spojení a zmínil získané informace o nich. Kara mu sdělila oprávnění Supervisor-5; Daniel reagoval, že šlo o vysoké oprávnění vzhledem k jeho funkci, a zajímal se o další zjištění. Přesný rozsah role stále neověřen, další obsah nesdělen."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -83,7 +84,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Sedí u jídelního stolu s Danielem a Rudolfem, zahájila společný rozhovor otázkou na jeho práci a osud ostatních.",
+  "current_activity": "Sedí u jídelního stolu v D-05 s Rudolfem a Danielem. Sdělila vlastní archivní oprávnění Supervisor-5, obsah archivu a informace o Rudolfově implantátu zatím nesdělila.",
   "level": null,
   "xp": null,
   "species": "Human",

@@ -2025,10 +2025,10 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000106",
-          "mercer_response": "Přes dva roky na DS-03, původně půlroční kontrakt dvakrát prodloužen. Pracoval s Nadiou, ostatní dle něj odjeli na pokyn Wardové asi před měsícem služebním terénním vozidlem, měl udržet stanici v provozu. Cíl nezná, od té doby bez kontaktu. Zachytil požadavky DS-01.",
-          "question": null,
-          "certainty": "Svědectví Mercera, nikoli nezávislé ověření odjezdu, doby pobytu, cíle nebo osudu ostatních."
+          "event": "000108",
+          "mercer_response": "Poděkování za spolupráci, zájem o účast obou v projektu; Supervisor-5 podle něj vysoko nad jeho vlastní funkcí.",
+          "question": "Co dalšího jste o sobě zjistili?",
+          "certainty": "Přímá výpověď Mercera; přesná hierarchie a rozsah oprávnění nejsou doloženy."
         },
         "personnel_departure_account": {
           "event": "000106",
@@ -2536,10 +2536,12 @@
           "event": "000105",
           "player_position": "Důvěra v Daniela, zvažuje sdělit všechna zjištění, včetně implantátu; definitivní rozsah neurčen.",
           "kara_position": "Připomíná možnost strachu neinformované osoby, souhlasí s dosavadní spoluprací, navrhuje nejprve vyslechnout Danielův příběh.",
-          "disclosure_performed": false,
+          "disclosure_performed": true,
           "return_to_mercer_proposed": true,
           "player_followed": true,
-          "return_event": "000106"
+          "return_event": "000106",
+          "disclosure_event": "000108",
+          "disclosed_scope": "Existence osobních záznamů, Kařino oprávnění Supervisor-5 a její neznalost okolností; bez sdělení obsahu archivu nebo implantátu."
         }
       }
     },
@@ -2554,7 +2556,7 @@
       "mercer_account": "engineering_approach.threshold.contact.personnel_departure_account",
       "archive_disclosed": false,
       "implant_disclosed": false,
-      "kara_supervisor_role_disclosed": false,
+      "kara_supervisor_role_disclosed": true,
       "last_insight": {
         "event": "000107",
         "actor": "rudolf",
@@ -2572,6 +2574,15 @@
           "Krátký úsměv při vzpomínce na prostírání pro dva"
         ],
         "certainty": "Omezený dojem Rudolfa, nikoli nezávislý důkaz pravdy nebo úplnosti."
+      },
+      "latest_disclosure": {
+        "event": "000108",
+        "existence_of_identity_records_disclosed": true,
+        "kara_supervisor_5_disclosed": true,
+        "archive_contents_disclosed": false,
+        "implant_disclosed": false,
+        "mercer_reaction": "Vyjádřil zájem, uvedl že Supervisor-5 je vysoko nad jeho funkcí, požádal o další informace.",
+        "awaiting_player_response": true
       }
     }
   }
