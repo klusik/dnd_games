@@ -74,3 +74,8 @@ Rudolfova malá energetická pistole (1d6) a nůž (1d4) jsou doloženy v ChatGP
 ## Administrativní rekonstrukce (event 000030)
 
 Doplnění výstroje, historie schopností a audit bez nového herního odhalení či posunu scény. Aktuální kanonické sheety a inventáře jsou odkazované z state.json; podrobnosti a rozpory v audit.md. Výchozí číselná mechanika pro dosud nedoložené hodnoty je výslovně označena, nikoli nově zjištěná minulost.
+
+
+## Den 19, úplný čitelný archiv izolace paměti (event 000101)
+
+Δ-47 předložil Rudolfovi a Kaře všech sedm čitelných záznamů Memory Isolation Archive, plné znění v [world/memory-isolation-archive.json](world/memory-isolation-archive.json). Pořadí záznamů rekonstruováno, absolutní datum neověřeno. Záznam žádosti RDF-ΔK452 hlásí biometrickou autorizaci a požadavek izolovat autobiografický a operační kontext kvůli riziku využití subjektu k otevření brány, nikoli odstranit osobnost nebo předat kontrolu. Původní souhlas nepokrývá reintegraci. Stanovisko VELIN.KARA Supervisor-5 schvaluje izolaci s výslovným omezením rozsahu; pozdější záznam transportu do DS-01 (CRYOGENIC HOLD / OBSERVATION) uvádí VELIN.KARA, SUBJECT INFORMED NO, SUBJECT CONSENT NOT RECORDED. Kara nevybavuje okolnosti, chce pochopit své rozhodnutí. Jde o archivní tvrzení, nikoli nezávislý důkaz svobodného souhlasu, nátlaku, skutečné motivace nebo průběhu transportu/havárie. Binární paměťová záloha zachována, nepřehrána, neinterpretována, nepředána implantátu. Reintegrace podle dokumentu vyžaduje nový vědomý souhlas, automatické obnovení zakázáno, úplnost paměti negarantována. Brána ani havárie blíže nevysvětleny. Daniel nebyl přítomen, obsah mu nesdělen.

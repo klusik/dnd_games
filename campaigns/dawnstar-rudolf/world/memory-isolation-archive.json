@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "id": "memory-isolation-archive-rdf-dk452",
+  "kind": "archive",
+  "title": "MEMORY ISOLATION ARCHIVE",
+  "subject": "RDF-ΔK452",
+  "operation_name": "REDWARD",
+  "sample": "R-6.6",
+  "classification": "R-CLASS",
+  "source_node": "DS-Δ2",
+  "export_event": "000097",
+  "preparation_event": "000099",
+  "first_full_read_event": "000101",
+  "storage": "Δ-47",
+  "scope": "Celý export archivu izolace paměti daného subjektu; sedm čitelných záznamů a binární záloha",
+  "chronology": {
+    "absolute_date": null,
+    "order": "Pořadí záznamů zachováno; absolutní datum nelze spolehlivě převést do současného kalendáře."
+  },
+  "integrity": "VERIFIED",
+  "records": [
+    {
+      "sequence": 1,
+      "title": "NEUROLOGICAL BASELINE / R-6.6",
+      "fields": {
+        "Subjekt": "RDF-ΔK452",
+        "Neurokognitivní rozhraní": "GAMMA-six",
+        "Operační role": "Primary Trigger Host",
+        "GAMMA / SEED synchronizace": "96 %",
+        "Procedurální paměť": "Zachována",
+        "Autobiografická paměť": "Dostupná",
+        "Samostatné rozhodování": "Přítomno",
+        "Emocionální regulace": "Ovlivněna augmentací"
+      },
+      "text": "Subjekt vykazuje vysokou kompatibilitu s integračním rozhraním. Technické a analytické schopnosti nejsou negativně ovlivněny. Byly však pozorovány změny emocionální reaktivity a snížená míra spontánní empatie.\n\nSubjekt je schopen rozpoznat tyto změny a slovně je popsat. Nelze zatím spolehlivě rozlišit změny způsobené rozhraním od přirozené adaptace subjektu."
+    },
+    {
+      "sequence": 2,
+      "title": "HOST RISK ASSESSMENT / REDWARD",
+      "fields": {
+        "ALPHA": "Provádění příkazů",
+        "BETA": "Izolace paměti",
+        "GAMMA": "Regulace emocionální reakce",
+        "DELTA": "Nouzové převzetí",
+        "OMEGA": "Uzamčený oddíl, jehož obsah není popsán"
+      },
+      "text": "Identita subjektu zůstává platným autorizačním prvkem infrastruktury DAWNSTAR. Odpojení subjektu od řídicích systémů samo o sobě nezruší jeho přístupová oprávnění.\n\nSubjekt vyjádřil obavu, že znalost vlastních operačních postupů představuje bezpečnostní riziko. Pouhá deaktivace rozhraní není považována za dostatečné opatření.",
+      "additional_note": "Subjekt požaduje konzultaci ohledně selektivní izolace paměti."
+    },
+    {
+      "sequence": 3,
+      "title": "MEMORY ISOLATION REQUEST",
+      "fields": {
+        "INITIATOR": "RDF-ΔK452",
+        "INITIATION": "SUBJECT REQUEST",
+        "BIOMETRIC AUTHORIZATION": "ACCEPTED",
+        "SCOPE": "AUTOBIOGRAPHICAL / OPERATIONAL CONTEXT",
+        "PROCEDURAL MEMORY": "PRESERVE",
+        "AUTOMATIC RESTORATION": "PROHIBITED"
+      },
+      "text": "Žádám o izolaci vzpomínek souvisejících s mou předchozí činností v projektu DAWNSTAR a s operačními postupy, které mi umožňují plnit funkci nositele.\n\nDůvodem je riziko, že bych mohl být využit k otevření brány. Toto riziko existuje bez ohledu na to, zda by příslušné rozhodnutí bylo učiněno mnou, nebo v důsledku zásahu do mého rozhodování.\n\nŽádám o zachování schopností potřebných k samostatnému přežití. Nežádám o odstranění své osobnosti ani o předání kontroly nad svým jednáním jiné osobě.\n\nPřípadné obnovení izolovaných vzpomínek musí být předmětem nového rozhodnutí. Tento souhlas nelze použít jako souhlas s jejich pozdější reintegrací.",
+      "signature_observation": "Dle lokálního ověření Δ-47 souhlasí identifikátor podepisujícího s Rudolfovým profilem; svoboda rozhodnutí, nátlak ani nezávislá autenticita historického obsahu tím neprokázány."
+    },
+    {
+      "sequence": 4,
+      "title": "SUPERVISOR REVIEW",
+      "fields": {
+        "Autorizující osoba": "VELIN.KARA",
+        "Oprávnění": "Supervisor-5",
+        "Žádost subjektu": "Schválena",
+        "Rozsah souhlasu": "Izolace paměti",
+        "Změna řídicích direktiv": "Neschválena"
+      },
+      "text": "Subjekt opakovaně vyjádřil přání podstoupit izolaci vybraných vzpomínek. Souhlasím s provedením zákroku v požadovaném rozsahu.\n\nNesouhlasím s tím, aby byla ztráta přístupu k autobiografické paměti interpretována jako ztráta práva subjektu rozhodovat o vlastním jednání.\n\nŽádám, aby byly zachovány jeho schopnosti samostatného přežití a aby nebyla provedena další změna osobnostních parametrů bez samostatného posouzení.\n\nSouhlas s izolací paměti nezahrnuje souhlas s transportem subjektu ani s jeho následným operačním nasazením."
+    },
+    {
+      "sequence": 5,
+      "title": "MEMORY ISOLATION PROCEDURE / COMPLETION REPORT",
+      "fields": {
+        "Autobiografický kontext": "ISOLATED",
+        "Operační kontext": "ISOLATED",
+        "Technické znalosti": "PRESERVED",
+        "Motorické schopnosti": "PRESERVED",
+        "Jazykové schopnosti": "PRESERVED",
+        "GAMMA-six": "ACTIVE",
+        "Původní paměťová data": "ARCHIVED"
+      },
+      "text": "Subjekt po zákroku reaguje na běžné podněty a dokáže samostatně řešit technické úlohy. Nedokáže však vysvětlit původ svých znalostí ani uvést okolnosti svého působení v projektu.\n\nPřístup k izolované paměti nebyl obnoven.\n\nDoporučeno další pozorování a omezení expozice operačnímu prostředí DAWNSTAR do doby stabilizace subjektu."
+    },
+    {
+      "sequence": 6,
+      "title": "SUBJECT TRANSFER AUTHORIZATION",
+      "fields": {
+        "SUBJECT": "RDF-ΔK452",
+        "DESTINATION": "DS-01",
+        "TRANSFER AUTHORITY": "VELIN.KARA",
+        "TRANSFER PURPOSE": "CRYOGENIC HOLD / OBSERVATION",
+        "SUBJECT INFORMED": "NO",
+        "SUBJECT CONSENT": "NOT RECORDED",
+        "SUPERVISOR AUTHORIZATION": "ACCEPTED"
+      },
+      "text": "Přebírám odpovědnost za rozhodnutí o přesunu subjektu.\n\nSubjekt nebude před transportem seznámen s úplným operačním kontextem. Opětovné vystavení informacím, jejichž izolaci si vyžádal, považuji v současné situaci za nepřijatelné riziko.\n\nRozhodnutí podléhá následnému přezkoumání.",
+      "additional_note": "Žádný další souhlas subjektu v dokumentu zaznamenán."
+    },
+    {
+      "sequence": 7,
+      "title": "MEMORY RESTORATION POLICY",
+      "rules": [
+        "Synchronizace tří uzlů umožňuje přístup k archivované paměti.",
+        "Získání dat samo o sobě nepředstavuje obnovení vzpomínek.",
+        "Reintegrace vyžaduje nové vědomé rozhodnutí subjektu.",
+        "Původní souhlas s izolací nesmí být použit jako souhlas s reintegrací.",
+        "Automatické obnovení paměti je zakázáno.",
+        "Úplnost zaznamenané autobiografické paměti není garantována."
+      ],
+      "binary_attachment": "Binární záloha izolovaných paměťových dat, není textový deník ani video; zachována, nepřehrána ani reintegrována."
+    }
+  ],
+  "binary_memory": {
+    "present": true,
+    "preserved": true,
+    "executed": false,
+    "transferred_to_biological_interface": false,
+    "interpreted": false,
+    "restoration_started": false,
+    "exact_size_bytes": null
+  },
+  "text_records_presented": 7,
+  "text_records_not_presented": 0,
+  "read_by": [
+    "Rudolf",
+    "Kara"
+  ],
+  "mercer_read": false,
+  "certainty": "Nově odhalený fikční archiv v tahu 000101, nikoli přepis dříve nedostupného reálného soukromého logu. Zachovány dříve známé identifikátory, scope a archivní stopy. Obsah jsou tvrzení archivních dokumentů; jejich skutečná autenticita, svobodná vůle, motivace a kontext nejsou nezávisle ověřeny."
+}

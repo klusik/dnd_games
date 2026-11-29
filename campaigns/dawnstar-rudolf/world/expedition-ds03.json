@@ -2222,20 +2222,20 @@
       }
     },
     "positions": {
-      "event": "000100",
+      "event": "000101",
       "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
       "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu s datapadem",
-      "drone": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu",
+      "drone": "V nabídnutém pokoji D-05 u stolu, připojen k datapadu Kary",
       "mercer": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena"
     },
     "certainty": "Kara vstoupila do D-04, Rudolf a Δ-47 se vrátili do D-02; rozvod zatím nezapnut, čeká na potvrzení.",
     "monitoring_split": {
       "event": "000086",
       "positions": {
-        "event": "000100",
+        "event": "000101",
         "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
         "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu s datapadem",
-        "drone": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu",
+        "drone": "V nabídnutém pokoji D-05 u stolu, připojen k datapadu Kary",
         "mercer": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena"
       },
       "route": [
@@ -2255,7 +2255,7 @@
         "last_message": "Jo, za chvilku jsme tam."
       },
       "fault_history_review_result": null,
-      "last_update_event": "000100",
+      "last_update_event": "000101",
       "post_restoration_coordination": {
         "event": "000088",
         "reported_by": "Rudolf",
@@ -2404,10 +2404,10 @@
       }
     },
     "positions": {
-      "event": "000100",
+      "event": "000101",
       "rudolf": "Uvnitř nabídnutého dvoulůžkového pokoje D-05, vzhůru na lůžku",
       "kara": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu s datapadem",
-      "drone": "Uvnitř nabídnutého dvoulůžkového pokoje D-05 u psacího stolu",
+      "drone": "V nabídnutém pokoji D-05 u stolu, připojen k datapadu Kary",
       "mercer": "Mimo nabídnutý pokoj D-05, přesná aktuální poloha neověřena"
     },
     "certainty": "Vstup a popsané prostory přímo pozorovány, nikoli podrobná prohlídka. Funkčnost zámku pokoje, sprchy, vody a stav zásob dosud neověřeny.",
@@ -2421,10 +2421,17 @@
       "kara_explicitly_agrees": true,
       "private_review_requested_by": "Kara",
       "proposed_first_record": "Autorizační žádost o izolaci paměti",
-      "record_presence_verified": false,
-      "review_started": false,
+      "record_presence_verified": true,
+      "review_started": true,
       "mercer_in_room": false,
-      "content_disclosed_to_mercer": false
+      "content_disclosed_to_mercer": false,
+      "review_event": "000101",
+      "archive_ref": "world/memory-isolation-archive.json",
+      "readable_record_count": 7,
+      "all_readable_records_presented": true,
+      "binary_memory_present": true,
+      "binary_memory_executed": false,
+      "archive_chronology_certainty": "Pořadí záznamů, absolutní datum neověřeno"
     }
   }
 }

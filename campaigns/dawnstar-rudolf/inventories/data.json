@@ -163,9 +163,11 @@
       "quantity": 1,
       "unit": "archiv",
       "source": "events/000097.json",
-      "notes": "Staženo z DS-Δ2 přes DS-03 po COMMS_SYNC COMPLETE. Úplnost exportu ověřena, obsah a offline čitelnost dosud neanalyzovány. Jde o novou kopii vybraného archivu, nikoli nový fyzický modul nebo automatické obnovení paměti. Úplná dřívější záloha DS-Δ2 na 4B zachována. Event 000099: Rozbaleno offline, kontrola integrity úspěšná, soubory přístupné bez sítě; původní export zachován. Čeká na společné čtení Rudolfa a Kary, žádná interpretace obsahu. Přesný objem neznámý.",
+      "notes": "Staženo z DS-Δ2 přes DS-03 po COMMS_SYNC COMPLETE. Úplnost exportu ověřena, obsah a offline čitelnost dosud neanalyzovány. Jde o novou kopii vybraného archivu, nikoli nový fyzický modul nebo automatické obnovení paměti. Úplná dřívější záloha DS-Δ2 na 4B zachována. Event 000099: Rozbaleno offline, kontrola integrity úspěšná, soubory přístupné bez sítě; původní export zachován. Čeká na společné čtení Rudolfa a Kary, žádná interpretace obsahu. Přesný objem neznámý. Event 000101: Všech sedm čitelných záznamů předloženo Rudolfovi a Kaře, plné znění v archive_ref. Přítomna binární paměťová záloha, zachována a neinterpretována/nepřehrána. Žádná reintegrace.",
       "location": "Δ-47",
-      "last_preparation_event": "000099"
+      "last_preparation_event": "000099",
+      "archive_ref": "world/memory-isolation-archive.json",
+      "last_review_event": "000101"
     }
   ],
   "notes": "Digitální kopie jsou evidovány dle potvrzeného přenosu; neznámý počet souborů není nula. Žádné tajné soubory ani původní soukromé podklady se nekopírují."

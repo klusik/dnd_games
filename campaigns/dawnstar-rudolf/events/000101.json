@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 100,
+  "revision": 101,
+  "day": 19,
+  "type": "full_memory_isolation_archive_readout",
+  "player_action": "Obrátím se k dronovi a poprosím ho, ať to chronologicky sesumarizuje, udělá v datech pořádek a předloží nám to kompletně, bez zkracování, bez zamlčených částí.",
+  "dm_response": "Rudolf požádal Δ-47 o kompletní chronologické předložení archivu bez zamlčování. Δ-47 připojil datové rozhraní ke Kařinu datapadu, seřadil záznamy podle časových značek a pořadových identifikátorů, za necelých deset minut předložil všech sedm čitelných záznamů Memory Isolation Archive RDF-ΔK452 (REDWARD, R-6.6, R-CLASS). Původní data zachována, absolutní datum nelze spolehlivě převést. Úplné znění nově odhaleného fikčního archivu viz world/memory-isolation-archive.json. 01 neurologické výchozí vyšetření: synchronizace GAMMA/SEED 96 %, technické schopnosti zachovány, emocionální regulace ovlivněna, samostatné rozhodování přítomno. 02 posouzení rizik: identita subjektu nadále autorizačním prvkem, pouhá deaktivace implantátu nedostatečná, znalost operačních postupů rizikem. 03 žádost samotného RDF-ΔK452 s biometrickou autorizací: izolovat autobiografické a operační vzpomínky kvůli riziku využití k otevření brány, zachovat přežití a osobnost, neprovádět automatickou reintegraci. Lokální identifikátor odpovídá Rudolfovu profilu, svoboda rozhodnutí neověřena. Kara: „Takže ty ses nechtěl jen zbavit nějakých nepříjemných vzpomínek. Ty ses chtěl zbavit znalostí, které jsi měl.“ 04 stanovisko VELIN.KARA Supervisor-5: schválení omezené na izolaci; nesouhlas se zbavením autonomie, dalšími osobnostními změnami a použitím souhlasu k transportu nebo nasazení. Kara: „Tohle jsem zřejmě napsala já. Vůbec si to nevybavuju.“ 05 dokončení zákroku: autobiografický a operační kontext izolován, technika, motorika, jazyk zachovány, GAMMA-six aktivní, původní paměť archivována. 06 následný transport do DS-01 ke kryogennímu uložení a pozorování autorizován VELIN.KARA; SUBJECT INFORMED NO, SUBJECT CONSENT NOT RECORDED. Odůvodnění přebírá odpovědnost, neinformování kvůli deklarovanému riziku opětovné expozice, následný přezkum. Kara: „Takže jsem nejdřív podepsala, že o tobě nikdo nemá rozhodovat bez tvého souhlasu, a potom jsem tě nechala převézt, aniž bych ti to řekla.“ A: „Rudolfe, já bych opravdu chtěla vědět, proč jsem to udělala.“ 07 podmínky reintegrace vyžadují nový vědomý souhlas, žádné automatické obnovení, samotný přístup k záloze není reintegrace a úplnost autobiografické paměti negarantována. Binární záloha přítomna a zachována, nepřehrána, neinterpretována, nepředána biologickému rozhraní. V tomto exportu žádný další čitelný záznam; brána není blíže definována, havárie nepopsána. Jde o tvrzení dokumentů a Kařinu interpretaci, nikoli nezávisle potvrzené motivy a skutečný průběh transportu; NOT RECORDED není důkaz výslovného nesouhlasu. Žádná aktivace konvergence, reintegrace ani změna implantátu. Daniel mimo pokoj, obsah mu nesdělen. Dva hrnky čaje na kraji stolu, konzumace Rudolfa nepotvrzena. Přibližně deset minut, bez hodu.",
+  "rolls": [],
+  "changes": [
+    "Rudolf a Kara společně přečetli všechny sedm čitelných záznamů archivu izolace paměti; plný zveřejněný obsah uložen v novém modulu world/memory-isolation-archive.json.",
+    "Odhalen archivní záznam žádosti RDF-ΔK452 s deklarovaným důvodem zabránit využití subjektu k otevření brány. Podle záznamu požadavek zachovat schopnosti a autonomii, nová autorizace pro případné obnovení. Lokální ověření identifikátoru, nikoli nezávislá verifikace svobodného souhlasu.",
+    "VELIN.KARA dle archivu schválila izolaci s omezením rozsahu a později autorizovala transport do DS-01 bez evidovaného informování a souhlasu subjektu. Kara své podpisy a okolnosti vědomě nevybavuje, reagovala na rozpor; archivní tvrzení nejsou objektivně potvrzena.",
+    "Přístup k binární záloze existuje, data nebyla spuštěna ani interpretována; původní data zachována, žádná konvergence, reintegrace nebo změna implantátu. Další fakta o bráně a havárii nejsou součástí tohoto exportu.",
+    "Kara a Rudolf v pokoji u datapadu, dron připojen místním datovým rozhraním, Daniel mimo pokoj. Přibližně deset minut, bez hodu, změny HP nebo potvrzené spotřeby zásob."
+  ],
+  "sources": [
+    "history.md",
+    "knowledge.md",
+    "events/000003.json",
+    "events/000096.json",
+    "events/000097.json",
+    "events/000099.json",
+    "events/000100.json",
+    "characters/gamma-six.json",
+    "characters/rudolf.json",
+    "world/memory-isolation-archive.json",
+    "Nový fikční obsah odhalený v tomto tahu"
+  ],
+  "correction_of": null
+}

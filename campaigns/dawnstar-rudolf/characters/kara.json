@@ -62,7 +62,8 @@
     "Den 19, event 000097: Δ-47 stáhl celý dostupný archiv izolace paměti RDF-ΔK452, úplnost exportu ověřena, obsah zatím neanalyzován. Daniel nabízí dvě lůžka v pravém křídle, teplou sprchu, pitnou vodu, trvanlivé potraviny a doprovod. Kara souhlasí s odpočinkem, nic zatím nespotřebováno.",
     "Den 19, event 000098: S Danielem prošli do personálního zázemí D-05, viděli společenskou místnost a pokoj se dvěma lůžky. Daniel nabízí čaj a uvádí možnost zamknout pokoj zevnitř. Kara navrhla sprchu; žádný odpočinek ani spotřeba zatím.",
     "Den 19, event 000099: Rudolf chce archiv pročíst pouze společně s Karou. Δ-47 dokončil rozbalení a offline ověření souborů, žádný obsah nebyl interpretován. Rudolf spal asi hodinu, Kara se osprchovala, Daniel dle jejího sdělení připravil čaj.",
-    "Den 19, event 000100: Rudolf chce archiv číst pouze s Karou a pokud ona sama chce. Kara výslovně souhlasila, chce zjistit, kdo rozhodl o izolaci a proč, a zda rozhodovali sami. Přinesla čaj a navrhla začít autorizační žádostí. Žádný soubor neotevřen."
+    "Den 19, event 000100: Rudolf chce archiv číst pouze s Karou a pokud ona sama chce. Kara výslovně souhlasila, chce zjistit, kdo rozhodl o izolaci a proč, a zda rozhodovali sami. Přinesla čaj a navrhla začít autorizační žádostí. Žádný soubor neotevřen.",
+    "Den 19, event 000101: Společně s Rudolfem četla celý čitelný Memory Isolation Archive. Žádost subjektu uvádí riziko využití k otevření brány, požadavek zachovat autonomii a nový souhlas k obnově. Její archivní stanovisko schvaluje pouze izolaci; následný transport do DS-01 dle archivu autorizovala jako VELIN.KARA bez informování a evidovaného souhlasu subjektu. Vlastní vzpomínku na rozhodnutí nevybavila. Vyjádřila přání pochopit proč. Binární paměťová záloha zachována, žádná reintegrace či konvergence. Daniel zatím neinformován."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -77,7 +78,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Po potvrzení vlastního zájmu objasnit izolaci paměti přinesla dva hrnky čaje do pokoje. Sedí u psacího stolu s datapadem, navrhuje společně a zatím soukromě prozkoumat autorizační žádost o izolaci. Archiv zatím nečten.",
+  "current_activity": "Sedí u psacího stolu v D-05, s Rudolfem přečetla sedm záznamů archivu, zkoumá dva dokumenty podepsané jejím identifikátorem. Sama okolnosti nevzpomíná a chce znát důvod svého tehdejšího rozhodnutí.",
   "level": null,
   "xp": null,
   "species": "Human",

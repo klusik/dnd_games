@@ -33,7 +33,7 @@
     "Extendable antenna array"
   ],
   "designation": "Δ-47",
-  "current_activity": "Na Rudolfův pokyn dokončil rozbalení Memory Isolation Archive, kontrolu integrity a offline dostupnosti. Původní archiv a ostatní data zachovány. Čeká na společnou analýzu Rudolfa a Kary.",
+  "current_activity": "Chronologicky seřadil a předložil Rudolfovi a Kaře všech sedm čitelných záznamů Memory Isolation Archive přes lokálně připojený Kařin datapad. Binární zálohu zachoval bez spuštění či interpretace.",
   "body": "Čtyřnohý nízký kloubový dron s otočnou hlavicí a vysouvací anténou; pozdější scény jej popisují i jako létající. Režim pohybu lze měnit jen podle doloženého vybavení, přesný pohon neověřen.",
   "original_designation": "SIRIUS MINING SECURITY NODE",
   "authorization": {
@@ -186,9 +186,23 @@
     "offline_read_access": "AVAILABLE",
     "original_archive_preserved": true,
     "other_data_preserved": true,
-    "content_interpreted": false,
+    "content_interpreted": true,
     "content_disclosed_to_mercer": false,
-    "awaiting_joint_review": true,
+    "awaiting_joint_review": false,
     "exact_expanded_size_bytes": null
+  },
+  "last_archive_review": {
+    "event": "000101",
+    "archive_ref": "world/memory-isolation-archive.json",
+    "inventory_item_id": "ds03-memory-isolation-export",
+    "readable_records": 7,
+    "all_presented": true,
+    "binary_memory_preserved": true,
+    "binary_executed": false,
+    "content_disclosed_to_mercer": false,
+    "participants": [
+      "Rudolf",
+      "Kara"
+    ]
   }
 }
