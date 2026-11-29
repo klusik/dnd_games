@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 79,
+  "revision": 80,
+  "day": 19,
+  "type": "engineering_threshold_agree_to_assist",
+  "player_action": "„K vašim otázkám; kdo jsme si jen myslíme, kdo jsme. já jsem Rudolf, tohle je Kara. Nikdo nás sem neposlal, prostě jsme ztroskotali, je to několik dní, něco jako 20, těžko se tu hlídá čas, no...,“ podívám se trošku ztrápeně. „Co se týká elektroniky, myslím, že bychom snad i mohli pomoci, co myslíš, Karo?“",
+  "dm_response": "Rudolf sdělil Mercerovi jména Rudolf a Kara, nejistotu o jejich vlastní identitě, že je sem nikdo neposlal a že po ztroskotání jsou na planetě odhadem kolem dvaceti dní. Jde o hráčův odhad sdělený NPC, nikoli změnu skutečného herního dne 19. Vyjádřil ochotu pomoci s elektronikou a zeptal se Kary na názor. Mercer překvapeně zavrtěl hlavou: „Dvacet dní? A celou tu dobu jste se tu museli nějak uživit? Ještě že jste našli 4B.“ Kara: „Myslím, že určitě můžeme pomoct. Rudolf je v elektronice a opravách mnohem lepší než já. Já se vyznám spíš v biologii, ale s diagnostikou si poradím.“ Ukázala na Δ-47: „A máme tady šikovného pomocníka se servisními nástroji.“ Mercer se sehnul k dronu, prohlédl si ho a řekl: „Výborně, servisní port. Ten by se nám mohl hodit.“ Otočil se zpět do místnosti a ukázal na částečně odkrytý rozvaděč viditelný z chodby. „Potřebuju zjistit, jestli je závada přímo v rozvaděči, nebo někde v připojených zařízeních. Zatím nechávám tu větev odpojenou. Pojďte, ukážu vám, co už jsem proměřil.“ Mercer nyní zná uvedená jména, odhad doby pobytu, sdělení že nejde o vyslanou pomoc, a Kařino stručné vyjádření o schopnostech skupiny. Nezná z tohoto rozhovoru implantát, archiv vzpomínek, rozsah záloh ani detaily DBE. Jeho totožnost a výpověď o provedených měřeních, odpojení a fyzické příčině poruchy zůstávají neověřeny; z chodby je nově vidět část odkrytého rozvaděče, nikoli jeho detailní zapojení. Mercer si prohlédl dron zrakem, nepřipojil se k němu, nezadal příkaz ani neověřil kompatibilitu. Skupina stále před D-04, žádný vstup ani zásah.",
+  "rolls": [],
+  "changes": [
+    "Mercer obdržel jména, informaci o nevyslaném ztroskotání a odhad délky pobytu. Skutečný herní den se nemění.",
+    "Kara souhlasila s pomocí a popsala základní schopnosti skupiny. Mercer nabídl ukázat měření a ukázal na částečně odkrytý rozvaděč viditelný z chodby.",
+    "Rutinní rozhovor bez hodu. Žádný vstup, změna držení Rudolfovy zbraně, příkaz dronu, prohlídka zapojení, změna napájení, konfigurace, zdraví, inventáře či doložené spotřeby."
+  ],
+  "sources": [
+    "events/000074.json",
+    "events/000078.json",
+    "events/000079.json",
+    "characters/rudolf.json",
+    "characters/kara.json",
+    "characters/delta-47.json",
+    "world/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

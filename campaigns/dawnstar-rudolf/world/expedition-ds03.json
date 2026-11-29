@@ -1614,23 +1614,26 @@
         },
         "entry_permission": "VERBAL; CONDITIONAL WEAPONS LOWERED",
         "reply": "Dobře, pojďte dál. Ale držte prosím zbraně dole.",
-        "question": "Jak jste na tom s elektronikou?",
+        "question": null,
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000079",
-          "rudolf_and_kara_disclosure": "Rudolf sdělil Mercerovi, že našli 4B a DS-01, kde provedli reseed systémů pro obnovení provozu, a vyslovil hypotézu, že tím rozbili klíče ostatních uzlů. Kara následně sama sdělila, že v komunikačním středisku našli neúplný přechodový záznam s chybějícím posledním blokem. Délka pobytu, jména skupiny, implantát, archiv vzpomínek, zálohy ani detaily lodi nebyly sděleny.",
-          "claims": [
-            "Pozoroval požadavky s novou generací klíčů a nevěděl, kdo probudil DS-01.",
-            "Zná neúplný přechodový záznam.",
-            "Tvrdí, že kufřík u komunikačního racku je jeho a používá jej k diagnostice provozu sítě.",
-            "Tvrdí, že odpojil jednu napájecí větev kvůli opakovanému vybavení ochrany a od té doby nemá přístup k části lokálních dat.",
-            "Domnívá se, že samotné klíče reseedem nejspíš nebyly rozbity."
-          ],
-          "observed_action": "Zarazil se, podíval na přístroj, povzdechl si a ukázal přístrojem do technické sekce.",
-          "question": "Jestli se trochu vyznáte v elektronice, docela bych ocenil druhý pár rukou. Jak jste na tom?",
-          "certainty": "Tvrzení muže, který se představil jako Daniel Mercer, dosud nejsou nezávisle ověřena. Výpověď o kufříku a napájení odpovídá dříve pozorovaným servisním logům a výpisu odpojené větve, ale neprokazuje osobní použití AUTH-019, totožnost postavy na kamerovém záznamu, fyzickou příčinu vybavení ochrany, bezpečnost opětovného zapnutí ani správnou generaci klíčů."
+          "event": "000080",
+          "rudolf_disclosure": "Rudolf sdělil Mercerovi jména Rudolf a Kara, nejistotu o jejich vlastní identitě, že je sem nikdo neposlal a že po ztroskotání jsou na planetě odhadem kolem dvaceti dní. Jde o hráčův odhad sdělený NPC, nikoli změnu skutečného herního dne 19. Vyjádřil ochotu pomoci s elektronikou a zeptal se Kary na názor.",
+          "kara_disclosure": "Rudolf je zkušenější v elektronice a opravách, Kara v biologii a diagnostice, Δ-47 má servisní nástroje. Souhlasí s pomocí.",
+          "mercer_response": "Mercer překvapeně zavrtěl hlavou: „Dvacet dní? A celou tu dobu jste se tu museli nějak uživit? Ještě že jste našli 4B.“ Kara: „Myslím, že určitě můžeme pomoct. Rudolf je v elektronice a opravách mnohem lepší než já. Já se vyznám spíš v biologii, ale s diagnostikou si poradím.“ Ukázala na Δ-47: „A máme tady šikovného pomocníka se servisními nástroji.“ Mercer se sehnul k dronu, prohlédl si ho a řekl: „Výborně, servisní port. Ten by se nám mohl hodit.“ Otočil se zpět do místnosti a ukázal na částečně odkrytý rozvaděč viditelný z chodby. „Potřebuju zjistit, jestli je závada přímo v rozvaděči, nebo někde v připojených zařízeních. Zatím nechávám tu větev odpojenou. Pojďte, ukážu vám, co už jsem proměřil.“",
+          "question": null,
+          "invitation": "Pojďte, ukážu vám, co už jsem proměřil.",
+          "certainty": "Mercer nyní zná uvedená jména, odhad doby pobytu, sdělení že nejde o vyslanou pomoc, a Kařino stručné vyjádření o schopnostech skupiny. Nezná z tohoto rozhovoru implantát, archiv vzpomínek, rozsah záloh ani detaily DBE. Jeho totožnost a výpověď o provedených měřeních, odpojení a fyzické příčině poruchy zůstávají neověřeny; z chodby je nově vidět část odkrytého rozvaděče, nikoli jeho detailní zapojení. Mercer si prohlédl dron zrakem, nepřipojil se k němu, nezadal příkaz ani neověřil kompatibilitu."
         }
+      },
+      "visible_equipment": {
+        "event": "000080",
+        "object": "Částečně odkrytý rozvaděč",
+        "visible_from": "Chodba před D-04",
+        "identified_by": "Mercer ukázal na zařízení",
+        "electrical_state": "Podle Mercera zůstává větev odpojená; neověřeno",
+        "details_inspected": false
       }
     },
     "positions": {
@@ -1639,6 +1642,6 @@
       "kara": "Pravá chodba DS-03, u D-04 ENGINEERING & MAINTENANCE, před Rudolfem, hlaveň sklopená",
       "drone": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, se skupinou"
     },
-    "certainty": "Vizuální a slovní kontakt před D-04; vlastní tvrzení Mercera o kufříku, napájecí větvi a vybavování ochrany jsou neověřena, viz latest_exchange 000079. Nikdo ze skupiny nevstoupil."
+    "certainty": "Vizuální a slovní kontakt před D-04. Viditelná část odkrytého rozvaděče, žádná prohlídka zapojení. Mercer nabízí spolupráci a ukázku měření. Nikdo ze skupiny dosud nevstoupil; jeho identita, tvrzení a elektrický stav neověřeny."
   }
 }
