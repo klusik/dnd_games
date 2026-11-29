@@ -65,7 +65,8 @@
     "Den 19, event 000100: Rudolf chce archiv číst pouze s Karou a pokud ona sama chce. Kara výslovně souhlasila, chce zjistit, kdo rozhodl o izolaci a proč, a zda rozhodovali sami. Přinesla čaj a navrhla začít autorizační žádostí. Žádný soubor neotevřen.",
     "Den 19, event 000101: Společně s Rudolfem četla celý čitelný Memory Isolation Archive. Žádost subjektu uvádí riziko využití k otevření brány, požadavek zachovat autonomii a nový souhlas k obnově. Její archivní stanovisko schvaluje pouze izolaci; následný transport do DS-01 dle archivu autorizovala jako VELIN.KARA bez informování a evidovaného souhlasu subjektu. Vlastní vzpomínku na rozhodnutí nevybavila. Vyjádřila přání pochopit proč. Binární paměťová záloha zachována, žádná reintegrace či konvergence. Daniel zatím neinformován.",
     "Den 19, event 000102: Rudolf nechce hodnotit dřívější rozhodnutí bez znalosti jejich skutečných důvodů. Kara nezná rozsah své tehdejší funkce ani nadřízené; navrhuje pozdější rozhovor s Danielem o Supervisor-5 a jeho zkušenostech. Oba se napili čaje.",
-    "Den 19, event 000103: Rudolf se obává možné kontaminace čaje, Daniela neobvinil. Kara uvedla, že čaj připravil Daniel během její sprchy, ona jej nalila z konvice do dvou čistě vypadajících hrnků ze skříňky, které znovu nevymývala. Nic podezřelého neviděla, přípravu nepozorovala celou. Navrhla vlastní čaj, zatím nepřipraven."
+    "Den 19, event 000103: Rudolf se obává možné kontaminace čaje, Daniela neobvinil. Kara uvedla, že čaj připravil Daniel během její sprchy, ona jej nalila z konvice do dvou čistě vypadajících hrnků ze skříňky, které znovu nevymývala. Nic podezřelého neviděla, přípravu nepozorovala celou. Navrhla vlastní čaj, zatím nepřipraven.",
+    "Den 19, event 000104: Rudolf odmítl připravovat nový čaj a rozhodl se Danielovi prozatím důvěřovat, oba se znovu napili. Kara je ochotna Danielovi říci o své roli supervizorky, sdělení údajů o Rudolfově paměti a implantátu nechává na něm. Daniel dosud neinformován."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -80,7 +81,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Sedí u stolu v pokoji D-05, odpověděla na Rudolfovy otázky k přípravě čaje, další pití přerušila a navrhla vlastní čaj z expediční vody.",
+  "current_activity": "Sedí u stolu v pokoji D-05, znovu pije čaj s Rudolfem. Je ochotná Danielovi říci o své archivní roli, informace o Rudolfově paměti a implantátu ponechává na jeho rozhodnutí.",
   "level": null,
   "xp": null,
   "species": "Human",

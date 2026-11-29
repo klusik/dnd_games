@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 103,
+  "revision": 104,
+  "day": 19,
+  "type": "tea_and_discussion_of_disclosure",
+  "player_action": "„To ne, no. Asi je na čase jednou za milénium taky někomu věřit jen tak bez důkazu, co?“ :-) A usrknu znovu :-)",
+  "dm_response": "Rudolf s úsměvem odmítl připravovat vlastní čaj, vyjádřil ochotu jednou někomu věřit i bez důkazu a znovu usrkl čaje. Kara se zasmála, znovu vzala hrnek: „Jednou za milénium? To bychom dneska mohli zkusit i dvakrát.“ Také se napila. Čaj chladne, jeho chuť se nezměnila. Kara: „Hele, až půjdeme za Danielem, klidně mu řeknu, že jsem podle záznamů byla supervizorka. Co se týče tvých vzpomínek a implantátu, nechám na tobě, kolik mu toho budeš chtít prozradit.“ Kara vyjádřila ochotu sdělit vlastní archivní roli a ponechat rozhodnutí o Rudolfových soukromých informacích jemu. Rozhovor s Danielem dosud nezačal, nikdo se nepřesunul, Danielovi nebylo nic nového sděleno. Oba vypili další doušek čaje ze zásob DS-03, přesné množství neznámé; nový čaj nepřipraven, expediční zásoby beze změny. Žádný pozorovaný nový příznak, mechanický postih nebo hod. Chemické složení čaje nezjišťováno. Krátký rozhovor, přesný čas neurčen.",
+  "rolls": [],
+  "changes": [
+    "Rudolf odmítl návrh připravit vlastní čaj a vyjádřil ochotu důvěřovat Danielovi bez dalšího důkazu.",
+    "Rudolf a Kara se znovu napili původního čaje, chuť se nezměnila. Přesné množství neznámé, žádné další zjištění o složení ani pozorovaný mechanický účinek.",
+    "Kara je ochotná Danielovi sdělit vlastní archivní roli supervizorky; sdílení informací o Rudolfově paměti a implantátu ponechává na jeho volbě. Zatím Danielovi nic dalšího nesdělili.",
+    "Bez přesunu, hodu, změny HP, expedičních zásob, archivu, klíčů, implantátu nebo konvergence."
+  ],
+  "sources": [
+    "events/000095.json",
+    "events/000101.json",
+    "events/000102.json",
+    "events/000103.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

@@ -2431,9 +2431,23 @@
             "additional_sip": false
           },
           "certainty": "Kařino svědectví a Rudolfovy bezprostřední smyslové vjemy; neprokazují chemické složení ani nepřítomnost cizorodých látek.",
-          "kara_stopped_drinking": true,
+          "kara_stopped_drinking": false,
           "proposed_own_tea": true,
-          "own_tea_prepared": false
+          "own_tea_prepared": false,
+          "drinking_resumed_event": "000104",
+          "own_tea_proposal_declined": true
+        },
+        "additional_consumption": {
+          "event": "000104",
+          "participants": [
+            "Rudolf",
+            "Kara"
+          ],
+          "amount": null,
+          "unit": "doušek",
+          "source": "Původní čaj ze zásob DS-03",
+          "taste_unchanged": true,
+          "chemical_composition_verified": false
         }
       }
     },
@@ -2473,6 +2487,13 @@
         "document_closed_on_datapad": true,
         "mercer_informed": false,
         "discussion_with_mercer_started": false
+      },
+      "disclosure_discussion": {
+        "event": "000104",
+        "kara_willing_to_disclose_own_supervisor_role": true,
+        "rudolf_memory_and_implant_disclosure": "Na rozhodnutí Rudolfa",
+        "disclosure_to_mercer_performed": false,
+        "mercer_present": false
       }
     }
   }
