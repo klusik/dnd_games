@@ -1618,10 +1618,10 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000083",
-          "mercer_response": "Mercer si přečetl stavové příznaky a pokýval hlavou. „Sakra. Já se celou dobu díval na hodnoty proudu. Tohle jsem přehlédl.“ „Mám tu náhradní měřicí modul. Jestli je problém skutečně v něm, nemuseli bychom ani shánět další součástky.“",
+          "event": "000084",
+          "mercer_response": "Rudolf zpochybnil možnost poznat vadný modul zvenku a navrhl jej odpojit. Mercer: „Zvenku možná uvidíme poškozený konektor, ale jinak máte pravdu. Samotným odpojením toho čidla ale nic neprokážeme. Bez něj ochrana stejně nedovolí větev zapnout.“ „Mám tu servisní testovací přípravek. Porovnám původní modul s náhradním mimo hlavní rozvod. Tím vyloučíme vliv připojených zařízení.“ Mercer se z vlastní iniciativy pustil do práce uvnitř technické sekce, ponechal větev izolovanou, vyjmul podezřelý modul a provedl rutinní srovnávací diagnostiku mimo rozvaděč. Po přibližně čtyřech minutách se vrátil k prahu s výsledky: původní modul REFERENCE B OUT OF RANGE, FAIL; náhradní REFERENCE B VALID, PASS. „Tak jste měl pravdu. Původní modul vykazuje stejnou chybu i mimo rozvaděč. Náhradní prošel.“ Kara se usmála: „Tak konečně něco, co se dá jednoduše vyměnit.“ Mercer: „Teď ještě ověřit, že je to jediná závada. Ale tohle je rozhodně dobrý začátek.“",
           "question": null,
-          "certainty": "Zjištění na základě čtení schématu a záznamů; skutečná fyzická příčina, správnost měření a souběžné poruchy připojených zařízení neověřeny. Náhradní modul je pouze tvrzení Mercera, nikoli předmět získaný skupinou."
+          "certainty": "Rudolf a Kara viděli výsledky předložené Mercerem, nikoli celý postup uvnitř rozvaděče. Původní jednotka dle srovnávacího testu vykazuje chybu i mimo rozvaděč, náhradní za stejných deklarovaných podmínek prošla. Silná podpora lokalizace závady do původní jednotky, nikoli nezávislé ověření přesného vadného dílu, kompatibility náhrady po montáži, nepřítomnosti souběžné poruchy nebo bezpečnosti obnovení napájení."
         }
       },
       "visible_equipment": {
@@ -1767,6 +1767,30 @@
           },
           "certainty": "Zjištění na základě čtení schématu a záznamů; skutečná fyzická příčina, správnost měření a souběžné poruchy připojených zařízení neověřeny. Náhradní modul je pouze tvrzení Mercera, nikoli předmět získaný skupinou."
         }
+      },
+      "isolated_module_test": {
+        "event": "000084",
+        "operator": "Daniel Mercer (self-identification, not independently verified)",
+        "source": "Mercerova prezentace výsledků rutinního izolovaného servisního testu po práci uvnitř technické sekce",
+        "test_type": "ISOLATED MODULE TEST",
+        "same_test_conditions_reported": true,
+        "original": {
+          "reference_b": "OUT OF RANGE",
+          "status": "FAIL",
+          "removed_from_distribution_panel": true
+        },
+        "spare": {
+          "reference_b": "VALID",
+          "status": "PASS",
+          "installed": false,
+          "ownership": "Mercer",
+          "acquired_by_party": false
+        },
+        "branch_power": "Ponechána odpojená, dle Mercera izolovaná po dobu testu",
+        "downstream_tested": false,
+        "protection_bypassed": false,
+        "duration_minutes_approx": 4,
+        "certainty": "Rudolf a Kara viděli výsledky předložené Mercerem, nikoli celý postup uvnitř rozvaděče. Původní jednotka dle srovnávacího testu vykazuje chybu i mimo rozvaděč, náhradní za stejných deklarovaných podmínek prošla. Silná podpora lokalizace závady do původní jednotky, nikoli nezávislé ověření přesného vadného dílu, kompatibility náhrady po montáži, nepřítomnosti souběžné poruchy nebo bezpečnosti obnovení napájení."
       }
     },
     "positions": {
@@ -1775,6 +1799,6 @@
       "kara": "Pravá chodba DS-03, u D-04 ENGINEERING & MAINTENANCE, před Rudolfem, hlaveň sklopená",
       "drone": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, se skupinou"
     },
-    "certainty": "Výrazně zúžená pravděpodobná závada kanálu B na základě záznamů. Fyzická příčina a stav zařízení neověřeny. Skupina před D-04, žádný zásah."
+    "certainty": "Mercer provedl izolovaný test a vrátil se k prahu. Původní modul vyjmutý, náhradní nenamontovaný, podle výsledku pravděpodobná závada původní jednotky. Skupina nevstoupila, bezpečnost obnovy napájení neověřena."
   }
 }

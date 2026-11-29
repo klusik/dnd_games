@@ -43,7 +43,8 @@
     "Den 19, event 000078: Rudolf řekl muži, že zde oba ztroskotali a nejspíš zde již byli, ale moc si to nevybavují. Muž se představil jako Daniel Mercer, technik údržby. Tvrdí, že si je nevybavuje, většinou pracuje v technické sekci či u antén, s lidmi z výzkumu moc nepřicházel do styku a nedovolá se centrále; ptá se na délku pobytu. Kara jeho totožnost nezávisle neověřila, předchozí profil Mercera nečetla. Žádná podrobnost o archivu nebo implantátu mu sdělena nebyla.",
     "Den 19, event 000079: Rudolf informoval Mercera o 4B, DS-01 a SEED_REBOOT. Kara sama doplnila neúplný přechodový záznam s chybějícím posledním blokem. Mercer tvrdí, že kufřík u racku je jeho, sleduje síťový provoz a musel odpojit větev kvůli opakovanému vybavení ochrany; od té doby nemůže k části místních dat. Žádá pomoc při diagnostice. Tvrzení ani fyzická příčina neověřeny. Žádný vstup do technické sekce ani zásah.",
     "Den 19, event 000080: Rudolf sdělil Mercerovi jejich jména, nejistotu o identitě, že je nikdo neposlal, a odhad pobytu asi dvacet dní. Kara souhlasila s pomocí a sama sdělila základní specializaci a servisní možnosti skupiny. Mercer prohlédl Δ-47 pohledem, ukázal na částečně odkrytý rozvaděč a chce odlišit závadu rozvaděče od připojených zařízení; tvrdí, že větev ponechává odpojenou, nabízí ukázat dosavadní měření. Žádný vstup ani technický zásah.",
-    "Den 19, event 000081: Mercer ukázal zjednodušené schéma napájení s odpojeným ochranným modulem před BULK DATA RX a DATA CENTER STORAGE. Tvrdí, že ochrana vybavovala i při malém zatížení, příčinu nezná. Požádal Rudolfa o prohlídku rozvaděče a porovnání měření, Karu o historii poruch (souhlasila) a navrhl Δ-47 pro špatně dostupná místa. Konkrétní měření ani historii zatím nedostali, žádný vstup nebo zásah."
+    "Den 19, event 000081: Mercer ukázal zjednodušené schéma napájení s odpojeným ochranným modulem před BULK DATA RX a DATA CENTER STORAGE. Tvrdí, že ochrana vybavovala i při malém zatížení, příčinu nezná. Požádal Rudolfa o prohlídku rozvaděče a porovnání měření, Karu o historii poruch (souhlasila) a navrhl Δ-47 pro špatně dostupná místa. Konkrétní měření ani historii zatím nedostali, žádný vstup nebo zásah.",
+    "Den 19, event 000084: slyšela Rudolfův návrh odpojit podezřelý modul a Mercerovo vysvětlení, že samotné odpojení nerozliší příčinu. Mercer po cca čtyřech minutách předložil srovnávací izolovaný test: původní modul REFERENCE B OUT OF RANGE / FAIL, náhradní VALID / PASS. Původní modul vyjmutý, náhradní nenamontovaný; stav dalších zařízení neověřen. Kara se potěšila, že se zřejmě jedná o vyměnitelnou jednotku. Sama nevstoupila, historii poruch zatím nedostala."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -58,7 +59,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Před D-04, hlaveň sklopená, svítilna zapnutá. Přečetla zjednodušené schéma a souhlasila s analýzou historie poruch, dosud ji nedostala. Čeká na společný postup; žádný vstup, měření ani zásah.",
+  "current_activity": "Před D-04, hlaveň sklopená, svítilna zapnutá. Sledovala rozhovor a výsledky izolovaného testu, reagovala na možnost výměny. Dosud nevstoupila ani nezahájila vlastní rozbor historie poruch.",
   "level": null,
   "xp": null,
   "species": "Human",

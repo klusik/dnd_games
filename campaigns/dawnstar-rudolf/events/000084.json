@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 83,
+  "revision": 84,
+  "day": 19,
+  "type": "engineering_mercer_isolated_module_comparison",
+  "player_action": "„Nevím, co bych na něm měl vidět, pokud je vadný, zvenku to nepoznáme...“, řeknu Mercerovi. „Ale tím, že ho odpojíme a když se nic nezmění budeme mít skoro jistotu, že byl opravdu vadný.“",
+  "dm_response": "Rudolf zpochybnil možnost poznat vadný modul zvenku a navrhl jej odpojit. Mercer: „Zvenku možná uvidíme poškozený konektor, ale jinak máte pravdu. Samotným odpojením toho čidla ale nic neprokážeme. Bez něj ochrana stejně nedovolí větev zapnout.“ „Mám tu servisní testovací přípravek. Porovnám původní modul s náhradním mimo hlavní rozvod. Tím vyloučíme vliv připojených zařízení.“ Mercer se z vlastní iniciativy pustil do práce uvnitř technické sekce, ponechal větev izolovanou, vyjmul podezřelý modul a provedl rutinní srovnávací diagnostiku mimo rozvaděč. Po přibližně čtyřech minutách se vrátil k prahu s výsledky: původní modul REFERENCE B OUT OF RANGE, FAIL; náhradní REFERENCE B VALID, PASS. „Tak jste měl pravdu. Původní modul vykazuje stejnou chybu i mimo rozvaděč. Náhradní prošel.“ Kara se usmála: „Tak konečně něco, co se dá jednoduše vyměnit.“ Mercer: „Teď ještě ověřit, že je to jediná závada. Ale tohle je rozhodně dobrý začátek.“ Rudolf a Kara viděli výsledky předložené Mercerem, nikoli celý postup uvnitř rozvaděče. Původní jednotka dle srovnávacího testu vykazuje chybu i mimo rozvaděč, náhradní za stejných deklarovaných podmínek prošla. Silná podpora lokalizace závady do původní jednotky, nikoli nezávislé ověření přesného vadného dílu, kompatibility náhrady po montáži, nepřítomnosti souběžné poruchy nebo bezpečnosti obnovení napájení.",
+  "rolls": [],
+  "changes": [
+    "Mercer autonomně provedl rutinní izolovaný servisní test; hráči nebyl připsán pohyb ani technický zásah. Výsledky jsou nově předložené údaje NPC, nikoli nezávislé měření skupiny.",
+    "Původní modul vyjmutý a při testu selhal, náhradní prošel a zatím není namontován. Větev ponechána odpojená; žádné vyřazení ochrany pro provoz. Oba moduly v péči Mercera, žádný převod inventáře.",
+    "Aktualizovány znalosti Kary, přibližně +4 minuty. Žádná změna zdraví, poloh skupiny, klíčů, konfigurace COMMS_SYNC, doložené číselné spotřeby ani konvergence. Žádný čekající hod."
+  ],
+  "sources": [
+    "events/000081.json",
+    "events/000082.json",
+    "events/000083.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
