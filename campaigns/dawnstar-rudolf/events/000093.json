@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 92,
+  "revision": 93,
+  "day": 19,
+  "type": "manifest_backup_and_generation_staging",
+  "player_action": "„Dron má paměti dost, klidně.“ Pokynu dronovi, ať se připraví. „Až bude třeba autorizace, klidně.“ OOC: Jak ví Daniel, že jsem autorizovaný na takové věci?",
+  "dm_response": "Rudolf souhlasil s využitím Δ-47, pokynul mu k přípravě a nabídl autorizaci, až bude potřeba. OOC dotaz na Mercerovy znalosti: Daniel nezná rozsah Rudolfových oprávnění. Ví, že skupina spustila SEED_REBOOT na DS-01 (000079) a viděl Rudolfa používat odemčenou konzoli a její diagnostiku (000087–000091); z toho usuzuje na možnost vyšší autorizace, nikoli na její jistotu. Z dosavadních sdělení nevyplývá znalost Rudolfovy skutečné identity či implantátu. Δ-47 přistoupil ke konzoli a vysunul servisní rozhraní. Daniel zkontroloval kapacitu a kompatibilitu, obojí vyhovuje. Během několika minut vytvořil zálohu manifestu generace 17 a uložil ověřenou kopii do chráněné paměti dronu, zkontroloval kontrolní součet. Poté připravil aktualizaci generace 18 a provedl kontrolu konfigurace bez aktivace. Výpis DAWN-SECURE-V2 / UPDATE PREVIEW: GEN 17 BACKUP VERIFIED, EXTERNAL COPY / Δ-47 VERIFIED, GEN 18 STAGING COMPLETE, CONFIGURATION CHECK PASS, LOCAL ROLLBACK AVAILABLE, ACTIVE GENERATION 17, STAGED GENERATION 18, ACTIVATION REQUIRES R-CLASS AUTHORIZATION, PRESENT BIOMETRIC CREDENTIAL. Daniel se zarazil: „R-Class? Tak tohle oprávnění já rozhodně nemám.“ Pak k Rudolfovi: „Zkusíte přiložit dlaň? Tím už bychom skutečně aktivovali nové klíče.“ Lokální záloha a kopie jsou vytvořeny, přesný objem a zbylá kapacita dronu neurčeny. Nejde o nezávisle otestovaný návrat v provozu, pouze o dostupnost rollbacku dle náhledu a ověřenou integritu zálohy. Staging změnil připravenou konfiguraci, nikoli aktivní klíče. Rudolf zatím nepřiložil dlaň k potvrzení aktivace; skutečné oprávnění neověřeno. Žádný handshake, konvergence ani obnovení paměti.",
+  "rolls": [],
+  "changes": [
+    "Rudolf schválil přípravu aktualizace a nezávislou zálohu přes Δ-47; nabídl autorizaci, až bude potřeba. Samotná biometrická aktivace je nyní konkrétní samostatný krok a dosud neproběhla.",
+    "Δ-47 připravil servisní rozhraní, pro zálohu vyhověla kapacita i kompatibilita. Daniel vytvořil zálohu gen 17 a kopii v chráněné paměti dronu s ověřeným kontrolním součtem. Existující data nesmazána; přesná velikost souboru a využití paměti neznámé.",
+    "Generace 18 připravena ve stagingu, lokální kontrola PASS, rollback dle výpisu AVAILABLE. Aktivní gen 17 nezměněna; skutečný rollback pod zátěží netestován.",
+    "Aktivace vyžaduje R-CLASS biometrii. Mercer uvádí, že takové oprávnění nemá, žádá Rudolfa o přiložení dlaně. Žádná autorizace aktivace ještě neproběhla.",
+    "Několik minut rutinní práce bez hodu; žádná změna zdraví, ruční synchronizace, konvergence ani paměti."
+  ],
+  "sources": [
+    "events/000079.json",
+    "events/000080.json",
+    "events/000087.json",
+    "events/000091.json",
+    "events/000092.json",
+    "world/expedition-ds03.json",
+    "characters/delta-47.json",
+    "inventories/data.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

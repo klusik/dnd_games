@@ -1084,73 +1084,74 @@
         ],
         "session": "UNLOCKED",
         "authority": "LOCAL",
-        "prompt": "ESC RETURN TO MAIN MENU",
-        "view": "VERIFY RECORD SIGNATURE",
+        "prompt": "PRESENT BIOMETRIC CREDENTIAL",
+        "view": "UPDATE PREVIEW",
         "biometric_match": "CONFIRMED",
         "subject": "RDF-ΔK452",
         "classification": "R-CLASS",
         "diagnostic_access": "GRANTED",
         "control_operations": "SUBJECT TO ADDITIONAL AUTHORIZATION",
-        "transition_signature": {
-          "event": "000091",
+        "generation_update_preview": {
+          "event": "000093",
           "terminal": "COMMS CONTROL-01",
           "protocol": "DAWN-SECURE-V2",
-          "view": "VERIFY RECORD SIGNATURE",
+          "view": "UPDATE PREVIEW",
           "reference": "SEED_00A1/G18",
-          "from_generation": 17,
-          "to_generation": 18,
+          "active_generation": 17,
+          "staged_generation": 18,
           "checks": [
             {
-              "name": "RECORD INTEGRITY",
+              "name": "GEN 17 BACKUP",
+              "status": "VERIFIED"
+            },
+            {
+              "name": "EXTERNAL COPY / Δ-47",
+              "status": "VERIFIED"
+            },
+            {
+              "name": "GEN 18 STAGING",
+              "status": "COMPLETE"
+            },
+            {
+              "name": "CONFIGURATION CHECK",
               "status": "PASS"
             },
             {
-              "name": "AUTHORITY MATCH",
-              "status": "PASS"
-            },
-            {
-              "name": "LOCAL TRUST ANCHOR",
-              "status": "PASS"
-            },
-            {
-              "name": "SIGNATURE VALIDATION",
-              "status": "PASS"
-            },
-            {
-              "name": "GENERATION SEQUENCE",
-              "status": "PASS"
+              "name": "LOCAL ROLLBACK",
+              "status": "AVAILABLE"
             }
           ],
-          "status": "TRANSITION RECORD VERIFIED",
-          "central_validation": "UNAVAILABLE",
-          "active_generation": 17,
-          "options": [
-            {
-              "number": 1,
-              "name": "EXPORT CURRENT KEY MANIFEST"
-            },
-            {
-              "number": 2,
-              "name": "PREPARE GENERATION UPDATE"
-            }
-          ],
-          "prompt": "ESC RETURN TO MAIN MENU",
-          "manifest_exported": false,
-          "update_staged": false,
+          "backup": {
+            "local": "VERIFIED",
+            "external_destination": "Δ-47 / protected memory",
+            "external": "VERIFIED",
+            "checksum_match": true,
+            "exact_size_bytes": null,
+            "existing_data_deleted": false
+          },
+          "update_staged": true,
           "update_activated": false,
-          "configuration_changed": false,
-          "certainty": "Lokální systém hlásí kryptografické ověření přechodového záznamu proti uloženému trust anchoru. Centrální validace není dostupná, nezávislá důvěryhodnost anchoru, živá identita peerů a budoucí úspěch handshake neověřeny."
+          "activation_authorization": {
+            "required_class": "R-CLASS",
+            "method": "BIOMETRIC CREDENTIAL",
+            "credential_presented": false,
+            "result": null
+          },
+          "prompt": "PRESENT BIOMETRIC CREDENTIAL",
+          "configuration_staged": true,
+          "active_configuration_changed": false,
+          "certainty": "Nový pozorovaný výpis a Mercerova rutinní práce. Kontrolní součet a dostupnost rollbacku podle kontroly, skutečný rollback nebyl proveden; žádné ověření živých peerů, žádná změna aktivních klíčů."
         }
       },
       "observed_by": "rudolf",
       "input_used": true,
       "authentication_attempted": true,
       "selected_function": {
+        "name": "PREPARE GENERATION UPDATE",
         "number": 2,
-        "name": "VERIFY RECORD SIGNATURE",
-        "parent": "COMMUNICATION LOG",
-        "event": "000091",
-        "selected_by": "rudolf"
+        "parent": "VERIFY RECORD SIGNATURE",
+        "event": "000093",
+        "selected_by": "Daniel Mercer with Rudolf approval"
       },
       "configuration_changed": false,
       "certainty": "Kara vizuálně přečetla obrazovku a sdělila Rudolfovi podstatné údaje. SERVICE INTERFACE CONNECTED a fyzické propojení kufříku mohou souviset, ale identita zařízení, datový tok, funkčnost antén a příčina neúplné synchronizace dosud neověřeny.",
@@ -1561,13 +1562,14 @@
         "certainty": "Kara přečetla lokální diagnostiku a slovně sdělila Rudolfovi, že přijímač větších datových přenosů a úložiště jsou napájeny ze stejné odpojené distribuční větve a rozvaděč se nachází v technické sekci. Jde o výpis systému; fyzický stav, příčina odpojení, průchodnost technické sekce, bezpečnost a možnost obnovení napájení nejsou ověřeny. Žádné ovládání napájení."
       },
       "last_attended": {
-        "event": "000091",
+        "event": "000093",
         "status": "ATTENDED",
         "observed_by": "rudolf",
-        "view": "VERIFY RECORD SIGNATURE",
+        "view": "UPDATE PREVIEW",
         "session": "UNLOCKED",
-        "configuration_changed": false,
-        "certainty": "Lokální ověření dokončeno, žádná další položka zvolena."
+        "configuration_changed": true,
+        "active_configuration_changed": false,
+        "certainty": "Staging a zálohy dokončeny, potvrzení aktivace neprovedeno."
       },
       "power_restoration_report": {
         "event": "000087",
@@ -1704,6 +1706,57 @@
         "update_activated": false,
         "configuration_changed": false,
         "certainty": "Lokální systém hlásí kryptografické ověření přechodového záznamu proti uloženému trust anchoru. Centrální validace není dostupná, nezávislá důvěryhodnost anchoru, živá identita peerů a budoucí úspěch handshake neověřeny."
+      },
+      "generation_update_preview": {
+        "event": "000093",
+        "terminal": "COMMS CONTROL-01",
+        "protocol": "DAWN-SECURE-V2",
+        "view": "UPDATE PREVIEW",
+        "reference": "SEED_00A1/G18",
+        "active_generation": 17,
+        "staged_generation": 18,
+        "checks": [
+          {
+            "name": "GEN 17 BACKUP",
+            "status": "VERIFIED"
+          },
+          {
+            "name": "EXTERNAL COPY / Δ-47",
+            "status": "VERIFIED"
+          },
+          {
+            "name": "GEN 18 STAGING",
+            "status": "COMPLETE"
+          },
+          {
+            "name": "CONFIGURATION CHECK",
+            "status": "PASS"
+          },
+          {
+            "name": "LOCAL ROLLBACK",
+            "status": "AVAILABLE"
+          }
+        ],
+        "backup": {
+          "local": "VERIFIED",
+          "external_destination": "Δ-47 / protected memory",
+          "external": "VERIFIED",
+          "checksum_match": true,
+          "exact_size_bytes": null,
+          "existing_data_deleted": false
+        },
+        "update_staged": true,
+        "update_activated": false,
+        "activation_authorization": {
+          "required_class": "R-CLASS",
+          "method": "BIOMETRIC CREDENTIAL",
+          "credential_presented": false,
+          "result": null
+        },
+        "prompt": "PRESENT BIOMETRIC CREDENTIAL",
+        "configuration_staged": true,
+        "active_configuration_changed": false,
+        "certainty": "Nový pozorovaný výpis a Mercerova rutinní práce. Kontrolní součet a dostupnost rollbacku podle kontroly, skutečný rollback nebyl proveden; žádné ověření živých peerů, žádná změna aktivních klíčů."
       }
     },
     "drone_arrival": {
@@ -1767,15 +1820,32 @@
           "Pouze po kontrole a rozhodnutí hráče aktivace a autentizace uzlů"
         ],
         "kara_proposal": "Δ-47 jako nezávislé záložní úložiště",
-        "drone_compatibility_verified": false,
-        "drone_capacity_verified": false,
+        "drone_compatibility_verified": true,
+        "drone_capacity_verified": true,
         "rollback_verified": false,
         "mercer_assistance_offered": true,
         "additional_authorization_possible": true,
-        "player_approved_execution": false,
-        "execution_started": false
+        "player_approved_execution": true,
+        "execution_started": true,
+        "rollback_availability_reported": true,
+        "latest_execution": {
+          "event": "000093",
+          "backup_complete": true,
+          "staging_complete": true,
+          "activation_awaiting_biometric": true
+        }
       },
       "kara_question_answered": true
+    },
+    "update_authorization": {
+      "event": "000093",
+      "required_class": "R-CLASS",
+      "mercer_claims_no_authority": true,
+      "player_general_offer_of_authorization": true,
+      "activation_credential_presented": false,
+      "activation_result": null,
+      "knowledge_basis": "Mercer ví o provedení SEED_REBOOT a pozoroval odemčenou konzoli a diagnostiku; rozsah oprávnění nezná.",
+      "certainty": "Požadavek konzole a Mercerovo vlastní tvrzení; skutečná oprávnění neověřena."
     }
   },
   "engineering_approach": {
@@ -1852,11 +1922,10 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000092",
-          "player_question": "Danieli, a co byste teď tedy navrhoval?",
-          "mercer_response": "Export gen 17, nezávislá záloha, staging gen 18, kontrola možnosti návratu, po kontrole aktivace a autentizace uzlů. Nabízí provést Rudolfa postupem; případná autorizace hráče.",
-          "question": null,
-          "certainty": "Navržený postup, nikoli potvrzená dostupnost rollbacku, kompatibilita dronu nebo oprávnění."
+          "event": "000093",
+          "mercer_response": "R-Class? Tak tohle oprávnění já rozhodně nemám. Zkusíte přiložit dlaň? Tím už bychom skutečně aktivovali nové klíče.",
+          "question": "Zkusíte přiložit dlaň?",
+          "certainty": "Tvrzení o vlastním oprávnění, nikoli nezávislé ověření. Pozorovaný požadavek systému."
         }
       },
       "visible_equipment": {
@@ -2051,20 +2120,20 @@
       }
     },
     "positions": {
-      "event": "000092",
+      "event": "000093",
       "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
       "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 vedle Rudolfa u konzole",
-      "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem",
+      "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 u konzole, servisní rozhraní připraveno",
       "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole"
     },
     "certainty": "Kara vstoupila do D-04, Rudolf a Δ-47 se vrátili do D-02; rozvod zatím nezapnut, čeká na potvrzení.",
     "monitoring_split": {
       "event": "000086",
       "positions": {
-        "event": "000092",
+        "event": "000093",
         "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
         "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 vedle Rudolfa u konzole",
-        "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem",
+        "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 u konzole, servisní rozhraní připraveno",
         "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole"
       },
       "route": [
@@ -2084,7 +2153,7 @@
         "last_message": "Jo, za chvilku jsme tam."
       },
       "fault_history_review_result": null,
-      "last_update_event": "000092",
+      "last_update_event": "000093",
       "post_restoration_coordination": {
         "event": "000088",
         "reported_by": "Rudolf",

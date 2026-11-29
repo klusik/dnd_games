@@ -54,7 +54,8 @@
     "Den 19, event 000089: Rudolf požádal, aby přišli; Kara s Mercerem se vrátila do D-02. Slyšela Mercerovo hlášení o ustáleném proudu a že ochrana znovu nevybavila. Na stav čtvrtého bloku se zeptala Rudolfa, výsledek zatím nezná.",
     "Den 19, event 000090: Rudolf oznámil dokončení čtvrtého bloku a SIGNATURE VALIDATION PENDING. Mercer navrhl ověření podpisu volbou 2 a přesunul se ke kufříku. Kara doufá v odemčení archivu, jde o očekávání, nikoli ověřený důsledek.",
     "Den 19, event 000091: Viděla lokální kontroly přechodu SEED_00A1/G18 PASS, centrální validace nedostupná a aktivní generace stále 17. Slyšela Mercerův návrh zálohy a stagingu. Možnost otevření archivu paměti zatím neověřena.",
-    "Den 19, event 000092: Rudolf kladně reagoval na otázku ohledně možnosti otevření archivu. Mercer navrhl zálohovat gen 17, připravit gen 18, ověřit možnost návratu a teprve po kontrole případně aktivovat a autentizovat uzly. Kara navrhla Δ-47 jako záložní úložiště; kompatibilita a kapacita neověřeny. Žádná operace zahájena."
+    "Den 19, event 000092: Rudolf kladně reagoval na otázku ohledně možnosti otevření archivu. Mercer navrhl zálohovat gen 17, připravit gen 18, ověřit možnost návratu a teprve po kontrole případně aktivovat a autentizovat uzly. Kara navrhla Δ-47 jako záložní úložiště; kompatibilita a kapacita neověřeny. Žádná operace zahájena.",
+    "Den 19, event 000093: Δ-47 je použitelný pro zálohu manifestu gen 17; kontrolní součet kopie ověřen. Gen 18 připravena, aktivní stále 17, náhled hlásí dostupný lokální rollback. Aktivace vyžaduje R-CLASS biometrii; Daniel tvrdí, že oprávnění nemá. Rudolf zatím neprovedl biometrické potvrzení."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -69,7 +70,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "U hlavní konzole D-02 s Rudolfem a Mercerem; Rudolf kladně reagoval na možnost otevření archivu. Kara navrhla využít Δ-47 jako nezávislé záložní úložiště, čeká na rozhodnutí o dalším postupu.",
+  "current_activity": "U hlavní konzole D-02 s Rudolfem a Mercerem, sleduje zálohu a staging; čeká na rozhodnutí o biometrické aktivaci gen 18.",
   "level": null,
   "xp": null,
   "species": "Human",

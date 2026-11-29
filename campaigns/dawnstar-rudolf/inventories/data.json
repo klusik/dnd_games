@@ -145,6 +145,16 @@
       "source": "rudolf_dawnstar_updated.txt, den 18; events/000003.json",
       "notes": "Záloha v 4B; Memory Isolation Archive šifrovaný, triple-node, COMMS_SYNC nedokončená. Zatím nečíst neodhalený obsah.",
       "location": "4B"
+    },
+    {
+      "id": "ds03-gen17-manifest-backup",
+      "name": "Záloha manifestu kryptografické generace 17 (DS-03)",
+      "status": "confirmed",
+      "quantity": 1,
+      "unit": "ověřená digitální záloha",
+      "source": "events/000093.json",
+      "notes": "Lokální export na DS-03 a nezávislá kopie v chráněné paměti Δ-47. Kontrolní součet ověřen. Přesná velikost neznámá, nejde o potvrzení funkčnosti skutečné obnovy ani o získání soukromých klíčů.",
+      "location": "DS-03 a Δ-47"
     }
   ],
   "notes": "Digitální kopie jsou evidovány dle potvrzeného přenosu; neznámý počet souborů není nula. Žádné tajné soubory ani původní soukromé podklady se nekopírují."

@@ -5,7 +5,7 @@
   "kind": "character_sheet",
   "portrait_ref": "characters/portraits/delta-47.webp",
   "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz.",
-  "location": "DS-03, uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem",
+  "location": "DS-03, uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole s Rudolfem",
   "status": "Provozuschopný",
   "functions": [
     "Scanning",
@@ -33,7 +33,7 @@
     "Extendable antenna array"
   ],
   "designation": "Δ-47",
-  "current_activity": "Po schválení rozdělení následoval Rudolfa po známé trase z D-04 zpět do D-02. Čeká na pokyn, žádný nový sken, připojení ani zásah.",
+  "current_activity": "Na Rudolfův pokyn připravil servisní rozhraní. Uložena ověřená záloha manifestu gen 17 v chráněné paměti; přesný objem a volná kapacita neznámé. Čeká u konzole na další pokyn.",
   "body": "Čtyřnohý nízký kloubový dron s otočnou hlavicí a vysouvací anténou; pozdější scény jej popisují i jako létající. Režim pohybu lze měnit jen podle doloženého vybavení, přesný pohon neověřen.",
   "original_designation": "SIRIUS MINING SECURITY NODE",
   "authorization": {
@@ -152,5 +152,16 @@
     "connected_to_main_console": false,
     "configuration_changed": false,
     "certainty": "Vlastní vyjádření dronu o možné diagnostické asistenci v rámci známých funkcí. Nejde o ověření konkrétní kompatibility s DAWN-SECURE-V2, získání referenčních klíčů ani oprávnění provést aktualizaci. Žádný nový technický test ani externí dotaz."
+  },
+  "last_manifest_backup": {
+    "event": "000093",
+    "record": "DS-03 / DAWN-SECURE-V2 / gen 17",
+    "storage": "protected memory",
+    "checksum_match": true,
+    "exact_size_bytes": null,
+    "existing_data_deleted": false,
+    "compatibility": "PASS",
+    "capacity": "SUFFICIENT",
+    "inventory_item_id": "ds03-gen17-manifest-backup"
   }
 }
