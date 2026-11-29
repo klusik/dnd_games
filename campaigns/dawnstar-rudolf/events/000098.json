@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 97,
+  "revision": 98,
+  "day": 19,
+  "type": "arrival_at_personnel_facilities",
+  "player_action": "„Díky!“ Zvedneme se tedy všichni včetně drona a vyrazíme na ubikace.",
+  "dm_response": "Δ-47 zasunul servisní konektor a připojil se ke skupině. Daniel nechal kufřík u komunikačního stojanu a vedl skupinu známou cestou z D-02 přes recepci do pravého křídla. U rozcestí k D-04 a D-05 pokračoval k PERSONNEL FACILITIES D-05 a otevřel dveře místním panelem. Skupina vstoupila do společenské místnosti: teplejší osvětlení, šedá protiskluzová podlaha, fotografie krajin různých planet, kuchyňský kout, jídelní stůl, šest židlí, menší pohovka, umytý hrnek a talíř na odkapávači. Daniel řekl: „Tady poslední dobou trávím většinu času, když zrovna něco neopravujeme. Tedy neopravujeme, opravuju,“ a usmál se. Ukázal krátkou chodbičku k ubikacím a hygienickému zázemí, otevřel pokoj se dvěma samostatnými lůžky, skříňkami a malým psacím stolem; povlečení čisté, starší. „Tady můžete být oba. Dveře se dají zevnitř zamknout.“ Kara: „Já bych si asi dala nejdřív tu sprchu. Nevadí?“ Daniel: „Klidně. Já zatím postavím vodu na čaj.“ Skupina je u nabídnutého pokoje, přibližně dvě minuty od odchodu z D-02. Vnitřní zámek pokoje, funkční sprcha, voda a zásoby dosud neotestovány; nikdo se zatím nesprchoval, nepil, nejedl ani neodpočíval. Žádný nový přenos ani analýza archivu. Δ-47 odpojen od servisního rozhraní, uložená data zachována. Kufřík ponechán u stojanu, bez doložené manipulace. Neprovedena nová kontrola stavu komunikační relace po odchodu.",
+  "rolls": [],
+  "changes": [
+    "Skupina včetně Δ-47 a Daniela přešla z D-02 přes recepci a pravý koridor do D-05 PERSONNEL FACILITIES; D-05 otevřeny Danielem místním panelem, průchod potvrzen.",
+    "Pozorována společenská místnost s kuchyňským koutem, jídelním stolem, šesti židlemi, pohovkou a krátká chodba k ubikacím a hygienickému zázemí. Daniel otevřel pokoj se dvěma lůžky, skříňkami a stolem a nabídl jej Rudolfovi a Kaře. Možnost zamknutí zevnitř zatím jeho sdělení.",
+    "Kara navrhla sprchu, Daniel nabízí přípravu čaje; zatím žádná konzumace ani sprchování nebo odpočinek.",
+    "Δ-47 ukončil fyzické připojení k hlavní konzoli a přesunul se se skupinou. Archiv i záloha manifestu zachovány; žádná analýza.",
+    "Přibližně +2 minuty, žádný hod, změna zdraví, inventáře, aktivních klíčů, konvergence ani obnova paměti."
+  ],
+  "sources": [
+    "events/000048.json",
+    "events/000086.json",
+    "events/000096.json",
+    "events/000097.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "characters/delta-47.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

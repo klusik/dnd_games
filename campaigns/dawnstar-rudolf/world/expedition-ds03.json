@@ -1534,7 +1534,7 @@
       },
       "last_attended": {
         "event": "000097",
-        "status": "ATTENDED",
+        "status": "UNATTENDED BY PARTY",
         "observed_by": "rudolf",
         "view": "MEMORY ARCHIVE EXPORT RESULT",
         "session": "UNLOCKED",
@@ -1805,6 +1805,15 @@
         "memory_restoration_started": false,
         "elapsed_minutes_approx": 4,
         "certainty": "Pozorovaný úspěšný export do dronu a kontrola úplnosti; obsah ani offline čitelnost dosud neověřeny."
+      },
+      "departure_observation": {
+        "event": "000098",
+        "party_left": true,
+        "drone_disconnected": true,
+        "case_left_at_rack": true,
+        "case_manipulated": false,
+        "session_state_rechecked": false,
+        "configuration_changed": false
       }
     },
     "drone_arrival": {
@@ -1933,10 +1942,11 @@
       "exact_supplies": null,
       "kara_agrees_to_rest": true,
       "guide_offered": true,
-      "player_followed": false,
+      "player_followed": true,
       "rest_started": false,
       "consumption_confirmed": false,
-      "certainty": "Mercerova nabídka a popis; stav zařízení, počet volných lůžek a množství zásob dosud osobně neověřeny."
+      "certainty": "Mercerova nabídka a popis; stav zařízení, počet volných lůžek a množství zásob dosud osobně neověřeny.",
+      "arrival_event": "000098"
     }
   },
   "engineering_approach": {
@@ -1993,7 +2003,7 @@
         "appearance": "Muž v tmavém pracovním skafandru, průhledné hledí, krátké prošedivělé vlasy a strniště",
         "held_object": "V pravé ruce předmět podobný diagnostickému přístroji, funkce neověřena",
         "initial_position": "U vnitřní strany rámu D-04, levá ruka opřená o rám",
-        "current_position": "Uvnitř COMMUNICATIONS CONTROL D-02 stojí u vedlejší konzole s diagnostickým přístrojem",
+        "current_position": "Uvnitř D-05 PERSONNEL FACILITIES u nabídnutého pokoje",
         "identity": {
           "claimed_name": "Daniel Mercer",
           "claimed_role": "Maintenance Technician",
@@ -2013,11 +2023,10 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000097",
-          "player_question": "Co jsme získali? Je kde odpočívat a jsou tu zásoby?",
-          "mercer_response": "Tříuzlová zabezpečená komunikace obnovena, přístup k dříve uzamčeným záznamům, spojení mimo planetu neověřeno. Ubikace, sprchy, kuchyňka, dvě volná lůžka, pitná voda, trvanlivé potraviny. Nabízí doprovod.",
+          "event": "000098",
+          "mercer_response": "Tady můžete být oba. Dveře se dají zevnitř zamknout. Klidně. Já zatím postavím vodu na čaj.",
           "question": null,
-          "certainty": "Technický výsledek odpovídá konzoli; ubytování a zásoby zatím pouze vlastní sdělení Mercera."
+          "certainty": "Nabídnutý pokoj a lůžka pozorovány, vnitřní zámek a funkčnost vody zatím neověřeny."
         }
       },
       "visible_equipment": {
@@ -2212,21 +2221,21 @@
       }
     },
     "positions": {
-      "event": "000097",
-      "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
-      "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 u Rudolfa u hlavní konzole",
-      "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 u servisního rozhraní konzole po exportu",
-      "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 stojí u vedlejší konzole, nabízí doprovod do D-05"
+      "event": "000098",
+      "rudolf": "Uvnitř D-05 PERSONNEL FACILITIES u otevřeného nabídnutého dvoulůžkového pokoje",
+      "kara": "Uvnitř D-05 PERSONNEL FACILITIES u Rudolfa",
+      "drone": "Uvnitř D-05 PERSONNEL FACILITIES se skupinou, odpojen od konzole",
+      "mercer": "Uvnitř D-05 PERSONNEL FACILITIES u nabídnutého pokoje"
     },
     "certainty": "Kara vstoupila do D-04, Rudolf a Δ-47 se vrátili do D-02; rozvod zatím nezapnut, čeká na potvrzení.",
     "monitoring_split": {
       "event": "000086",
       "positions": {
-        "event": "000097",
-        "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
-        "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 u Rudolfa u hlavní konzole",
-        "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 u servisního rozhraní konzole po exportu",
-        "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02 stojí u vedlejší konzole, nabízí doprovod do D-05"
+        "event": "000098",
+        "rudolf": "Uvnitř D-05 PERSONNEL FACILITIES u otevřeného nabídnutého dvoulůžkového pokoje",
+        "kara": "Uvnitř D-05 PERSONNEL FACILITIES u Rudolfa",
+        "drone": "Uvnitř D-05 PERSONNEL FACILITIES se skupinou, odpojen od konzole",
+        "mercer": "Uvnitř D-05 PERSONNEL FACILITIES u nabídnutého pokoje"
       },
       "route": [
         "D-04",
@@ -2245,7 +2254,7 @@
         "last_message": "Jo, za chvilku jsme tam."
       },
       "fault_history_review_result": null,
-      "last_update_event": "000097",
+      "last_update_event": "000098",
       "post_restoration_coordination": {
         "event": "000088",
         "reported_by": "Rudolf",
@@ -2299,5 +2308,77 @@
       "synchronization_started_by_player": false,
       "elapsed_minutes_approx": 1
     }
+  },
+  "personnel_facilities": {
+    "event": "000098",
+    "door": "D-05",
+    "entry": {
+      "operator": "Daniel Mercer",
+      "method": "LOCAL PANEL",
+      "opened": true,
+      "party_entered": true,
+      "route": [
+        "D-02",
+        "Levý koridor",
+        "RECEPTION",
+        "Pravý koridor",
+        "Rozcestí",
+        "D-05"
+      ],
+      "elapsed_minutes_approx": 2
+    },
+    "common_room": {
+      "observed": true,
+      "lighting": "Teplejší odstín",
+      "floor": "Šedý protiskluzový materiál",
+      "decor": "Fotografie krajin různých planet",
+      "furniture": [
+        "kuchyňský kout",
+        "jídelní stůl",
+        "6 židlí",
+        "menší pohovka"
+      ],
+      "observed_utensils": [
+        "umytý hrnek",
+        "talíř na odkapávači"
+      ]
+    },
+    "lodging": {
+      "offered_room": "Dvoulůžkový pokoj; číslo nezjištěno",
+      "access": "Otevřen Danielem",
+      "observed_beds": 2,
+      "bed_linen": "Čisté, starší",
+      "furniture": [
+        "skříňky",
+        "malý psací stůl"
+      ],
+      "inside_lock_reported": true,
+      "lock_tested": false,
+      "assigned_to": [
+        "Rudolf",
+        "Kara"
+      ],
+      "rest_started": false
+    },
+    "hygiene": {
+      "location": "Krátká chodba od společenské místnosti",
+      "reported_available": true,
+      "function_tested": false
+    },
+    "supplies": {
+      "drinking_water_reported": true,
+      "nonperishable_food_reported": true,
+      "quantity": null,
+      "tea_preparation_offered": true,
+      "consumed": false
+    },
+    "positions": {
+      "event": "000098",
+      "rudolf": "Uvnitř D-05 PERSONNEL FACILITIES u otevřeného nabídnutého dvoulůžkového pokoje",
+      "kara": "Uvnitř D-05 PERSONNEL FACILITIES u Rudolfa",
+      "drone": "Uvnitř D-05 PERSONNEL FACILITIES se skupinou, odpojen od konzole",
+      "mercer": "Uvnitř D-05 PERSONNEL FACILITIES u nabídnutého pokoje"
+    },
+    "certainty": "Vstup a popsané prostory přímo pozorovány, nikoli podrobná prohlídka. Funkčnost zámku pokoje, sprchy, vody a stav zásob dosud neověřeny."
   }
 }

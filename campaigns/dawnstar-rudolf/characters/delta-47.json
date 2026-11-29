@@ -5,7 +5,7 @@
   "kind": "character_sheet",
   "portrait_ref": "characters/portraits/delta-47.webp",
   "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz.",
-  "location": "DS-03, uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole s Rudolfem",
+  "location": "DS-03, uvnitř D-05 PERSONNEL FACILITIES se skupinou",
   "status": "Provozuschopný",
   "functions": [
     "Scanning",
@@ -33,7 +33,7 @@
     "Extendable antenna array"
   ],
   "designation": "Δ-47",
-  "current_activity": "Na Rudolfův pokyn se připojil k servisnímu rozhraní a stáhl celý dostupný archiv izolace paměti RDF-ΔK452; kontrola úplnosti dokončena, stojí u konzole. Obsah neanalyzován; předchozí manifest gen 17 a data zachovány.",
+  "current_activity": "Po dokončeném exportu odpojil servisní konektor od konzole v D-02, následoval Rudolfa a ostatní do D-05. Uložená data zachována, čeká na další pokyn.",
   "body": "Čtyřnohý nízký kloubový dron s otočnou hlavicí a vysouvací anténou; pozdější scény jej popisují i jako létající. Režim pohybu lze měnit jen podle doloženého vybavení, přesný pohon neověřen.",
   "original_designation": "SIRIUS MINING SECURITY NODE",
   "authorization": {
