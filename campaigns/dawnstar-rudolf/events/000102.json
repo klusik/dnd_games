@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 101,
+  "revision": 102,
+  "day": 19,
+  "type": "reflection_on_supervisor_role",
+  "player_action": "„nemyslím si nic, nevíme, jaká byla naše stanoviska a důvody. Každopádně jsi byla supervizorka projektu, hmm hmmm...“ (a usrknu čaje)",
+  "dm_response": "Rudolf Kaře řekl, že si zatím nedělá závěr, protože neznají svá tehdejší stanoviska a důvody; připomněl její roli supervizorky a usrkl čaje. Kara přikývla, podívala se na svůj archivní podpis: „Jo. Jenže pořád nevím, jestli jsem dohlížela na celý projekt, na nějakou jeho část, nebo přímo na tebe. A komu jsem se vlastně zodpovídala.“ Napila se čaje a zavřela dokument na datapadu. „Mohli bychom se Daniela zeptat, co přesně znamenalo oprávnění Supervisor-5. Třeba mě dokonce najde v nějakém personálním registru, ke kterému jsme se ještě nedostali.“ Opřela se v židli a protáhla si nohy. „A taky bych si od něj ráda poslechla, jak vlastně vypadal jeho život tady předtím, než se to všechno pokazilo. Zatím jsme se ho skoro na nic osobního nezeptali.“ Jde o návrh Kary na pozdější rozhovor, nikoli potvrzení existence dalšího dostupného registru nebo Danielových znalostí. Daniel není přítomen a obsah archivu mu dosud nebyl sdělen. Rudolf ani Kara nezaujali konečný soud o okolnostech transportu; Rudolf výslovně upozornil na neznámý kontext. Oba se napili čaje, přesné množství neznámé, čaj pochází ze zásob stanice, nikoli expedičních zásob. Nikdo se nepřesunul, žádné obnovení vzpomínek, aktivace konvergence ani změna implantátu. Krátký rozhovor bez hodu.",
+  "rolls": [],
+  "changes": [
+    "Rudolf vyjádřil, že bez znalosti dřívějšího kontextu nechce dělat závěr o jejich rozhodnutích; připomněl roli Kary jako supervizorky.",
+    "Kara vyjádřila nejistotu ohledně přesného rozsahu své funkce a hierarchie, navrhla zeptat se Mercera na význam Supervisor-5 a jeho život před poruchami. Dostupnost dalších registrů ani jeho znalosti nejsou ověřeny.",
+    "Oba se napili čaje ze stanice; množství nevyčísleno, expediční zásoby beze změny. Kara zavřela dokument na datapadu; archiv zůstává uchován.",
+    "Bez přesunu, nového přenosu, sdělení obsahu Mercerovi, aktivace paměťových dat či konvergence, bez hodu. Krátký rozhovor, přesný čas neurčen."
+  ],
+  "sources": [
+    "events/000095.json",
+    "events/000100.json",
+    "events/000101.json",
+    "world/memory-isolation-archive.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

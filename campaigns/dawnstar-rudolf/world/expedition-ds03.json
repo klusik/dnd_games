@@ -2385,21 +2385,32 @@
       "nonperishable_food_reported": true,
       "quantity": null,
       "tea_preparation_offered": true,
-      "consumed": false,
+      "consumed": true,
       "tea": {
         "event": "000099",
         "prepared_reported_by": "Kara",
         "location": "Kuchyňka D-05",
-        "player_consumed": false,
+        "player_consumed": true,
         "station_water_quantity": null,
         "delivery": {
           "event": "000100",
           "delivered_by": "Kara",
           "cups": 2,
           "location": "Psací stůl v nabídnutém dvoulůžkovém pokoji",
-          "player_consumed": false,
-          "kara_consumed": false,
+          "player_consumed": true,
+          "kara_consumed": true,
           "station_water_quantity": null
+        },
+        "consumption": {
+          "event": "000102",
+          "participants": [
+            "Rudolf",
+            "Kara"
+          ],
+          "amount": null,
+          "unit": "část hrnku",
+          "source": "Zásoby DS-03; ne expediční zásoby",
+          "certainty": "Rudolf usrkl, Kara se napila; žádný celý hrnek potvrzen."
         }
       }
     },
@@ -2431,7 +2442,15 @@
       "all_readable_records_presented": true,
       "binary_memory_present": true,
       "binary_memory_executed": false,
-      "archive_chronology_certainty": "Pořadí záznamů, absolutní datum neověřeno"
+      "archive_chronology_certainty": "Pořadí záznamů, absolutní datum neověřeno",
+      "last_discussion": {
+        "event": "000102",
+        "player_position": "Bez znalosti okolností nelze hodnotit dřívější jednání.",
+        "kara_proposal": "Zeptat se Daniela na význam Supervisor-5, případné další personální registry a jeho zkušenosti před poruchou.",
+        "document_closed_on_datapad": true,
+        "mercer_informed": false,
+        "discussion_with_mercer_started": false
+      }
     }
   }
 }
