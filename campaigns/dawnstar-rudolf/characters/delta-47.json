@@ -3,6 +3,8 @@
   "campaign_id": "dawnstar-rudolf",
   "id": "delta-47",
   "kind": "character_sheet",
+  "portrait_ref": "characters/portraits/delta-47.webp",
+  "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz.",
   "location": "DS-03, uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem",
   "status": "Provozuschopný",
   "functions": [

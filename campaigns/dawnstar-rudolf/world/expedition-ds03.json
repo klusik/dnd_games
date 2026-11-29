@@ -1612,6 +1612,8 @@
         "verified": false
       },
       "contact": {
+        "portrait_ref": "characters/portraits/daniel-mercer.webp",
+        "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz totožnosti.",
         "event": "000077",
         "player_greeting": "Dobrý den, můžeme vstoupit? Nejsme nepřátelé.",
         "speaker_visible": true,

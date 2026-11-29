@@ -3,6 +3,8 @@
   "campaign_id": "dawnstar-rudolf",
   "id": "kara",
   "kind": "character_sheet",
+  "portrait_ref": "characters/portraits/kara.webp",
+  "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz.",
   "location": "DS-03, uvnitř ENGINEERING & MAINTENANCE D-04 s Mercerem",
   "role": "Spojenkyně, analýza biologických vzorků",
   "relationship": "Vzájemná důvěra, společná historie; samostatná osobnost",
