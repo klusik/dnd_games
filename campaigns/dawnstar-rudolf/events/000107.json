@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 106,
+  "revision": 107,
+  "day": 19,
+  "type": "mercer_insight_check",
+  "player_action": "Než něco řeknu, pokusím se sledovat mikropohyby v Danielově obličeji, řeč těla, prostě cokoliv, co by ukazovalo na to, jestli to, co říká, tomu věří že je pravda, anebo záměrně mlží.\nHod il jsem 9",
+  "dm_response": "Rudolf před odpovědí pozoroval Danielovu mimiku, intonaci, pohled, držení těla a ruce, aby posoudil upřímnost či záměrné zatajování. Daniel držel hrnek oběma rukama, předloktí opřená o stůl. Hráč hodil Insight 9+4=13. Při popisu práce Daniel mluvil plynule bez výrazných změn intonace; při zmínce o Nadii a jejím odjezdu sklopil pohled a sevřel hrnek pevněji, při vzpomínce na prostírání pro dva se krátce pousmál. Rudolf nezaznamenal výrazný rozpor mezi slovy a emocionální reakcí, osamělost působí autenticky a výpověď spíše upřímně. Nedokáže však rozlišit, zda Daniel řekl vše, co ví o odjezdu, nebo jen to, co považuje za podstatné. Jde o omezený dojem z chování, nikoli důkaz pravdy, záměru nebo nepřítomnosti zatajování. Daniel položil hrnek na stůl, čeká na reakci. Doplnění dříve odehraného, ale v eventu 000106 nezaznamenaného závěru: Kara se zeptala, zda byl celý měsíc sám. Daniel: „Jo. Ze začátku jsem ještě prostíral v kuchyni pro dva. Čekal jsem, že se Nadia každou chvíli vrátí.“ Napil se a dodal: „Vy máte alespoň jeden druhého. To vám docela závidím.“ Jde o dřívější dialog, nikoli nový tah. Přerušený zápis čekajícího hodu se na main neprovedl; proto je požadavek a skutečný výsledek uložen společně v eventu 000107. Bez přesunu, nového sdílení osobních informací, dalších příznaků či změny zdraví, inventáře nebo implantátu. Krátké pozorování, přesný čas neurčen.",
+  "rolls": [
+    {
+      "actor": "rudolf",
+      "skill": "Insight",
+      "dice": "1d20",
+      "roll": 9,
+      "modifier": 4,
+      "total": 13,
+      "outcome": "partial_success",
+      "result": "Výpověď působí spíše upřímně, emocionální reakce na Nadiu a osamělost odpovídají řeči; úplnost výpovědi nelze posoudit."
+    }
+  ],
+  "changes": [
+    "Vyhodnocen hráčův Insight 9+4=13, omezené pozorování Danielových reakcí na vyprávění. Dojem upřímnosti není potvrzením úplnosti ani pravdivosti výpovědi.",
+    "Doplněn závěr dialogu z předchozího tahu 000106, bez opakování události: Daniel uvedl, že čekal na návrat Nadii, prostíral pro dva, vyjádřil závist nad jejich vzájemnou společností, napil se čaje.",
+    "Daniel položil hrnek na stůl a čeká na Rudolfovu reakci; žádné nové sdělení archivu, přesun, spotřeba expedičních zásob nebo změna mechanického stavu.",
+    "Přerušené uložení čekajícího hodu nebylo na main, hod proto uložen v jedné revizi s původní akcí."
+  ],
+  "sources": [
+    "events/000106.json",
+    "characters/rudolf.json",
+    "rules.md",
+    "world/expedition-ds03.json",
+    "Přímý závěr předchozího tahu v konverzaci a skutečný hráčův hod"
+  ],
+  "correction_of": null
+}

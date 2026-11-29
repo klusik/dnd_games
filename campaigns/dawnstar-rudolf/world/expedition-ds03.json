@@ -2045,7 +2045,13 @@
           "instruction": "Udržet stanici v provozu do jejich návratu",
           "subsequent_contact_reported": false,
           "transport_available_to_mercer_reported": false,
-          "independently_verified": false
+          "independently_verified": false,
+          "additional_statement": {
+            "event": "000106",
+            "recorded_in_event": "000107",
+            "statement": "Tvrdí, že po odjezdu byl sám, zprvu prostíral pro dva v očekávání návratu Nadii.",
+            "independently_verified": false
+          }
         }
       },
       "visible_equipment": {
@@ -2478,7 +2484,8 @@
         "mercer_poured_tea": {
           "event": "000106",
           "amount": null,
-          "consumed": false
+          "consumed": true,
+          "consumption_recorded_event": "000107"
         }
       }
     },
@@ -2547,7 +2554,25 @@
       "mercer_account": "engineering_approach.threshold.contact.personnel_departure_account",
       "archive_disclosed": false,
       "implant_disclosed": false,
-      "kara_supervisor_role_disclosed": false
+      "kara_supervisor_role_disclosed": false,
+      "last_insight": {
+        "event": "000107",
+        "actor": "rudolf",
+        "skill": "Insight",
+        "dice": "1d20",
+        "roll": 9,
+        "modifier": 4,
+        "total": 13,
+        "outcome": "partial_success",
+        "result": "Výpověď působí spíše upřímně, emocionální reakce na Nadiu a osamělost odpovídají řeči; úplnost výpovědi nelze posoudit.",
+        "scope": "Danielovo vyprávění o práci, odjezdu personálu a osamělosti",
+        "observations": [
+          "Plynulá řeč při popisu práce",
+          "Při zmínce o Nadii a odjezdu sklopil pohled, sevřel hrnek",
+          "Krátký úsměv při vzpomínce na prostírání pro dva"
+        ],
+        "certainty": "Omezený dojem Rudolfa, nikoli nezávislý důkaz pravdy nebo úplnosti."
+      }
     }
   }
 }
