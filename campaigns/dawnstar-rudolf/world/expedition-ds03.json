@@ -1845,7 +1845,13 @@
       "activation_credential_presented": false,
       "activation_result": null,
       "knowledge_basis": "Mercer ví o provedení SEED_REBOOT a pozoroval odemčenou konzoli a diagnostiku; rozsah oprávnění nezná.",
-      "certainty": "Požadavek konzole a Mercerovo vlastní tvrzení; skutečná oprávnění neověřena."
+      "certainty": "Požadavek konzole a Mercerovo vlastní tvrzení; skutečná oprávnění neověřena.",
+      "last_discussion": {
+        "event": "000094",
+        "player_intent": "Objasnit minulost i přes riziko nepříjemných zjištění.",
+        "activation_credential_presented": false,
+        "mercer_question": "Vybavujete si někoho z lidí, kteří tady pracovali, třeba z vedení projektu?"
+      }
     }
   },
   "engineering_approach": {
@@ -1922,10 +1928,11 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000093",
-          "mercer_response": "R-Class? Tak tohle oprávnění já rozhodně nemám. Zkusíte přiložit dlaň? Tím už bychom skutečně aktivovali nové klíče.",
-          "question": "Zkusíte přiložit dlaň?",
-          "certainty": "Tvrzení o vlastním oprávnění, nikoli nezávislé ověření. Pozorovaný požadavek systému."
+          "event": "000094",
+          "player_statement": "R-class znám, původ nevím; nejspíš jsem tu měl vysoká oprávnění. Chceme přijít na kloub minulosti.",
+          "mercer_response": "Počkejte, vy si opravdu nepamatujete, jakou funkci jste tady zastával? Máte přístup k systémům, ke kterým se já jako technik nedostanu, a přitom nevíte proč? Zajímavé. A vybavujete si vůbec někoho z lidí, kteří tady pracovali? Třeba někoho z vedení projektu?",
+          "question": "Vybavujete si někoho z lidí, kteří tady pracovali, třeba z vedení projektu?",
+          "certainty": "Mercer zná Rudolfovo sdělení o R-class a předchozí činnosti; rozsah skutečných oprávnění k aktivaci, jeho vlastní minulost a historie implantátu dosud neověřeny."
         }
       },
       "visible_equipment": {

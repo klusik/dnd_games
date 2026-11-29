@@ -55,7 +55,8 @@
     "Den 19, event 000090: Rudolf oznámil dokončení čtvrtého bloku a SIGNATURE VALIDATION PENDING. Mercer navrhl ověření podpisu volbou 2 a přesunul se ke kufříku. Kara doufá v odemčení archivu, jde o očekávání, nikoli ověřený důsledek.",
     "Den 19, event 000091: Viděla lokální kontroly přechodu SEED_00A1/G18 PASS, centrální validace nedostupná a aktivní generace stále 17. Slyšela Mercerův návrh zálohy a stagingu. Možnost otevření archivu paměti zatím neověřena.",
     "Den 19, event 000092: Rudolf kladně reagoval na otázku ohledně možnosti otevření archivu. Mercer navrhl zálohovat gen 17, připravit gen 18, ověřit možnost návratu a teprve po kontrole případně aktivovat a autentizovat uzly. Kara navrhla Δ-47 jako záložní úložiště; kompatibilita a kapacita neověřeny. Žádná operace zahájena.",
-    "Den 19, event 000093: Δ-47 je použitelný pro zálohu manifestu gen 17; kontrolní součet kopie ověřen. Gen 18 připravena, aktivní stále 17, náhled hlásí dostupný lokální rollback. Aktivace vyžaduje R-CLASS biometrii; Daniel tvrdí, že oprávnění nemá. Rudolf zatím neprovedl biometrické potvrzení."
+    "Den 19, event 000093: Δ-47 je použitelný pro zálohu manifestu gen 17; kontrolní součet kopie ověřen. Gen 18 připravena, aktivní stále 17, náhled hlásí dostupný lokální rollback. Aktivace vyžaduje R-CLASS biometrii; Daniel tvrdí, že oprávnění nemá. Rudolf zatím neprovedl biometrické potvrzení.",
+    "Den 19, event 000094: Rudolf Danielovi sdělil, že neví, odkud má R-class, a usuzuje na dřívější vysoká oprávnění. Oba chtějí objasnit minulost; Kara požádala o otevřenost. Mercer se ptá na vzpomínky na vedení projektu. Gen 18 stále neaktivována."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -70,7 +71,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "U hlavní konzole D-02 s Rudolfem a Mercerem, sleduje zálohu a staging; čeká na rozhodnutí o biometrické aktivaci gen 18.",
+  "current_activity": "U hlavní konzole D-02 s Rudolfem a Mercerem. Vyjádřila přání, aby si vzájemně sdělili budoucí zjištění i v případě nepříjemných skutečností. Sleduje rozhovor s Mercerem; aktivace dosud neprovedena.",
   "level": null,
   "xp": null,
   "species": "Human",

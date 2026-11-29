@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 93,
+  "revision": 94,
+  "day": 19,
+  "type": "discussion_of_r_class_and_forgotten_past",
+  "player_action": "„Jo, R-class. Fakt nevím, kde se to vzalo, ale z toho, co vím, jsem pochopil, že jsem tady měl dost vysoká oprávnění. Chci,“ podívám se na Karu, „chceme tomu přijít na kloub. I za cenu toho, že se dozvíme něco, co jsme možná chtěli zapomenout.“",
+  "dm_response": "Rudolf Danielovi sdělil, že zná označení R-class, neví, odkud se vzalo, ale z dosavadních zjištění usuzuje na dřívější vysoká oprávnění. Kaře i Danielovi vyjádřil přání přijít věcem na kloub i za cenu nepříjemných zjištění. Kara: „Taky to chci vědět. Jen bych byla ráda, kdybychom si pak dokázali říct všechno, co zjistíme. I kdyby se nám o tom nemluvilo zrovna snadno.“ Daniel se přestal věnovat konzoli: „Počkejte, vy si opravdu nepamatujete, jakou funkci jste tady zastával? Máte přístup k systémům, ke kterým se já jako technik nedostanu, a přitom nevíte proč?“ Kara přikývla: „Právě proto jsme tady.“ Daniel si Rudolfa pozorněji prohlédl: „Zajímavé. A vybavujete si vůbec někoho z lidí, kteří tady pracovali? Třeba někoho z vedení projektu?“ Biometrická čtečka stále čeká na přiložení Rudolfovy dlaně. Daniel vychází z Rudolfova sdělení, dřívějšího SEED_REBOOT a pozorovaného přístupu k diagnostice; znalost celé identity, historie implantátu nebo skutečných práv k aktivaci z toho nevyplývá. Hráč zatím popsal řeč a pohled na Karu, nikoli přiložení dlaně. Aktivní gen 17, připravená gen 18, žádná změna konfigurace ani aktivace, konvergence nepovolena.",
+  "rolls": [],
+  "changes": [
+    "Rudolf otevřeně zmínil předpokládaná dřívější vysoká oprávnění a vyjádřil motivaci zjistit pravdu i přes riziko nepříjemných zjištění.",
+    "Kara vyjádřila přání vzájemné otevřenosti; žádný nový závazek hráče jí nebyl připsán.",
+    "Mercer reagoval překvapením a zeptal se, zda si Rudolf vybavuje někoho z vedení projektu. Jeho otázka je dosud nezodpovězená.",
+    "Čtečka nadále čeká na biometrii; bez aktivace, změny klíčů, synchronizace, konvergence, pohybu, změn inventáře či zdraví. Krátký rozhovor bez hodu."
+  ],
+  "sources": [
+    "events/000078.json",
+    "events/000079.json",
+    "events/000008.json",
+    "events/000093.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
