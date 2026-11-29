@@ -1092,24 +1092,26 @@
         "diagnostic_access": "GRANTED",
         "control_operations": "SUBJECT TO ADDITIONAL AUTHORIZATION",
         "power_distribution": {
-          "event": "000074",
+          "event": "000087",
           "terminal": "COMMS CONTROL-01",
           "mode": "LOCAL DIAGNOSTICS",
           "access": "READ ONLY",
-          "observed_by": "kara",
-          "reported_to": "rudolf",
+          "observed_by": "rudolf",
           "shared_distribution_branch": {
             "supplied_services": [
               "BULK DATA RX",
               "DATA CENTER STORAGE"
             ],
-            "state": "DISCONNECTED",
-            "distribution_panel_location": "ENGINEERING & MAINTENANCE",
-            "disconnection_cause": null,
-            "physical_condition": null
+            "state": "ENERGIZED",
+            "distribution_panel_location": "ENGINEERING & MAINTENANCE"
           },
+          "service_status": {
+            "BULK DATA RX": "ONLINE",
+            "DATA CENTER STORAGE": "ONLINE"
+          },
+          "protection_status": "NORMAL",
           "configuration_changed": false,
-          "certainty": "Kara přečetla lokální diagnostiku a slovně sdělila Rudolfovi, že přijímač větších datových přenosů a úložiště jsou napájeny ze stejné odpojené distribuční větve a rozvaděč se nachází v technické sekci. Jde o výpis systému; fyzický stav, příčina odpojení, průchodnost technické sekce, bezpečnost a možnost obnovení napájení nejsou ověřeny. Žádné ovládání napájení."
+          "certainty": "Živý výpis po zapnutí větve; obsah úložiště a přenos dat zatím netestovány."
         }
       },
       "observed_by": "kara",
@@ -1530,13 +1532,35 @@
         "certainty": "Kara přečetla lokální diagnostiku a slovně sdělila Rudolfovi, že přijímač větších datových přenosů a úložiště jsou napájeny ze stejné odpojené distribuční větve a rozvaděč se nachází v technické sekci. Jde o výpis systému; fyzický stav, příčina odpojení, průchodnost technické sekce, bezpečnost a možnost obnovení napájení nejsou ověřeny. Žádné ovládání napájení."
       },
       "last_attended": {
-        "event": "000086",
+        "event": "000087",
         "status": "ATTENDED",
         "observed_by": "rudolf",
         "view": "POWER DISTRIBUTION",
         "session": "UNLOCKED",
         "configuration_changed": false,
-        "certainty": "Původní zobrazení znovu pozorováno, žádné nové čtení jiné položky."
+        "certainty": "Živá stavová změna pozorována, jiné nabídky neotevřeny."
+      },
+      "power_restoration_report": {
+        "event": "000087",
+        "terminal": "COMMS CONTROL-01",
+        "mode": "LOCAL DIAGNOSTICS",
+        "access": "READ ONLY",
+        "observed_by": "rudolf",
+        "shared_distribution_branch": {
+          "supplied_services": [
+            "BULK DATA RX",
+            "DATA CENTER STORAGE"
+          ],
+          "state": "ENERGIZED",
+          "distribution_panel_location": "ENGINEERING & MAINTENANCE"
+        },
+        "service_status": {
+          "BULK DATA RX": "ONLINE",
+          "DATA CENTER STORAGE": "ONLINE"
+        },
+        "protection_status": "NORMAL",
+        "configuration_changed": false,
+        "certainty": "Živý výpis po zapnutí větve; obsah úložiště a přenos dat zatím netestovány."
       }
     },
     "drone_arrival": {
@@ -1862,14 +1886,29 @@
       ],
       "duration_minutes_approx": 1,
       "mercer_ready_reported_by": "kara",
-      "branch_power": "DISCONNECTED",
-      "activation_authorized": false,
+      "branch_power": "ENERGIZED",
+      "activation_authorized": true,
       "radio": {
         "kara_to_rudolf": "RECEIVED",
-        "rudolf_to_kara": "NOT YET TESTED",
-        "last_message": "Rudolfe, slyšíš mě? Daniel je připravený. Řekni, až budeš chtít obnovit napájení."
+        "rudolf_to_kara": "RECEIVED",
+        "last_message": "U nás to zatím vypadá dobře. Co vidíš na konzoli?"
       },
-      "fault_history_review_result": null
+      "fault_history_review_result": null,
+      "last_update_event": "000087"
+    },
+    "power_restoration": {
+      "event": "000087",
+      "authorization": "Rudolf přes komunikátor",
+      "operator": "Daniel Mercer (self-identification, not independently verified)",
+      "branch_power": "ENERGIZED",
+      "protection_status": "NORMAL",
+      "sensor_agreement_reported": true,
+      "exact_current_amperes": null,
+      "protection_bypassed": false,
+      "downstream_status_source": "COMMS CONTROL-01 POWER DISTRIBUTION",
+      "certainty": "Počáteční provoz podle Mercerova hlášení a lokálního živého výpisu. Dlouhodobá stabilita, přenos a skutečná dostupnost obsahu úložiště dosud neověřeny.",
+      "synchronization_started_by_player": false,
+      "elapsed_minutes_approx": 1
     }
   }
 }

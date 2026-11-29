@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 86,
+  "revision": 87,
+  "day": 19,
+  "type": "distribution_branch_power_restored",
+  "player_action": "„Tak jo, pojďme do toho, jsme u konzole, co od nás potřebujete, Danieli?“",
+  "dm_response": "Rudolf přes komunikátor potvrdil připravenost u konzole a zeptal se Daniela, co potřebuje. Daniel odpověděl: „Výborně. Sledujte na konzoli stav BULK DATA RX a DATA CENTER STORAGE. Potřebuju vědět, jestli se obě služby skutečně rozběhnou. Zatím žádnou synchronizaci nespouštějte.“ Po několika sekundách Rudolf slyšel cvaknutí a rozběh dalších ventilátorů v jednom stojanu. Daniel: „Napájení obnoveno. Obě proudová čidla ukazují prakticky stejnou hodnotu. Ochrana drží.“ Po přibližně minutě se na COMMS CONTROL-01 ustálil živý výpis POWER DISTRIBUTION: DISTRIBUTION BRANCH ENERGIZED, BULK DATA RX ONLINE, DATA CENTER STORAGE ONLINE, PROTECTION STATUS NORMAL, SESSION UNLOCKED. Kara: „U nás to zatím vypadá dobře. Co vidíš na konzoli?“ Δ-47 je vedle Rudolfa a čeká na pokyn, kufřík zůstává zavřený a připojený. Žádná synchronizace spuštěná hráčem, stav přenosu chybějícího bloku a skutečná dostupnost obsahu úložiště ještě neověřeny.",
+  "rolls": [],
+  "changes": [
+    "Rudolf schválil obnovení napájecí větve a obousměrná hlasová komunikace s D-04 je potvrzena.",
+    "Mercer zapnul větev; podle něj obě proudová čidla souhlasí a ochrana zatím drží.",
+    "COMMS CONTROL-01 zobrazuje větev ENERGIZED, BULK DATA RX ONLINE, DATA CENTER STORAGE ONLINE, PROTECTION STATUS NORMAL. Jde o stavový výpis, nikoli test přenosu nebo čtení obsahu.",
+    "Kara čeká na Rudolfovo sdělení výsledku. Pozice skupiny stejné; dron bez nového úkonu, kufřík nedotčen.",
+    "Přibližně jedna minuta; žádný hod, změna inventáře, zdraví, klíčů ani konvergence."
+  ],
+  "sources": [
+    "events/000083.json",
+    "events/000084.json",
+    "events/000085.json",
+    "events/000086.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
