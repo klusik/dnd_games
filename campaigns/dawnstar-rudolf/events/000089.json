@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 88,
+  "revision": 89,
+  "day": 19,
+  "type": "transition_record_transfer_recovery",
+  "player_action": "„Karo, omrknu to a přijďte.“ Dám ESC a vlezu do příslušného menu.",
+  "dm_response": "Rudolf požádal Karu a Mercera, aby za ním přišli, stiskl ESC a vybral [4] COMMUNICATION LOG. Kara přes komunikátor: „Jo, za chvilku jsme tam.“ Konzole zobrazila nové záznamy SEED_00A1/G18: BULK DATA RX RESTORED, COMMS-INBOX ACCESSIBLE, DEFERRED TRANSFER RESUMED, BLOCK 04 RECEIVED, TRANSFER STATUS COMPLETE, DATA INTEGRITY PASS, SIGNATURE VALIDATION PENDING, LOCAL KEY GENERATION 17, RECEIVED KEY GENERATION 18. Nabídka [1] VIEW TRANSITION RECORD, [2] VERIFY RECORD SIGNATURE, ESC RETURN TO MAIN MENU. Podle logu se odložený přenos automaticky dokončil, čtyři bloky jsou dostupné a integrita prošla; kryptografický podpis dosud neověřen. Přibližně po dvou minutách Kara s Mercerem přišli po známé trase z D-04 do D-02. Mercer: „Proud se ustálil, ochrana nespadla. Nechal jsem větev zapnutou.“ Kara: „Tak co, máme ten čtvrtý blok?“ Mercerův výsledek je jeho hlášení; dlouhodobá stabilita ani identita vzdáleného uzlu neověřeny. Kara a Mercer dosud nečetli nový výpis, Rudolf jim ho zatím nesdělil. Δ-47 čeká u Rudolfa; kufřík zavřený, připojený, bez manipulace. Žádná kontrola podpisu, staging, změna klíčů, ruční synchronizace ani konvergence.",
+  "rolls": [],
+  "changes": [
+    "Rudolf otevřel COMMUNICATION LOG; nové záznamy podle konzole uvádějí automaticky obnovený přenos a kompletní SEED_00A1/G18, všechny čtyři bloky a DATA INTEGRITY PASS.",
+    "COMMS-INBOX je podle systému dostupný; podpis přechodového záznamu zůstává PENDING. Lokální generace 17 nezměněna. Nově dostupné diagnostické položky VIEW TRANSITION RECORD a VERIFY RECORD SIGNATURE.",
+    "Kara a Mercer dokončili krátký monitoring a připojili se k Rudolfovi v D-02; Mercer hlásí stabilní proud a žádné další vybavení ochrany. Výsledek historie poruch nebyl sdělen.",
+    "Přibližně +2 minuty, žádný hod. Žádná změna zdraví, inventáře, klíčů, konfigurace, žádný zásah do kufříku či dronu ani konvergence."
+  ],
+  "sources": [
+    "events/000072.json",
+    "events/000073.json",
+    "events/000087.json",
+    "events/000088.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

@@ -1085,43 +1085,85 @@
         "session": "UNLOCKED",
         "authority": "LOCAL",
         "prompt": "ESC RETURN TO MAIN MENU",
-        "view": "POWER DISTRIBUTION",
+        "view": "COMMUNICATION LOG",
         "biometric_match": "CONFIRMED",
         "subject": "RDF-ΔK452",
         "classification": "R-CLASS",
         "diagnostic_access": "GRANTED",
         "control_operations": "SUBJECT TO ADDITIONAL AUTHORIZATION",
-        "power_distribution": {
-          "event": "000087",
+        "communication_log": {
+          "event": "000089",
           "terminal": "COMMS CONTROL-01",
-          "mode": "LOCAL DIAGNOSTICS",
-          "access": "READ ONLY",
-          "observed_by": "rudolf",
-          "shared_distribution_branch": {
-            "supplied_services": [
-              "BULK DATA RX",
-              "DATA CENTER STORAGE"
+          "view": "COMMUNICATION LOG",
+          "reference": "SEED_00A1/G18",
+          "entries": [
+            {
+              "label": "BULK DATA RX",
+              "status": "RESTORED"
+            },
+            {
+              "label": "COMMS-INBOX",
+              "status": "ACCESSIBLE"
+            },
+            {
+              "label": "DEFERRED TRANSFER",
+              "status": "RESUMED"
+            },
+            {
+              "label": "BLOCK 04",
+              "status": "RECEIVED"
+            },
+            {
+              "label": "TRANSFER STATUS",
+              "status": "COMPLETE"
+            },
+            {
+              "label": "DATA INTEGRITY",
+              "status": "PASS"
+            }
+          ],
+          "transfer": {
+            "expected_blocks": 4,
+            "received_blocks_reported": 4,
+            "missing_block": null,
+            "blocks_reported_received": [
+              "01",
+              "02",
+              "03",
+              "04"
             ],
-            "state": "ENERGIZED",
-            "distribution_panel_location": "ENGINEERING & MAINTENANCE"
+            "status": "COMPLETE",
+            "retry": "RESUMED AUTOMATICALLY",
+            "storage": "DATA CENTER / COMMS-INBOX",
+            "storage_access": "ACCESSIBLE",
+            "data_integrity": "PASS"
           },
-          "service_status": {
-            "BULK DATA RX": "ONLINE",
-            "DATA CENTER STORAGE": "ONLINE"
-          },
-          "protection_status": "NORMAL",
+          "signature_validation": "PENDING",
+          "local_key_generation": 17,
+          "received_key_generation": 18,
+          "options": [
+            {
+              "number": 1,
+              "name": "VIEW TRANSITION RECORD"
+            },
+            {
+              "number": 2,
+              "name": "VERIFY RECORD SIGNATURE"
+            }
+          ],
+          "prompt": "ESC RETURN TO MAIN MENU",
           "configuration_changed": false,
-          "certainty": "Živý výpis po zapnutí větve; obsah úložiště a přenos dat zatím netestovány."
+          "certainty": "Lokální výpis uvádí dokončení automaticky obnoveného přenosu a úspěšnou kontrolu datové integrity, nikoli kryptografickou autentizaci původu nebo nezávislé ověření obsahu. Žádný hráčův zásah do konfigurace, validace podpisu, staging ani aktivace."
         }
       },
-      "observed_by": "kara",
+      "observed_by": "rudolf",
       "input_used": true,
       "authentication_attempted": true,
       "selected_function": {
-        "number": 5,
-        "name": "POWER DISTRIBUTION",
-        "event": "000074",
-        "selected_by": "kara"
+        "number": 4,
+        "name": "COMMUNICATION LOG",
+        "event": "000089",
+        "selected_by": "rudolf"
       },
       "configuration_changed": false,
       "certainty": "Kara vizuálně přečetla obrazovku a sdělila Rudolfovi podstatné údaje. SERVICE INTERFACE CONNECTED a fyzické propojení kufříku mohou souviset, ale identita zařízení, datový tok, funkčnost antén a příčina neúplné synchronizace dosud neověřeny.",
@@ -1532,13 +1574,13 @@
         "certainty": "Kara přečetla lokální diagnostiku a slovně sdělila Rudolfovi, že přijímač větších datových přenosů a úložiště jsou napájeny ze stejné odpojené distribuční větve a rozvaděč se nachází v technické sekci. Jde o výpis systému; fyzický stav, příčina odpojení, průchodnost technické sekce, bezpečnost a možnost obnovení napájení nejsou ověřeny. Žádné ovládání napájení."
       },
       "last_attended": {
-        "event": "000088",
+        "event": "000089",
         "status": "ATTENDED",
         "observed_by": "rudolf",
-        "view": "POWER DISTRIBUTION",
+        "view": "COMMUNICATION LOG",
         "session": "UNLOCKED",
         "configuration_changed": false,
-        "certainty": "Ochrana stále NORMAL; jiné nabídky neotevřeny."
+        "certainty": "Otevřena nabídka, přečten nový výpis, žádná z dalších položek nebyla vybrána."
       },
       "power_restoration_report": {
         "event": "000087",
@@ -1561,6 +1603,70 @@
         "protection_status": "NORMAL",
         "configuration_changed": false,
         "certainty": "Živý výpis po zapnutí větve; obsah úložiště a přenos dat zatím netestovány."
+      },
+      "transfer_recovery_report": {
+        "event": "000089",
+        "terminal": "COMMS CONTROL-01",
+        "view": "COMMUNICATION LOG",
+        "reference": "SEED_00A1/G18",
+        "entries": [
+          {
+            "label": "BULK DATA RX",
+            "status": "RESTORED"
+          },
+          {
+            "label": "COMMS-INBOX",
+            "status": "ACCESSIBLE"
+          },
+          {
+            "label": "DEFERRED TRANSFER",
+            "status": "RESUMED"
+          },
+          {
+            "label": "BLOCK 04",
+            "status": "RECEIVED"
+          },
+          {
+            "label": "TRANSFER STATUS",
+            "status": "COMPLETE"
+          },
+          {
+            "label": "DATA INTEGRITY",
+            "status": "PASS"
+          }
+        ],
+        "transfer": {
+          "expected_blocks": 4,
+          "received_blocks_reported": 4,
+          "missing_block": null,
+          "blocks_reported_received": [
+            "01",
+            "02",
+            "03",
+            "04"
+          ],
+          "status": "COMPLETE",
+          "retry": "RESUMED AUTOMATICALLY",
+          "storage": "DATA CENTER / COMMS-INBOX",
+          "storage_access": "ACCESSIBLE",
+          "data_integrity": "PASS"
+        },
+        "signature_validation": "PENDING",
+        "local_key_generation": 17,
+        "received_key_generation": 18,
+        "options": [
+          {
+            "number": 1,
+            "name": "VIEW TRANSITION RECORD"
+          },
+          {
+            "number": 2,
+            "name": "VERIFY RECORD SIGNATURE"
+          }
+        ],
+        "prompt": "ESC RETURN TO MAIN MENU",
+        "configuration_changed": false,
+        "certainty": "Lokální výpis uvádí dokončení automaticky obnoveného přenosu a úspěšnou kontrolu datové integrity, nikoli kryptografickou autentizaci původu nebo nezávislé ověření obsahu. Žádný hráčův zásah do konfigurace, validace podpisu, staging ani aktivace."
       }
     },
     "drone_arrival": {
@@ -1644,7 +1750,7 @@
         "appearance": "Muž v tmavém pracovním skafandru, průhledné hledí, krátké prošedivělé vlasy a strniště",
         "held_object": "V pravé ruce předmět podobný diagnostickému přístroji, funkce neověřena",
         "initial_position": "U vnitřní strany rámu D-04, levá ruka opřená o rám",
-        "current_position": "Uvnitř technické sekce u rozvaděče",
+        "current_position": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem a Karou",
         "identity": {
           "claimed_name": "Daniel Mercer",
           "claimed_role": "Maintenance Technician",
@@ -1863,19 +1969,21 @@
       }
     },
     "positions": {
-      "event": "000086",
+      "event": "000089",
       "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
-      "kara": "Uvnitř ENGINEERING & MAINTENANCE D-04 s Mercerem",
-      "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem"
+      "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem a Mercerem",
+      "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem",
+      "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02"
     },
     "certainty": "Kara vstoupila do D-04, Rudolf a Δ-47 se vrátili do D-02; rozvod zatím nezapnut, čeká na potvrzení.",
     "monitoring_split": {
       "event": "000086",
       "positions": {
-        "event": "000086",
+        "event": "000089",
         "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
-        "kara": "Uvnitř ENGINEERING & MAINTENANCE D-04 s Mercerem",
-        "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem"
+        "kara": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem a Mercerem",
+        "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem",
+        "mercer": "Uvnitř COMMUNICATIONS CONTROL D-02"
       },
       "route": [
         "D-04",
@@ -1891,10 +1999,10 @@
       "radio": {
         "kara_to_rudolf": "RECEIVED",
         "rudolf_to_kara": "RECEIVED",
-        "last_message": "A pokud už máte všechny čtyři bloky, ověřte nejdřív podpis přechodového záznamu. Samotný příjem dat ještě neznamená, že je můžeme bezpečně použít."
+        "last_message": "Jo, za chvilku jsme tam."
       },
       "fault_history_review_result": null,
-      "last_update_event": "000088",
+      "last_update_event": "000089",
       "post_restoration_coordination": {
         "event": "000088",
         "reported_by": "Rudolf",
@@ -1915,6 +2023,23 @@
         "player_action_started": false,
         "protection_last_observed": "NORMAL",
         "certainty": "Výsledky byly sděleny přes komunikátor; přenos a dlouhodobá stabilita dosud neověřeny."
+      },
+      "rejoined": {
+        "event": "000089",
+        "route": [
+          "D-04",
+          "Pravá chodba",
+          "RECEPTION",
+          "Levá chodba",
+          "D-02"
+        ],
+        "arrived": [
+          "Kara",
+          "Daniel Mercer"
+        ],
+        "monitoring_result_reported": "Proud se ustálil, ochrana nespadla. Nechal jsem větev zapnutou.",
+        "branch_power": "ENERGIZED",
+        "certainty": "Příchod pozorován Rudolfem, stav krátkého monitoringu sdělen Mercerem. Dlouhodobá stabilita neověřena."
       }
     },
     "power_restoration": {
