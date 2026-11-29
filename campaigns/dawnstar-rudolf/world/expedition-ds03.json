@@ -100,10 +100,10 @@
       },
       "kara_comment": "Některé systémy zřejmě fungují, možnost pozorování neověřena.",
       "current_positions": {
-        "event": "000076",
-        "rudolf": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, za Karou",
-        "kara": "Pravá chodba DS-03, u D-04 ENGINEERING & MAINTENANCE, před Rudolfem, hlaveň sklopená",
-        "drone": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, se skupinou"
+        "event": "000086",
+        "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
+        "kara": "Uvnitř ENGINEERING & MAINTENANCE D-04 s Mercerem",
+        "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem"
       }
     },
     "drone_entered": true,
@@ -1530,12 +1530,13 @@
         "certainty": "Kara přečetla lokální diagnostiku a slovně sdělila Rudolfovi, že přijímač větších datových přenosů a úložiště jsou napájeny ze stejné odpojené distribuční větve a rozvaděč se nachází v technické sekci. Jde o výpis systému; fyzický stav, příčina odpojení, průchodnost technické sekce, bezpečnost a možnost obnovení napájení nejsou ověřeny. Žádné ovládání napájení."
       },
       "last_attended": {
-        "event": "000076",
-        "last_observed_view": "POWER DISTRIBUTION",
-        "last_observed_session": "UNLOCKED",
-        "unattended": true,
-        "current_session_verified": false,
-        "configuration_changed": false
+        "event": "000086",
+        "status": "ATTENDED",
+        "observed_by": "rudolf",
+        "view": "POWER DISTRIBUTION",
+        "session": "UNLOCKED",
+        "configuration_changed": false,
+        "certainty": "Původní zobrazení znovu pozorováno, žádné nové čtení jiné položky."
       }
     },
     "drone_arrival": {
@@ -1548,6 +1549,21 @@
       "status": "ARRIVED / STANDBY",
       "diagnostics_started": false,
       "incident_observed": false
+    },
+    "return_observation": {
+      "event": "000086",
+      "case_closed": true,
+      "cable_connected": true,
+      "service_task_reverified": false,
+      "positions": {
+        "event": "000086",
+        "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
+        "kara": "Uvnitř ENGINEERING & MAINTENANCE D-04 s Mercerem",
+        "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem"
+      },
+      "console_view": "POWER DISTRIBUTION",
+      "console_session": "UNLOCKED",
+      "no_new_visible_incident": true
     }
   },
   "engineering_approach": {
@@ -1570,7 +1586,11 @@
       "id": "D-04",
       "visual_position": "PARTIALLY OPEN; WIDER THAN AT INITIAL CONTACT",
       "lock_state": null,
-      "entered": false
+      "entered": true,
+      "entered_by": [
+        "kara"
+      ],
+      "entry_event": "000086"
     },
     "threshold": {
       "light": "Nažloutlé světlo z místnosti",
@@ -1810,18 +1830,44 @@
           "rudolf": "Návrat ke COMMS CONTROL-01 a sledování služeb",
           "kara": "Zůstat s Mercerem, studovat historii poruch",
           "drone": "Následovat Rudolfa",
-          "communications": "Osobní komunikátory, spojení dosud nevyzkoušeno",
-          "player_accepted": false,
-          "started": false
+          "communications": "Příjem hlasu Kary u D-02 potvrzen, čeká na odpověď Rudolfa a znamení; zpětný směr dosud neověřen.",
+          "player_accepted": true,
+          "started": true
         }
       }
     },
     "positions": {
-      "event": "000076",
-      "rudolf": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, za Karou",
-      "kara": "Pravá chodba DS-03, u D-04 ENGINEERING & MAINTENANCE, před Rudolfem, hlaveň sklopená",
-      "drone": "Pravá chodba DS-03, před D-04 ENGINEERING & MAINTENANCE, se skupinou"
+      "event": "000086",
+      "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
+      "kara": "Uvnitř ENGINEERING & MAINTENANCE D-04 s Mercerem",
+      "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem"
     },
-    "certainty": "Náhradní modul namontován, vestavěný test prošel, větev odpojená. Skupina před D-04, rozdělení dosud nepotvrzeno."
+    "certainty": "Kara vstoupila do D-04, Rudolf a Δ-47 se vrátili do D-02; rozvod zatím nezapnut, čeká na potvrzení.",
+    "monitoring_split": {
+      "event": "000086",
+      "positions": {
+        "event": "000086",
+        "rudolf": "Uvnitř COMMUNICATIONS CONTROL D-02 u hlavní konzole COMMS CONTROL-01",
+        "kara": "Uvnitř ENGINEERING & MAINTENANCE D-04 s Mercerem",
+        "drone": "Uvnitř COMMUNICATIONS CONTROL D-02 s Rudolfem"
+      },
+      "route": [
+        "D-04",
+        "Pravá chodba",
+        "RECEPTION",
+        "Levá chodba",
+        "D-02"
+      ],
+      "duration_minutes_approx": 1,
+      "mercer_ready_reported_by": "kara",
+      "branch_power": "DISCONNECTED",
+      "activation_authorized": false,
+      "radio": {
+        "kara_to_rudolf": "RECEIVED",
+        "rudolf_to_kara": "NOT YET TESTED",
+        "last_message": "Rudolfe, slyšíš mě? Daniel je připravený. Řekni, až budeš chtít obnovit napájení."
+      },
+      "fault_history_review_result": null
+    }
   }
 }

@@ -3,7 +3,7 @@
   "campaign_id": "dawnstar-rudolf",
   "id": "kara",
   "kind": "character_sheet",
-  "location": "DS-03, pravá chodba před D-04 ENGINEERING & MAINTENANCE, první ve skupině",
+  "location": "DS-03, uvnitř ENGINEERING & MAINTENANCE D-04 s Mercerem",
   "role": "Spojenkyně, analýza biologických vzorků",
   "relationship": "Vzájemná důvěra, společná historie; samostatná osobnost",
   "health": null,
@@ -45,7 +45,8 @@
     "Den 19, event 000080: Rudolf sdělil Mercerovi jejich jména, nejistotu o identitě, že je nikdo neposlal, a odhad pobytu asi dvacet dní. Kara souhlasila s pomocí a sama sdělila základní specializaci a servisní možnosti skupiny. Mercer prohlédl Δ-47 pohledem, ukázal na částečně odkrytý rozvaděč a chce odlišit závadu rozvaděče od připojených zařízení; tvrdí, že větev ponechává odpojenou, nabízí ukázat dosavadní měření. Žádný vstup ani technický zásah.",
     "Den 19, event 000081: Mercer ukázal zjednodušené schéma napájení s odpojeným ochranným modulem před BULK DATA RX a DATA CENTER STORAGE. Tvrdí, že ochrana vybavovala i při malém zatížení, příčinu nezná. Požádal Rudolfa o prohlídku rozvaděče a porovnání měření, Karu o historii poruch (souhlasila) a navrhl Δ-47 pro špatně dostupná místa. Konkrétní měření ani historii zatím nedostali, žádný vstup nebo zásah.",
     "Den 19, event 000084: slyšela Rudolfův návrh odpojit podezřelý modul a Mercerovo vysvětlení, že samotné odpojení nerozliší příčinu. Mercer po cca čtyřech minutách předložil srovnávací izolovaný test: původní modul REFERENCE B OUT OF RANGE / FAIL, náhradní VALID / PASS. Původní modul vyjmutý, náhradní nenamontovaný; stav dalších zařízení neověřen. Kara se potěšila, že se zřejmě jedná o vyměnitelnou jednotku. Sama nevstoupila, historii poruch zatím nedostala.",
-    "Den 19, event 000085: Mercer namontoval náhradní modul, oznámil úspěšný vestavěný test, větev stále odpojená. Požádal Rudolfa o sledování komunikační konzole při obnově napájení. Kara navrhla zůstat s Mercerem, studovat historii poruch a poslat Δ-47 s Rudolfem. Provoz pod zátěží neověřen."
+    "Den 19, event 000085: Mercer namontoval náhradní modul, oznámil úspěšný vestavěný test, větev stále odpojená. Požádal Rudolfa o sledování komunikační konzole při obnově napájení. Kara navrhla zůstat s Mercerem, studovat historii poruch a poslat Δ-47 s Rudolfem. Provoz pod zátěží neověřen.",
+    "Den 19, event 000086: Rudolf schválil rozdělení a odešel s Δ-47 do D-02. Kara vstoupila za Mercerem do D-04, ohlásila jeho připravenost a požádala Rudolfa o potvrzení. Zpětný příjem dosud neověřen, větev nezapnuta."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -56,11 +57,11 @@
     "Zjistit, zda jejich uváznutí bylo úmyslné, nebo následkem nehody; posoudit případné riziko návratu mezi lidi.",
     "Soustředit další pátrání na DS-03 a přístup k archivu paměti, vynechat nepodstatné odbočky a nespouštět konvergenci bez pochopení následků."
   ],
-  "last_question": null,
+  "last_question": "Rudolfe, slyšíš mě? Daniel je připravený. Řekni, až budeš chtít obnovit napájení.",
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Před D-04, hlaveň sklopená, svítilna zapnuta. Navrhla zůstat s Mercerem a studovat historii poruch, čeká na Rudolfovo rozhodnutí.",
+  "current_activity": "Po schválení rozdělení vstoupila za Mercerem do D-04. Ohlásila připravenost Mercera přes komunikátor, čeká na potvrzení Rudolfa k obnovení napájení. Navržená analýza historie poruch zatím bez sděleného výsledku.",
   "level": null,
   "xp": null,
   "species": "Human",

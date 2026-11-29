@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 85,
+  "revision": 86,
+  "day": 19,
+  "type": "monitoring_split_return_to_comms",
+  "player_action": "„To by šlo“, vydám se zpět ke konzolím komunikačního střediska.",
+  "dm_response": "Rudolf souhlasil s navrženým rozdělením a vydal se ke konzolím komunikačního střediska. Kara: „Dobře. Dej nám vědět, až budeš u konzole,“ vstoupila za Mercerem do technické sekce. Δ-47 následoval Rudolfa po známé trase pravou chodbou přes recepci a levou chodbou do D-02. Cesta bez komplikací. Rudolf u hlavní konzole COMMS CONTROL-01 pozoroval zavřený kufřík na stole, stále fyzicky připojený kabel a původní obrazovku POWER DISTRIBUTION, přístupová relace UNLOCKED. V komunikátoru slyšel Karu: „Rudolfe, slyšíš mě? Daniel je připravený. Řekni, až budeš chtít obnovit napájení.“ Rudolf přímým pozorováním ověřil návrat a aktuálně odemčenou relaci. Původní napájecí výpis zůstává posledním otevřeným zobrazením, nikoli novou aktivní diagnostikou všech služeb. Kufřík nebyl otevřen ani manipulován, jeho záznam není znovu ověřen. Slyšitelný příjem od Kary potvrzen, zpětný směr dosud nevyzkoušen. Mercer dle Kary připravený; větev dosud odpojena, čeká na potvrzení Rudolfa. Kara je v D-04, žádné výsledky jejího studia historie poruch zatím sděleny.",
+  "rolls": [],
+  "changes": [
+    "Schváleno rozdělení; Kara vstoupila do D-04 za Mercerem, Rudolf s Δ-47 se vrátil do D-02.",
+    "COMMS CONTROL-01 znovu pozorována odemčená, původní obrazovka POWER DISTRIBUTION; kufřík zavřený a připojený.",
+    "Příjem hlasu Kary ověřen, zpětný směr zatím ne; Mercer čeká na znamení. Větev dosud odpojena.",
+    "Přibližně +1 minuta, žádný hod, změna klíčů, napájení, konfigurace, zdraví, inventáře nebo konvergence."
+  ],
+  "sources": [
+    "events/000074.json",
+    "events/000076.json",
+    "events/000084.json",
+    "events/000085.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "characters/delta-47.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
