@@ -2025,10 +2025,10 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000110",
-          "mercer_response": "Přirovnal amnézii k upravenému souborovému systému, navrhl prověřit servisní žádanky, pracovní záznamy a případnou korespondenci.",
-          "question": "Pod jakým identifikátorem vás vlastně zdejší systémy evidují, Rudolfe? Pod vaším jménem, nebo máte nějaké služební označení?",
-          "certainty": "Přirovnání a návrh technika, nikoli potvrzený neurologický mechanismus; konkrétní identifikátory ani implantát mu nebyly sděleny."
+          "event": "000111",
+          "mercer_response": "R-CLASS vyžadovala aktivace gen 18; pracovní funkce a systémová oprávnění nebyly totožné. Přesný význam R nezná. REDWARD a R-6.6 mu nic neříkají. Navrhuje hledat v D-03.",
+          "question": null,
+          "certainty": "Přímá výpověď Mercera o jeho znalostech a profesní zkušenosti; aktivace gen 18 doložena, přesná definice a hierarchie neověřeny."
         },
         "personnel_departure_account": {
           "event": "000106",
@@ -2063,7 +2063,23 @@
           "existence_verified": false,
           "access_verified": false,
           "search_performed": false,
-          "scope": "Možnost porovnat dřívější úlohy, zadavatele a spolupráci obou osob."
+          "scope": "Možnost porovnat dřívější úlohy, zadavatele a spolupráci obou osob.",
+          "search_terms": [
+            "RDF-ΔK452",
+            "REDWARD",
+            "R-6.6",
+            "R-CLASS"
+          ]
+        },
+        "access_policy_lead": {
+          "event": "000111",
+          "reported_by": "Daniel Mercer",
+          "record_type": "Původní pravidla přístupových oprávnění",
+          "location": "D-03 DATA CENTER",
+          "existence_verified": false,
+          "access_verified": false,
+          "search_performed": false,
+          "scope": "Přesný význam R-CLASS, systémové pravomoci a případný vztah k Supervisor-5."
         }
       },
       "visible_equipment": {
@@ -2590,7 +2606,7 @@
         "certainty": "Omezený dojem Rudolfa, nikoli nezávislý důkaz pravdy nebo úplnosti."
       },
       "latest_disclosure": {
-        "event": "000110",
+        "event": "000111",
         "existence_of_identity_records_disclosed": true,
         "kara_supervisor_5_disclosed": true,
         "archive_contents_disclosed": true,
@@ -2598,8 +2614,9 @@
         "archive_files_shared": false,
         "binary_memory_shared": false,
         "implant_disclosed": false,
-        "mercer_reaction": "Přirovnal situaci k upravenému souborovému systému, navrhl práci s nezávislými záznamy, ptá se na služební identifikátor.",
-        "awaiting_player_response": true
+        "mercer_reaction": "R-CLASS poznává z požadavku aktivace gen 18, rozlišuje pracovní funkci od systémového oprávnění, nezná přesnou definici R-CLASS, REDWARD ani R-6.6; navrhuje vyhledat žádanky a přístupová pravidla.",
+        "awaiting_player_response": true,
+        "identifiers_disclosed": true
       },
       "archive_disclosure_scope": "Dílčí ústní shrnutí, bez předání dokumentů či binární zálohy",
       "amnesia_discussion": {
@@ -2607,6 +2624,18 @@
         "rudolf_self_report": "Tušená znalost bez dostupného obsahu při soustředění; nepociťuje mezery v návaznostech; přirovnání k vadnému disku a zpětnému percepčnímu filtru.",
         "kara_self_report": "Občasný smyslový vjem, například vůně, bez spojení s konkrétním místem nebo událostí.",
         "certainty": "Subjektivní sdělení obou; mechanismus, rozsah či společná příčina neověřeny."
+      },
+      "identity_identifiers_disclosed": {
+        "event": "000111",
+        "identifiers": [
+          "RDF-ΔK452",
+          "REDWARD",
+          "R-6.6",
+          "R-CLASS"
+        ],
+        "recorded_by_mercer": true,
+        "record_location": "Danielův datapad",
+        "implant_disclosed": false
       }
     }
   }

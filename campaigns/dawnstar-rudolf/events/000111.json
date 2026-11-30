@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 110,
+  "revision": 111,
+  "day": 19,
+  "type": "mercer_identity_disclosure_and_r_class_explanation",
+  "player_action": "„No, mám tady více *jmen,* když se to tak vezme. Identifikátor RDF-deltaK452, operační jméno REDWARD, v biozáznamech jsem R-6.6 a bezpečnostní klasifikaci mám levelu R-CLASS, ať už to znamená, co to znamená...“, zamyslím se, „no... co to vlastně znamená?“",
+  "dm_response": "Rudolf sdělil Danielovi čtyři známá označení: RDF-ΔK452 (vysloveno RDF-deltaK452), REDWARD (operační jméno), R-6.6 (biologický subjekt), R-CLASS (bezpečnostní klasifikace). Zeptal se na význam R-CLASS. Daniel si označení poznamenal do svého datapadu. „R-CLASS. To bylo právě oprávnění, které konzole vyžadovala při aktualizaci klíčů. Proto jsem ji nemohl dokončit sám.“ Položil datapad na stůl. „Není to nutně vyšší hodnost než Supervisor-5. U nás se rozlišovalo mezi funkcí zaměstnance a oprávněním k určitému systému. Můžete mít podřízeného technika, který má přístup někam, kam jeho nadřízený vůbec nesmí.“ Kara: „Takže jsem mohla být jeho nadřízená, ale nemusela jsem mít stejná oprávnění jako on?“ Daniel: „Přesně. Co konkrétně znamená písmeno R, vám bohužel neřeknu. V dokumentaci k údržbě bývaly uvedeny požadované autorizační třídy, nikoliv důvody, proč je konkrétní lidé dostali.“ Zkontroloval poznámky. „REDWARD ani R-6.6 mi nic neříkají. Ale se čtyřmi různými označeními už máme slušnou šanci něco najít. V datovém centru bychom kromě žádanek mohli zkusit dohledat i původní pravidla přístupových oprávnění.“ Dřívější aktivace gen 18 opravdu požadovala R-CLASS a Rudolfovu biometrii; Danielův popis rozlišování pracovních funkcí a systémových oprávnění je vlastní profesní zkušenost, nikoli potvrzená úplná definice R-CLASS. Kařina otázka je hypotetická, jejich hierarchie nedoložena. Daniel zaznamenal všechna čtyři označení; implantát, architektura GAMMA-six ani soubory archivu mu nebyly sděleny. Navržen další zdroj v D-03, existence, dostupnost a obsah pravidel dosud neověřeny. Žádný přesun ani dotaz systému, bez hodu, změny zdraví, zásob, implantátu či konvergence.",
+  "rolls": [],
+  "changes": [
+    "Rudolf sdělil Danielovi RDF-ΔK452, REDWARD, R-6.6 a R-CLASS; Daniel si je poznamenal.",
+    "Daniel spojil R-CLASS s dříve provedenou aktivací gen 18, vysvětlil rozdíl mezi pracovní funkcí a systémovým oprávněním ze své zkušenosti. Nezná přesnou definici R-CLASS ani označení REDWARD a R-6.6. Hierarchie Rudolfa a Kary zůstává neověřena.",
+    "Daniel navrhl v D-03 hledat také původní pravidla přístupových oprávnění, kromě dříve zmíněných servisních žádanek; jejich existence a přístupnost dosud neověřeny.",
+    "Implantát ani soubory archivu nesděleny, bez nové operace, přesunu, hodu či mechanických změn."
+  ],
+  "sources": [
+    "events/000093.json",
+    "events/000096.json",
+    "events/000101.json",
+    "events/000109.json",
+    "events/000110.json",
+    "characters/rudolf.json",
+    "characters/kara.json",
+    "world/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
