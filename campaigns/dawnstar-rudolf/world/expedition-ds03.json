@@ -2025,10 +2025,10 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000108",
-          "mercer_response": "Poděkování za spolupráci, zájem o účast obou v projektu; Supervisor-5 podle něj vysoko nad jeho vlastní funkcí.",
-          "question": "Co dalšího jste o sobě zjistili?",
-          "certainty": "Přímá výpověď Mercera; přesná hierarchie a rozsah oprávnění nejsou doloženy."
+          "event": "000109",
+          "mercer_response": "Překvapení nad izolací vzpomínek, tvrdí, že neví o bráně. Servisní žádanky obsahovaly identifikátory zadavatelů, Nadia podle něj ukládala kopie v datovém centru.",
+          "question": "A vy si tedy opravdu nepamatujete vůbec nic z doby před havárií? Ani rodinu?",
+          "certainty": "Přímá výpověď Mercera, dostupnost a obsah kopie žádanek neověřeny."
         },
         "personnel_departure_account": {
           "event": "000106",
@@ -2052,6 +2052,18 @@
             "statement": "Tvrdí, že po odjezdu byl sám, zprvu prostíral pro dva v očekávání návratu Nadii.",
             "independently_verified": false
           }
+        },
+        "service_request_lead": {
+          "event": "000109",
+          "reported_by": "Daniel Mercer",
+          "record_type": "Kopie servisních žádanek",
+          "location": "D-03 DATA CENTER",
+          "stored_by_reported": "Nadia Chen",
+          "requester_id_present_reported": true,
+          "existence_verified": false,
+          "access_verified": false,
+          "search_performed": false,
+          "scope": "Možnost porovnat dřívější úlohy, zadavatele a spolupráci obou osob."
         }
       },
       "visible_equipment": {
@@ -2510,7 +2522,7 @@
       "record_presence_verified": true,
       "review_started": true,
       "mercer_in_room": false,
-      "content_disclosed_to_mercer": false,
+      "content_disclosed_to_mercer": true,
       "review_event": "000101",
       "archive_ref": "world/memory-isolation-archive.json",
       "readable_record_count": 7,
@@ -2540,8 +2552,10 @@
           "return_to_mercer_proposed": true,
           "player_followed": true,
           "return_event": "000106",
-          "disclosure_event": "000108",
-          "disclosed_scope": "Existence osobních záznamů, Kařino oprávnění Supervisor-5 a její neznalost okolností; bez sdělení obsahu archivu nebo implantátu."
+          "disclosure_event": "000109",
+          "disclosed_scope": "Ústní shrnutí: obě amnézie, 4B, loď, DS-01, DS-Δ2, synchronizace, vlastní žádost o izolaci, riziko otevření brány, schválení Karou, transport bez vědomí.",
+          "archive_files_shared": false,
+          "implant_disclosed": false
         }
       }
     },
@@ -2554,7 +2568,7 @@
       ],
       "location": "Společenská místnost D-05",
       "mercer_account": "engineering_approach.threshold.contact.personnel_departure_account",
-      "archive_disclosed": false,
+      "archive_disclosed": true,
       "implant_disclosed": false,
       "kara_supervisor_role_disclosed": true,
       "last_insight": {
@@ -2576,14 +2590,18 @@
         "certainty": "Omezený dojem Rudolfa, nikoli nezávislý důkaz pravdy nebo úplnosti."
       },
       "latest_disclosure": {
-        "event": "000108",
+        "event": "000109",
         "existence_of_identity_records_disclosed": true,
         "kara_supervisor_5_disclosed": true,
-        "archive_contents_disclosed": false,
+        "archive_contents_disclosed": true,
+        "archive_scope": "Ústní shrnutí: obě amnézie, 4B, loď, DS-01, DS-Δ2, synchronizace, vlastní žádost o izolaci, riziko otevření brány, schválení Karou, transport bez vědomí.",
+        "archive_files_shared": false,
+        "binary_memory_shared": false,
         "implant_disclosed": false,
-        "mercer_reaction": "Vyjádřil zájem, uvedl že Supervisor-5 je vysoko nad jeho funkcí, požádal o další informace.",
+        "mercer_reaction": "Překvapení nad izolací, neznalost brány podle vlastního sdělení, navrhl ověřit servisní žádanky v datovém centru.",
         "awaiting_player_response": true
-      }
+      },
+      "archive_disclosure_scope": "Dílčí ústní shrnutí, bez předání dokumentů či binární zálohy"
     }
   }
 }

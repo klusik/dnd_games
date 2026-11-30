@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 108,
+  "revision": 109,
+  "day": 19,
+  "type": "kara_briefs_mercer_on_archive_findings",
+  "player_action": "Podívám se významně na Karu a pokynu, aby spustila.",
+  "dm_response": "Rudolf významně pohlédl na Karu a pokynul jí, aby začala vyprávět. Kara přikývla: „Začalo to před necelými třemi týdny. Oba jsme se ocitli po havárii na téhle planetě a ani jeden si pořádně nepamatujeme svou minulost.“ Během několika minut Danielovi převyprávěla dosavadní pátrání, pobyt na 4B, zprovoznění lodi, návštěvy DS-01 a DS-Δ2 a vysvětlila získání archivu díky synchronizaci. „Podle archivu Rudolf sám požádal o izolaci svých vzpomínek. Zřejmě kvůli obavám, že by ho někdo mohl využít k otevření nějaké brány. Já jsem ten zákrok schválila a později jsem autorizovala jeho transport na DS-01. Bez jeho vědomí.“ Daniel překvapeně zvedl obočí: „Počkat. Vy jste mu nechali záměrně odebrat vzpomínky? To bylo vůbec technicky možné?“ Kara: „Podle těch dokumentů ano. Ale ani já si nepamatuju, že bych něco takového udělala.“ Daniel: „O žádné bráně nic nevím. My jsme dostávali servisní požadavky, nikoliv výsledky výzkumu. Ale v žádankách býval identifikátor osoby, která práci objednala. Nadia ukládala jejich kopie v našem datovém centru. Jestli tam pořád jsou, možná zjistíme, co jste tu dřív potřebovali a s kým jste spolupracovali.“ Kara se obrátila k Rudolfovi, podrobnosti o GAMMA-six zatím ponechala stranou. Daniel: „A vy si tedy opravdu nepamatujete vůbec nic z doby před havárií? Ani rodinu?“ Daniel nyní zná rámec dosavadního pátrání, 4B, opravenou loď, navštívené uzly a podstatná tvrzení z archivu o dobrovolné žádosti, bráně, souhlasu Kary a transportu bez vědomí subjektu. Nebyl mu předán celý archiv ani binární paměťová data, existence a podrobnosti implantátu nebyly sděleny. Kara neprozradila konkrétní údaje o interní architektuře GAMMA-six ani Rudolfových identifikátorech. Danielovo svědectví o lokálních kopiích servisních žádanek je nová konkrétní cesta k prověření dřívějších rolí; existence a dostupnost kopií v D-03 dosud nezávisle neověřeny, žádná nová technická operace. D-03 dosud fyzicky nenavštíveno; úložiště a bulk RX obnoveno během dřívější opravy. Krátký rozhovor, přibližně několik minut, bez hodu či změny mechanického stavu.",
+  "rolls": [],
+  "changes": [
+    "Na Rudolfovo gesto Kara Danielovi převyprávěla rámec dosavadního pátrání a podstatná archivní tvrzení o izolaci paměti, bráně a autorizaci transportu. Obsahové sdělení je ústní a dílčí, nikoli předání úplných dokumentů.",
+    "Daniel vyjádřil překvapení nad možností záměrné izolace vzpomínek, uvedl, že o bráně nic neví a že servisní žádanky obsahovaly identifikátory zadavatelů. Podle něj Nadia uchovávala kopie v datovém centru. Dostupnost a obsah žádostí neověřeny.",
+    "Kara ponechala informace o GAMMA-six a interních mechanismech na Rudolfově rozhodnutí, Danielovi je nesdělila. Daniel se ptá Rudolfa na vzpomínky na dobu před havárií a rodinu.",
+    "Zůstávají ve společenské místnosti D-05, bez hodu, přesunu, změny zdraví, inventáře, konvergence nebo implantátu."
+  ],
+  "sources": [
+    "history.md",
+    "events/000095.json",
+    "events/000097.json",
+    "events/000101.json",
+    "events/000104.json",
+    "events/000105.json",
+    "events/000108.json",
+    "world/memory-isolation-archive.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
