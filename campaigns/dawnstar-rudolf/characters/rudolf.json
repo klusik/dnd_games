@@ -193,5 +193,14 @@
     "completed": true,
     "hp_changed": false,
     "daily_abilities_reset": false
+  },
+  "memory_self_report": {
+    "event": "000110",
+    "reported_to": [
+      "Kara",
+      "Daniel Mercer"
+    ],
+    "description": "Pocit tušené znalosti, ale při soustředění žádný dostupný obsah; nepociťuje mezery v návaznostech vzpomínek. Přirovnává k vadnému disku a zpětnému percepčnímu filtru.",
+    "certainty": "Vlastní subjektivní popis hráčovy postavy, mechanismus neověřen; žádná změna vlastností, skutečná nová vzpomínka nebo potvrzená aktivní manipulace současného vnímání."
   }
 }

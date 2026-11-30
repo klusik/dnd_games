@@ -2025,10 +2025,10 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000109",
-          "mercer_response": "Překvapení nad izolací vzpomínek, tvrdí, že neví o bráně. Servisní žádanky obsahovaly identifikátory zadavatelů, Nadia podle něj ukládala kopie v datovém centru.",
-          "question": "A vy si tedy opravdu nepamatujete vůbec nic z doby před havárií? Ani rodinu?",
-          "certainty": "Přímá výpověď Mercera, dostupnost a obsah kopie žádanek neověřeny."
+          "event": "000110",
+          "mercer_response": "Přirovnal amnézii k upravenému souborovému systému, navrhl prověřit servisní žádanky, pracovní záznamy a případnou korespondenci.",
+          "question": "Pod jakým identifikátorem vás vlastně zdejší systémy evidují, Rudolfe? Pod vaším jménem, nebo máte nějaké služební označení?",
+          "certainty": "Přirovnání a návrh technika, nikoli potvrzený neurologický mechanismus; konkrétní identifikátory ani implantát mu nebyly sděleny."
         },
         "personnel_departure_account": {
           "event": "000106",
@@ -2590,18 +2590,24 @@
         "certainty": "Omezený dojem Rudolfa, nikoli nezávislý důkaz pravdy nebo úplnosti."
       },
       "latest_disclosure": {
-        "event": "000109",
+        "event": "000110",
         "existence_of_identity_records_disclosed": true,
         "kara_supervisor_5_disclosed": true,
         "archive_contents_disclosed": true,
-        "archive_scope": "Ústní shrnutí: obě amnézie, 4B, loď, DS-01, DS-Δ2, synchronizace, vlastní žádost o izolaci, riziko otevření brány, schválení Karou, transport bez vědomí.",
+        "archive_scope": "Dříve sdělené ústní shrnutí; nyní navíc Rudolfův subjektivní popis amnézie a Kařiny fragmentární vjemy.",
         "archive_files_shared": false,
         "binary_memory_shared": false,
         "implant_disclosed": false,
-        "mercer_reaction": "Překvapení nad izolací, neznalost brány podle vlastního sdělení, navrhl ověřit servisní žádanky v datovém centru.",
+        "mercer_reaction": "Přirovnal situaci k upravenému souborovému systému, navrhl práci s nezávislými záznamy, ptá se na služební identifikátor.",
         "awaiting_player_response": true
       },
-      "archive_disclosure_scope": "Dílčí ústní shrnutí, bez předání dokumentů či binární zálohy"
+      "archive_disclosure_scope": "Dílčí ústní shrnutí, bez předání dokumentů či binární zálohy",
+      "amnesia_discussion": {
+        "event": "000110",
+        "rudolf_self_report": "Tušená znalost bez dostupného obsahu při soustředění; nepociťuje mezery v návaznostech; přirovnání k vadnému disku a zpětnému percepčnímu filtru.",
+        "kara_self_report": "Občasný smyslový vjem, například vůně, bez spojení s konkrétním místem nebo událostí.",
+        "certainty": "Subjektivní sdělení obou; mechanismus, rozsah či společná příčina neověřeny."
+      }
     }
   }
 }

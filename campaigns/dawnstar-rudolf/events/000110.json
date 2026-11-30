@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 109,
+  "revision": 110,
+  "day": 19,
+  "type": "rudolf_describes_amnesia_to_mercer",
+  "player_action": "„No, vůbec. Nevím ani, že něco nevím. Je to, jako bych měl v počítači připojený disk, který je vadný. Počítač o něm ví, ale dokud nezačne číst nezjistí, že to tam není. Prostě,“ zamyslím se, „mám takový pocit, že třeba něco vím, ale když se na to zasoustředím, zjistím, že mozek nic nedává, prostě jako by se ty věci nikdy nestaly. A ani necítím, že by mi tam chyběly nějaké návaznosti, očividně je proces udělaný tak, aby si s tím mozek nějak poradil a když třeba v jedné 'scéně' jdu do dveří, kde za nimi je něco, co nemám znát, ani v té scéně do těch dveří nevstoupím. Nebo ty dveře ani nevidím, je to fakt zvláštní. Jako bych měl zpětný percepční filtr.“",
+  "dm_response": "Rudolf popsal Danielovi vlastní subjektivní zkušenost s absencí autobiografických vzpomínek: nemá pocit chybějících návazností, při pokusu soustředit se na tušenou vzpomínku nemá dostupný obsah. Přirovnal ji k vadnému disku a hypotetickému zpětnému percepčnímu filtru; příklad dveří je jeho přirovnání, nikoli nově potvrzená konkrétní vzpomínka, měření, mechanismus či aktuální porucha vnímání. Daniel: „Takže spíš než vadný disk je to, jako kdyby vám někdo upravil souborový systém. Data tam možná pořád jsou, ale systém vám ani nenabídne možnost k nim přistoupit.“ Kara přikývla: „Já to mám trochu jinak. Občas se mi vybaví nějaký vjem, třeba vůně, ale vůbec ho nedokážu spojit s konkrétním místem nebo událostí. Nevím, jestli je příčina stejná jako u Rudolfa.“ To odpovídá dříve popsané vůni mokré země, bez nového konkrétního fragmentu. Daniel si promnul bradu: „Zkusil bych začít něčím, co nezávisí na vaší paměti. Servisními žádankami, pracovními záznamy, případně korespondencí. Když zjistíme, kde jste pracovali a s kým, budete mít alespoň nějakou představu o vlastním životě.“ Přisunul si diagnostický přístroj: „Pod jakým identifikátorem vás vlastně zdejší systémy evidují, Rudolfe? Pod vaším jménem, nebo máte nějaké služební označení?“ Jeho analogie není odborná diagnóza ani důkaz aktivního filtru; pracovní záznamy a korespondenci navrhuje prověřit, jejich dostupnost nepotvrzena. Daniel nezná Rudolfovy konkrétní archivní identifikátory ani existenci implantátu, čeká na odpověď. Bez přesunu, hodu, nové analýzy, změny paměti, implantátu, zásob či zdraví.",
+  "rolls": [],
+  "changes": [
+    "Rudolf Danielovi popsal subjektivní prožívání amnézie včetně hypotézy o zpětném percepčním filtru; mechanismus nebyl potvrzen.",
+    "Kara popsala svůj odlišný subjektivní prožitek izolovaných smyslových vjemů bez kontextu, v souladu s dřívější známou vzpomínkou na vůni.",
+    "Daniel navrhl prověřit servisní žádanky, pracovní záznamy a případnou korespondenci, žádá Rudolfův služební identifikátor. Přístupnost a obsah dalších záznamů zatím neověřeny.",
+    "Danielovi nebyl sdělen implantát ani konkrétní identifikátory; žádné nové technické operace, mechanické změny ani hod."
+  ],
+  "sources": [
+    "events/000008.json",
+    "events/000101.json",
+    "events/000109.json",
+    "characters/kara.json",
+    "characters/rudolf.json",
+    "world/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
