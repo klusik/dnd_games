@@ -2005,7 +2005,7 @@
         "appearance": "Muž v tmavém pracovním skafandru, průhledné hledí, krátké prošedivělé vlasy a strniště",
         "held_object": "V pravé ruce předmět podobný diagnostickému přístroji, funkce neověřena",
         "initial_position": "U vnitřní strany rámu D-04, levá ruka opřená o rám",
-        "current_position": "Sedí u jídelního stolu ve společenské místnosti D-05, rozebraný diagnostický přístroj odsunutý stranou",
+        "current_position": "Ve společenské místnosti D-05 stojí u jídelního stolu s datapadem v kapse",
         "identity": {
           "claimed_name": "Daniel Mercer",
           "claimed_role": "Maintenance Technician",
@@ -2025,10 +2025,10 @@
         "group_entered": false,
         "certainty": "Přímé vizuální a hlasové pozorování, nikoli potvrzená identita, bezpečnost, příslušnost, záměr či absence výzbroje.",
         "latest_exchange": {
-          "event": "000111",
-          "mercer_response": "R-CLASS vyžadovala aktivace gen 18; pracovní funkce a systémová oprávnění nebyly totožné. Přesný význam R nezná. REDWARD a R-6.6 mu nic neříkají. Navrhuje hledat v D-03.",
+          "event": "000112",
+          "mercer_response": "Nalezl vlastní lokální pracovní výkaz nouzové autorizace, vzpomíná na instalaci čteček a spolupráci s Nadiou, navrhuje najít úplnou dokumentaci v D-03.",
           "question": null,
-          "certainty": "Přímá výpověď Mercera o jeho znalostech a profesní zkušenosti; aktivace gen 18 doložena, přesná definice a hierarchie neověřeny."
+          "certainty": "Pozorovaný dokument a Mercerovo svědectví, úplná dokumentace ani podpisy nezávisle neověřeny."
         },
         "personnel_departure_account": {
           "event": "000106",
@@ -2069,7 +2069,12 @@
             "REDWARD",
             "R-6.6",
             "R-CLASS"
-          ]
+          ],
+          "local_work_order_found": true,
+          "local_search_event": "000112",
+          "local_search_performed": true,
+          "full_data_center_search_performed": false,
+          "full_documentation_location_reported": "D-03 DATA CENTER"
         },
         "access_policy_lead": {
           "event": "000111",
@@ -2274,21 +2279,21 @@
       }
     },
     "positions": {
-      "event": "000106",
+      "event": "000112",
       "rudolf": "Uvnitř D-05 PERSONNEL FACILITIES ve společenské místnosti u jídelního stolu",
       "kara": "Sedí u jídelního stolu s Danielem ve společenské místnosti D-05",
       "drone": "Ve společenské místnosti D-05 se skupinou, odpojen od datapadu",
-      "mercer": "Sedí u jídelního stolu ve společenské místnosti D-05, rozebraný diagnostický přístroj odsunutý stranou"
+      "mercer": "Ve společenské místnosti D-05 stojí u jídelního stolu s datapadem v kapse"
     },
     "certainty": "Kara vstoupila do D-04, Rudolf a Δ-47 se vrátili do D-02; rozvod zatím nezapnut, čeká na potvrzení.",
     "monitoring_split": {
       "event": "000086",
       "positions": {
-        "event": "000106",
+        "event": "000112",
         "rudolf": "Uvnitř D-05 PERSONNEL FACILITIES ve společenské místnosti u jídelního stolu",
         "kara": "Sedí u jídelního stolu s Danielem ve společenské místnosti D-05",
         "drone": "Ve společenské místnosti D-05 se skupinou, odpojen od datapadu",
-        "mercer": "Sedí u jídelního stolu ve společenské místnosti D-05, rozebraný diagnostický přístroj odsunutý stranou"
+        "mercer": "Ve společenské místnosti D-05 stojí u jídelního stolu s datapadem v kapse"
       },
       "route": [
         "D-04",
@@ -2307,7 +2312,7 @@
         "last_message": "Jo, za chvilku jsme tam."
       },
       "fault_history_review_result": null,
-      "last_update_event": "000106",
+      "last_update_event": "000112",
       "post_restoration_coordination": {
         "event": "000088",
         "reported_by": "Rudolf",
@@ -2518,11 +2523,11 @@
       }
     },
     "positions": {
-      "event": "000106",
+      "event": "000112",
       "rudolf": "Uvnitř D-05 PERSONNEL FACILITIES ve společenské místnosti u jídelního stolu",
       "kara": "Sedí u jídelního stolu s Danielem ve společenské místnosti D-05",
       "drone": "Ve společenské místnosti D-05 se skupinou, odpojen od datapadu",
-      "mercer": "Sedí u jídelního stolu ve společenské místnosti D-05, rozebraný diagnostický přístroj odsunutý stranou"
+      "mercer": "Ve společenské místnosti D-05 stojí u jídelního stolu s datapadem v kapse"
     },
     "certainty": "Vstup a popsané prostory přímo pozorovány, nikoli podrobná prohlídka. Funkčnost zámku pokoje, sprchy, vody a stav zásob dosud neověřeny.",
     "joint_archive_review": {
@@ -2636,7 +2641,35 @@
         "recorded_by_mercer": true,
         "record_location": "Danielův datapad",
         "implant_disclosed": false
-      }
+      },
+      "local_work_order_discovery": {
+        "event": "000112",
+        "source": "Danielův datapad / lokálně uložený pracovní výkaz",
+        "display_title": "SIRIUS CORPORATION / DS-03 / Maintenance Work Order",
+        "requester": "RDF-ΔK452",
+        "approved_by": "VELIN.KARA",
+        "assignees": [
+          "D. Mercer",
+          "N. Chen"
+        ],
+        "subject": "Lokální nouzová autorizace",
+        "status": "COMPLETED",
+        "specification": "Zachovat možnost biometrické autorizace kritických operací pro subjekty R-CLASS i při nedostupnosti centrální autorizační infrastruktury. Záznamy o provedených operacích ukládat lokálně.",
+        "absolute_date": null,
+        "work_order_id": null,
+        "mercer_recollection": "Nadia upravovala software, Daniel instaloval příslušné čtečky a zkoušel je při odpojení od centrální sítě; tvrdí, že s Rudolfem osobně nejednal.",
+        "viewed_by": [
+          "Rudolf",
+          "Kara",
+          "Daniel Mercer"
+        ],
+        "complete_documentation_reported_location": "D-03 DATA CENTER",
+        "full_documentation_read": false,
+        "independently_verified": false,
+        "certainty": "Nově pozorovaný fikční výkaz na Danielově datapadu a jeho svědectví. Podporuje dřívější účast obou na nouzové autorizaci, ale neprokazuje autenticitu podpisů, konkrétní důvod požadavku, předchozí osobní vztahy, úplný rozsah oprávnění ani totožnost konkrétních čteček."
+      },
+      "data_center_visit_proposed": true,
+      "data_center_visit_started": false
     }
   }
 }

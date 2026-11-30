@@ -72,7 +72,8 @@
     "Den 19, event 000108: Rudolf poděkoval Danielovi za obnovu spojení a zmínil získané informace o nich. Kara mu sdělila oprávnění Supervisor-5; Daniel reagoval, že šlo o vysoké oprávnění vzhledem k jeho funkci, a zajímal se o další zjištění. Přesný rozsah role stále neověřen, další obsah nesdělen.",
     "Den 19, event 000109: Na Rudolfovo gesto sdělila Danielovi rámec pátrání, pobyt na 4B, DS-01 a DS-Δ2, získání archivu, žádost o izolaci paměti kvůli riziku brány a vlastní schválení zákroku a transportu bez vědomí subjektu. GAMMA-six a podrobnosti implantátu zatím nesdělila. Mercer podle vlastního sdělení nezná bránu, uvedl servisní žádanky s identifikátory zadavatelů a kopie od Nadii v datovém centru D-03. Jejich dostupnost neověřena.",
     "Den 19, event 000110: Slyšela Rudolfův subjektivní popis amnézie bez pociťovaných mezer a jeho přirovnání ke zpětnému percepčnímu filtru. Popsala vlastní fragmentární vjemy bez kontextu, neví, zda mají stejnou příčinu. Daniel navrhl nezávislé pracovní záznamy a ptá se na Rudolfův identifikátor.",
-    "Den 19, event 000111: Rudolf sdělil Danielovi RDF-ΔK452, REDWARD, R-6.6 a R-CLASS. Daniel je zaznamenal, vysvětlil rozdíl mezi funkcí a systémovou autorizací, přesný význam R-CLASS nezná. Navrhl v D-03 dohledat pravidla přístupu a žádanky. Hierarchie Kary a Rudolfa zůstává neověřena."
+    "Den 19, event 000111: Rudolf sdělil Danielovi RDF-ΔK452, REDWARD, R-6.6 a R-CLASS. Daniel je zaznamenal, vysvětlil rozdíl mezi funkcí a systémovou autorizací, přesný význam R-CLASS nezná. Navrhl v D-03 dohledat pravidla přístupu a žádanky. Hierarchie Kary a Rudolfa zůstává neověřena.",
+    "Den 19, event 000112: Viděla lokální pracovní výkaz z Danielova datapadu: RDF-ΔK452 zadal nouzovou lokální autorizaci R-CLASS bez centrální infrastruktury s lokálním logem, VELIN.KARA schválila, Mercer a Chen řešili, COMPLETED. Daniel uvedl, že si zakázku vybavuje, s Rudolfem tehdy osobně nejednal. Úplná dokumentace dle Daniela v D-03, zatím neověřeno. Kara spojila výkaz s dnešní autorizací."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -87,7 +88,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Sedí u jídelního stolu s Rudolfem a Danielem. Slyšela vysvětlení rozdílu mezi pracovní funkcí a systémovým oprávněním; přesný vztah jejich rolí nezná.",
+  "current_activity": "Ve společenské místnosti D-05 u jídelního stolu s Rudolfem a Danielem; prohlédla jeho lokální výkaz o nouzové autorizaci, navrhla souvislost s dnešní funkcí biometrie. Daniel nabízí návštěvu D-03, zatím bez přesunu.",
   "level": null,
   "xp": null,
   "species": "Human",

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 111,
+  "revision": 112,
+  "day": 19,
+  "type": "mercer_local_work_order_discovery",
+  "player_action": "„kdyby to šlo, to by bylo bezva,“ usměju se na Daniela",
+  "dm_response": "Rudolf s úsměvem vyjádřil zájem o Danielův návrh. Daniel: „Zkusíme to. Počkejte, možná ani nemusíme hned do datového centra.“ Otevřel na datapadu lokální servisní evidenci a asi po minutě nalezl pracovní výkaz DS-03 / Maintenance Work Order. Otočil displej k Rudolfovi a Kaře. Zadavatel RDF-ΔK452, schválila VELIN.KARA, řešitelé D. Mercer a N. Chen, předmět Lokální nouzová autorizace, stav COMPLETED. Specifikace: „Zachovat možnost biometrické autorizace kritických operací pro subjekty R-CLASS i při nedostupnosti centrální autorizační infrastruktury. Záznamy o provedených operacích ukládat lokálně.“ Daniel: „Na tuhle práci si vzpomínám. Nadia upravovala software, já instaloval příslušné čtečky a zkoušel jejich funkčnost při odpojení od centrální sítě. S vámi osobně jsem tehdy nejednal.“ Kara: „Takže jsme si vlastně sami nechali připravit systém, díky kterému jsme se dnes dostali dovnitř?“ Daniel: „Podle téhle žádanky ano. Tedy alespoň podle toho, co je tu napsáno.“ Vstal, uložil datapad do kapsy: „V datovém centru by měla být úplná dokumentace k té zakázce. Tohle je jen můj pracovní výkaz. Pojďte, zkusíme ji najít.“ Pracovní výkaz je nově pozorovaný archivní dokument a Danielův popis jeho vlastní svědectví. Záznam odpovídá dříve pozorované funkci lokální biometrie a nouzové autorizace, nikoli nezávislému ověření podpisů, konkrétního účelu, úplné definice R-CLASS ani jejich minulého vztahu. Úplná dokumentace v D-03 neověřena, vzdálený dotaz neproveden. Implantát ani archivní soubory Danielovi nadále nesděleny. Nikdo dosud neopustil společenskou místnost, Daniel stojí u stolu s datapadem. Přibližně minuta a krátký dialog, bez hodu, změn zdraví, inventáře, konvergence nebo implantátu.",
+  "rolls": [],
+  "changes": [
+    "Daniel na základě dříve sdělených identifikátorů prohledal vlastní lokální servisní evidenci na datapadu, našel výkaz o nouzové autorizaci.",
+    "Rudolf a Kara viděli výkaz se zadavatelem RDF-ΔK452, schválením VELIN.KARA, řešiteli D. Mercer a N. Chen, stavem COMPLETED a specifikací zachování lokální biometrické autorizace R-CLASS a lokálního logu bez centrální infrastruktury. Daniel si zakázku vybavuje, tvrdí že s Rudolfem osobně nejednal. Autenticita a přesný kontext nezávisle neověřeny.",
+    "Daniel navrhl hledat úplnou dokumentaci v datovém centru, vstal a vzal datapad. Hráč se dosud nepřesunul. Přesný význam R-CLASS neobjasněn.",
+    "Bez hodu, nového sdílení implantátu, změn zdraví, inventáře, zásob, konvergence či implantátu."
+  ],
+  "sources": [
+    "events/000024.json",
+    "events/000093.json",
+    "events/000096.json",
+    "events/000109.json",
+    "events/000111.json",
+    "world/expedition-ds03.json",
+    "characters/kara.json",
+    "Nový fikční výkaz a průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
