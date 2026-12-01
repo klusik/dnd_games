@@ -78,9 +78,9 @@
   "first_contact": {
     "event": "000123",
     "person_identified_by_mercer": "Nadia Chen",
-    "conversation": "Daniel informoval Nadiu, že jsou v pořádku; přivítali se objetím. Nadia: „Proboha, Danieli, já už myslela, že tě neuvidím.“ Poté se zeptala: „A koho jsi nám to přivezl?“ Nadia před představením oslovila Karu: „Karo? Ty jsi ještě na planetě?“ Daniel se nadechl k odpovědi, dosud nepromluvil.",
-    "rudolf_introduced": false,
-    "kara_introduced": false,
+    "conversation": "Daniel informoval Nadiu, že jsou v pořádku; přivítali se objetím. Nadia: „Proboha, Danieli, já už myslela, že tě neuvidím.“ Poté se zeptala: „A koho jsi nám to přivezl?“ Nadia před představením oslovila Karu: „Karo? Ty jsi ještě na planetě?“ Daniel se nadechl k odpovědi, dosud nepromluvil. Rudolf se představil, Nadia uvedla, že znala jeho jméno od Kary, ale osobně ho dříve nepotkala. Vzpomněla na Kařin plán vyzvednout někoho na DS-01 a odletět z planety. Kara si rozhovor nepamatuje, Nadia žádá vysvětlení.",
+    "rudolf_introduced": true,
+    "kara_introduced": true,
     "other_personnel_met": false,
     "external_conditions_checked_by": "Daniel Mercer",
     "external_conditions_measurements": null,
@@ -115,8 +115,35 @@
       "event_result": "000125"
     },
     "kara_recognized_by_name": true,
-    "rudolf_recognized": null,
-    "mercer_about_to_speak": true,
-    "mercer_interrupted": false
+    "rudolf_recognized": "Nadia dle vlastní výpovědi znala jméno z Kařina vyprávění, osobní předchozí setkání popírá.",
+    "mercer_about_to_speak": false,
+    "mercer_interrupted": true,
+    "nadia_introduced_self": true,
+    "handshake_offered": true,
+    "handshake_accepted": null,
+    "latest_exchange": {
+      "event": "000126",
+      "wrong_name_test": {
+        "name_used": "David",
+        "target": "Daniel Mercer",
+        "player_winked_at_mercer": true,
+        "nadia_observed_response": "Povytáhla obočí a zeptala se Daniela, zda se přejmenoval.",
+        "mercer_response": "Pochopil mrknutí a označil to za Rudolfův humor.",
+        "conclusive_hidden_intent_inference": false
+      },
+      "nadia_self_report": {
+        "knows_rudolf_from_kara_stories": true,
+        "prior_personal_meeting_with_rudolf_reported": false,
+        "prior_conversation_with_kara": "Kara říkala, že se vrací na DS-01 někoho vyzvednout a potom odletí z planety.",
+        "relative_time": "Před přesunem personálu na DS-04",
+        "person_to_pick_up": null,
+        "actual_departure_verified": false,
+        "certainty": "Přímé svědectví NPC, okolnosti a přesná chronologie nezávisle neověřeny."
+      },
+      "kara_response": "Nadio, já si ten rozhovor vůbec nepamatuju.",
+      "nadia_last_question": "Jak to myslíš, že nepamatuješ?",
+      "implant_disclosed": false,
+      "full_amnesia_disclosed": false
+    }
   }
 }

@@ -132,3 +132,7 @@ Rudolf uvedl, že vše vypadá v pořádku. Daniel se rádiem ozval Nadie, po ko
 ## Den 19, Nadia oslovuje Karu před představením (event 000125)
 
 Insight 7+4=11, částečný úspěch. Nadie překvapení působilo spontánně, jeho emocionální význam nerozlišen. Nadia udělala krok směrem ke Kaře a zeptala se: „Karo? Ty jsi ještě na planetě?“ Znala tedy Kařino jméno bez představení; důvod otázky, dřívější vztah a okolnosti případného odletu dosud neověřeny. Poté pohlédla na Rudolfa, ale neoslovila ho, jeho poznání nejasné. Daniel se chystá odpovědět, Rudolf má příležitost ho zastavit; zatím tak neučinil.
+
+## Den 19, svědectví Nadie o plánovaném odletu (event 000126)
+
+Po představení Nadia uvedla, že o Rudolfovi již slyšela od Kary, ale osobně ho dle své výpovědi nikdy nepotkala. Při posledním rozhovoru před přesunem personálu na DS-04 jí Kara údajně řekla, že se vrací na DS-01 někoho vyzvednout a potom odletí z planety. Nadia se zeptala, zda šlo o Rudolfa; Kara si rozhovor nepamatuje. Svědectví dosud nezávisle neověřeno, identita pasažéra, přesný čas a provedení plánu neznámy. Nadia žádá vysvětlení Kařina výpadku vzpomínky. Žádné sdělení implantátu či úplného archivu. Skupina stále na přistávací ploše.

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 125,
+  "revision": 126,
+  "day": 19,
+  "type": "nadia_introductions_and_earlier_departure_plan",
+  "player_action": "Chytnu se slova: „Dobrý den, vy musíte být Nadia? David tady o vás hodně vyprávěl!“ a nápadně mrknu na Daniela, protože vím, že je to Daniel, jen mě zajímá Nadina reakce. „Já jsem Rudolf, Kara,“ ukážu směrem ke Kaře. „Díky, že jsme mohli bezpečně přistát, po té době už se hodí vidět živého člověka... tedy pardon,“ usměju se na Daniela, „samozřejmě vím, že jsme tě potkali, ale před tím... no.“",
+  "dm_response": "Rudolf se ujal slova před Danielem, pozdravil Nadiu, záměrně označil Daniela jménem David a nápadně na něj mrkl, představil sebe a Karu a poděkoval za možnost přistání. Nadia zareagovala na nesprávné jméno: „David?“ Otočila se na Daniela a povytáhla obočí: „Ty ses mi mezitím přejmenoval?“ Daniel zachytil mrknutí a pousmál se: „Toho si nevšímej. Má zvláštní smysl pro humor.“ Nadia nabídla Rudolfovi ruku a představila se: „Nadia Chenová. Těší mě, Rudolfe. Kara mi o vás několikrát vyprávěla, ale osobně jsme se ještě nepotkali.“ Poté se obrátila ke Kaře: „Počkej, já tomu nerozumím. Když jsme se naposledy viděly, říkala jsi mi, že se vracíš na DS-01 někoho vyzvednout a potom odletíš z planety. To bylo ještě před naším přesunem sem.“ Ukázala na Rudolfa: „To byl Rudolf?“ Kara několik vteřin hleděla na Nadiu a řekla: „Nadio, já si ten rozhovor vůbec nepamatuju.“ Nadia se přestala usmívat: „Jak to myslíš, že nepamatuješ?“ Jde o nové osobní svědectví Nadie, že se s Karou v minulosti znala, slyšela od ní o Rudolfovi, sama ho dle své výpovědi předtím osobně nepotkala a Kara jí před odjezdem personálu na DS-04 sdělila plán vyzvednout nepojmenovanou osobu na DS-01 a opustit planetu. Totožnost zamýšleného pasažéra, přesné datum, skutečné provedení plánu a vztah k dříve doloženému převozu Rudolfa na DS-01 nebo k haváriím nejsou ověřeny. Nadia položila otázku ohledně Kařiny nepřístupné vzpomínky, celkový rozsah amnézie ani implantát jí dosud nikdo nesdělil. Rudolf dosud nepotvrdil podání ruky. Všichni zůstávají na přistávací ploše, Δ-47 uvnitř lodi, ostatní osoby DS-04 nepotkány. Přibližně jedna minuta, bez hodu, mechanických změn či nové konvergence.",
+  "rolls": [],
+  "changes": [
+    "Rudolf představil sebe a Karu, předešel Danielově odpovědi. Záměrně oslovil Daniela jako Davida; Nadia reagovala opravnou otázkou směrem k Danielovi, Daniel reagoval na mrknutí žertem. Bez samostatného hodu či potvrzení skrytých motivů.",
+    "Nadia se představila jako Nadia Chenová, nabídla ruku a uvedla, že o Rudolfovi již několikrát slyšela od Kary, ale osobně ho neznala. Rudolf dosud nepotvrdil podání ruky.",
+    "Nadia uvedla, že při posledním setkání ještě před přesunem personálu na DS-04 jí Kara řekla o návratu na DS-01 pro nepojmenovaného člověka a následném odletu z planety. Zeptala se, zda jím byl Rudolf. Jde o nové svědectví, nikoli potvrzení skutečného letu nebo totožnosti pasažéra.",
+    "Kara přiznala, že si rozhovor nepamatuje. Nadia požádala o vysvětlení. Implantát, rozsah amnézie a archivní dokumenty jí zatím nesděleny.",
+    "Bez přesunu, hodu, změny zdraví, inventáře či implantátu; přibližně jedna minuta."
+  ],
+  "sources": [
+    "events/000054.json",
+    "events/000106.json",
+    "events/000120.json",
+    "events/000123.json",
+    "events/000125.json",
+    "world/memory-isolation-archive.json",
+    "Nový fikční průběh aktuálního tahu a svědectví NPC"
+  ],
+  "correction_of": null
+}

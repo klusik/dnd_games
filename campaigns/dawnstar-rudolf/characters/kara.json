@@ -85,7 +85,8 @@
     "Den 19, event 000122: Rudolf zastavil výstup a provedl pasivní kontrolu. Kara sedí vedle něj a slyšela dotaz Nadie, zda jsou v pořádku. Výsledky Rudolf zatím výslovně nekomentoval.",
     "Den 19, event 000123: Rudolf uvedl, že vše vypadá v pořádku. Daniel vystoupil a objal se s Nadiou, která se ptá na přivezené společníky. Kara čeká u výstupu.",
     "Den 19, event 000124: Vystoupila s Rudolfem a stojí u rampy před Danielem a Nadiou. Představení zatím neproběhlo.",
-    "Den 19, event 000125: Nadia ji před představením oslovila „Karo? Ty jsi ještě na planetě?“ a poté se podívala na Rudolfa. Kara překvapeně zamrkala. Důvod Nadiiny otázky a její znalost Rudolfa neobjasněny. Daniel dosud neodpověděl."
+    "Den 19, event 000125: Nadia ji před představením oslovila „Karo? Ty jsi ještě na planetě?“ a poté se podívala na Rudolfa. Kara překvapeně zamrkala. Důvod Nadiiny otázky a její znalost Rudolfa neobjasněny. Daniel dosud neodpověděl.",
+    "Den 19, event 000126: Nadia uvedla, že o Rudolfovi několikrát slyšela od Kary, osobně se s ním nesetkala. Před přesunem personálu na DS-04 jí Kara údajně sdělila plán návratu na DS-01 někoho vyzvednout a odletět z planety. Kara tento rozhovor vědomě nevybavuje. Nadia se ptá, zda šlo o Rudolfa, a na význam výpadku vzpomínky. Implantát ani úplný rozsah amnézie jí zatím nesděleny."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -100,7 +101,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Stojí vedle Rudolfa u rampy. Překvapeně zamrkala, když ji Nadia před představením oslovila jménem a zeptala se, zda je ještě na planetě.",
+  "current_activity": "Stojí vedle Rudolfa u rampy, Nadie přiznala, že si jejich dřívější rozhovor nepamatuje. Nadia se ptá na vysvětlení.",
   "level": null,
   "xp": null,
   "species": "Human",
