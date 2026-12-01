@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 114,
+  "revision": 115,
+  "day": 19,
+  "type": "ward_office_entry_and_transfer_order",
+  "player_action": "„Jo, pojďme se tam podívat, prosím.“ A vydáme se tam.",
+  "dm_response": "Rudolf schválil návštěvu kanceláře Wardové. Daniel se odhlásil z pracovní stanice D-03 a vedl Rudolfa, Karu a Δ-47 přes recepci a pravou chodbu zpět do D-05. Minuli společenskou místnost a došli na konec chodby ke dvěma dveřím, jedny označeny DR. HELENA WARD | STATION SUPERVISOR. Daniel stiskl kliku, dveře nebyly zamčené, všichni vstoupili. Daniel: „Ona si kancelář zamykala snad jenom na noc. Neměla ráda, když ji někdo rušil během práce.“ Kancelář odhadem 4 × 5 m, velký pracovní stůl, dvě křesla, prosklená knihovna, několik zásuvek podél stěny. Na stole vypnutý terminál, prázdný stojánek na datapad, papírové složky. Kara u nástěnky mezi provozními rozpisy našla připnutý list PERSONNEL TRANSFER ORDER: Helena Ward, Marcus Hale, Elena Voss, Nadia Chen, Adrian Cole označeni k přesunu; Daniel Mercer zůstává na DS-03; plánovaný cíl DS-04, plánovaný návrat nestanoven. Kara: „Čtyřka,“ ukázala dokument Danielovi. Daniel po přečtení: „Tak tam odjeli. Zkoušel jsem se tam několikrát dovolat, ale nikdy mi nikdo neodpověděl.“ Jde o Danielovo nové svědectví a jeho interpretaci plánovaného cíle. List nepředstavuje potvrzení skutečného příjezdu, polohy či osudu osob; datum, podpis a souřadnice nezjištěny. Rudolf si ze současné pozice všiml na pracovním stole tenké modré složky s ručně psaným nápisem R-CLASS / SUSPENSION REVIEW a zarámované fotografie několika lidí v civilním oblečení před neidentifikovanou budovou; jejich tváře z aktuální pozice nerozeznává. Složka neotevřena, fotografie neprohlédnuta zblízka, terminál vypnutý, zásuvky a knihovna neprohledány, druhé dveře v chodbě neprozkoumány. Všichni v kanceláři Wardové, Kara a Daniel u nástěnky. Přibližně tři minuty, bez hodu, změn zdraví, inventáře, konfigurace, implantátu, paměti či konvergence. Danielovi nové informace o implantátu nesděleny.",
+  "rolls": [],
+  "changes": [
+    "Daniel se odhlásil z D-03, skupina s dronem přešla přes recepci a D-05 ke kanceláři Wardové, Daniel otevřel nezamčené dveře, všichni vstoupili.",
+    "Základní vizuální pozorování kanceláře: vybavení, vypnutý terminál, papírové složky, nástěnka, zásuvky, knihovna. Daniel popsal dřívější zvyklost Wardové.",
+    "Kara našla plán PERSONNEL TRANSFER ORDER. Podle listu pět pracovníků mělo zamířit na DS-04, Daniel zůstat na DS-03, návrat nestanoven. Skutečná cesta a osud neověřeny; Daniel uvedl neúspěšné pokusy dovolat se DS-04.",
+    "Rudolf vidí modrou složku R-CLASS / SUSPENSION REVIEW a zarámovanou skupinovou fotografii. Obsah složky, totožnost osob a budovy na fotografii zatím nezná; žádná podrobná prohlídka nebo manipulace.",
+    "Přibližně tři minuty, bez hodu či změny mechanického stavu."
+  ],
+  "sources": [
+    "events/000048.json",
+    "events/000053.json",
+    "events/000098.json",
+    "events/000106.json",
+    "events/000114.json",
+    "world/locations.json",
+    "Nový fikční průběh tohoto tahu a pozorovaný plán"
+  ],
+  "correction_of": null
+}

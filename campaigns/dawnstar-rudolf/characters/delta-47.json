@@ -5,7 +5,7 @@
   "kind": "character_sheet",
   "portrait_ref": "characters/portraits/delta-47.webp",
   "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz.",
-  "location": "DS-03, uvnitř D-03 DATA CENTER u pracovní stanice",
+  "location": "DS-03, D-05 PERSONNEL FACILITIES, uvnitř kanceláře Dr. Heleny Wardové",
   "status": "Provozuschopný",
   "functions": [
     "Scanning",
@@ -33,7 +33,7 @@
     "Extendable antenna array"
   ],
   "designation": "Δ-47",
-  "current_activity": "Následoval skupinu do D-03 DATA CENTER, čeká u pracovní stanice, bez nového příkazu nebo připojení. Dosavadní data zachována.",
+  "current_activity": "Následoval skupinu do kanceláře Wardové v D-05, bez nového příkazu či připojení. Dosavadní data zachována.",
   "body": "Čtyřnohý nízký kloubový dron s otočnou hlavicí a vysouvací anténou; pozdější scény jej popisují i jako létající. Režim pohybu lze měnit jen podle doloženého vybavení, přesný pohon neověřen.",
   "original_designation": "SIRIUS MINING SECURITY NODE",
   "authorization": {

@@ -2523,11 +2523,11 @@
       }
     },
     "positions": {
-      "event": "000112",
-      "rudolf": "Uvnitř D-05 PERSONNEL FACILITIES ve společenské místnosti u jídelního stolu",
-      "kara": "Sedí u jídelního stolu s Danielem ve společenské místnosti D-05",
-      "drone": "Ve společenské místnosti D-05 se skupinou, odpojen od datapadu",
-      "mercer": "Ve společenské místnosti D-05 stojí u jídelního stolu s datapadem v kapse"
+      "event": "000115",
+      "rudolf": "DS-03, D-05 PERSONNEL FACILITIES, uvnitř kanceláře Dr. Heleny Wardové",
+      "kara": "Kancelář Wardové, u nástěnky",
+      "drone": "DS-03, D-05 PERSONNEL FACILITIES, uvnitř kanceláře Dr. Heleny Wardové",
+      "mercer": "Kancelář Wardové, u nástěnky"
     },
     "certainty": "Vstup a popsané prostory přímo pozorovány, nikoli podrobná prohlídka. Funkčnost zámku pokoje, sprchy, vody a stav zásob dosud neověřeny.",
     "joint_archive_review": {
@@ -2681,9 +2681,110 @@
       "reported_by": "Daniel Mercer",
       "location": "Personální část DS-03",
       "not_visited_by_mercer_since_departure": true,
-      "access_verified": false,
-      "party_visited": false,
-      "certainty": "Mercerovo vlastní sdělení; existence, přesné umístění a obsah dosud neověřeny."
+      "access_verified": true,
+      "party_visited": true,
+      "certainty": "Mercerovo vlastní sdělení; existence, přesné umístění a obsah dosud neověřeny.",
+      "entry_event": "000115"
+    },
+    "ward_office": {
+      "event": "000115",
+      "entry": {
+        "route": [
+          "D-03",
+          "RECEPTION",
+          "Pravý koridor",
+          "D-05",
+          "Chodba za společenskou místností"
+        ],
+        "door_label": "DR. HELENA WARD | STATION SUPERVISOR",
+        "door_initially_locked": false,
+        "opened_by": "Daniel Mercer",
+        "all_entered": true,
+        "other_corridor_door_unexplored": true
+      },
+      "observations": {
+        "dimensions_m_approx": [
+          4,
+          5
+        ],
+        "furniture": [
+          "velký pracovní stůl",
+          "dvě křesla",
+          "prosklená knihovna",
+          "zásuvky podél stěny",
+          "nástěnka"
+        ],
+        "desk": [
+          "vypnutý terminál",
+          "prázdný stojánek na datapad",
+          "papírové složky",
+          "tenká modrá složka s ručním nápisem R-CLASS / SUSPENSION REVIEW",
+          "zarámovaná skupinová fotografie"
+        ],
+        "terminal_power_observed": "OFF",
+        "folder": {
+          "label": "R-CLASS / SUSPENSION REVIEW",
+          "color": "modrá",
+          "opened": false,
+          "contents": null
+        },
+        "photo": {
+          "framed": true,
+          "visible": "Několik lidí v civilním oblečení před budovou",
+          "people_identified": false,
+          "building_identified": false,
+          "inspected_close": false
+        },
+        "drawers_searched": false,
+        "bookshelf_searched": false
+      },
+      "transfer_order": {
+        "title": "PERSONNEL TRANSFER ORDER",
+        "personnel": [
+          {
+            "name": "Helena Ward",
+            "assignment": "Přesun"
+          },
+          {
+            "name": "Marcus Hale",
+            "assignment": "Přesun"
+          },
+          {
+            "name": "Elena Voss",
+            "assignment": "Přesun"
+          },
+          {
+            "name": "Nadia Chen",
+            "assignment": "Přesun"
+          },
+          {
+            "name": "Adrian Cole",
+            "assignment": "Přesun"
+          },
+          {
+            "name": "Daniel Mercer",
+            "assignment": "Zůstává na DS-03"
+          }
+        ],
+        "destination": "DS-04",
+        "planned_return": "Nestanoven",
+        "date": null,
+        "signature": null,
+        "read_by": [
+          "Rudolf",
+          "Kara",
+          "Daniel Mercer"
+        ],
+        "certainty": "Pozorovaný papírový plán přesunu; nepředstavuje nezávislé potvrzení skutečného cíle, příjezdu, přežití či současné polohy osob. Podpis a datum dosud nezjištěny."
+      },
+      "mercer_statement": "Zkoušel jsem se tam několikrát dovolat, ale nikdy mi nikdo neodpověděl.",
+      "positions": {
+        "rudolf": "Uvnitř kanceláře, v dosahu pohledu na stůl",
+        "kara": "U nástěnky",
+        "mercer": "U Kary u nástěnky",
+        "drone": "Uvnitř kanceláře se skupinou"
+      },
+      "elapsed_minutes_approx": 3
     }
   },
   "data_center": {
@@ -2779,6 +2880,12 @@
       "drone": "DS-03, uvnitř D-03 DATA CENTER u pracovní stanice",
       "mercer": "U pracovní stanice D-03, profil otevřen; nabídl návštěvu kanceláře Wardové"
     },
-    "elapsed_minutes_approx": 5
+    "elapsed_minutes_approx": 5,
+    "departure": {
+      "event": "000115",
+      "operator_logged_out": "Daniel Mercer",
+      "party_left": true,
+      "destination": "D-05 / kancelář Wardové"
+    }
   }
 }
