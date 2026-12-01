@@ -3,7 +3,7 @@
   "campaign_id": "dawnstar-rudolf",
   "id": "expedition-ds03",
   "kind": "expedition",
-  "status": "reception_authenticated",
+  "status": "departed_for_ds04",
   "maintenance_remaining_minutes_approx": 0,
   "departure": "Den 19 ráno, odlet z 4B a přistání v cílové oblasti dokončeny.",
   "convergence_authorized": false,
@@ -2540,11 +2540,11 @@
       }
     },
     "positions": {
-      "event": "000120",
-      "rudolf": "Gliese 5206 c, DS-03, D-05 PERSONNEL FACILITIES, uvnitř kanceláře Dr. Heleny Wardové",
-      "kara": "Kancelář Wardové, u křesla",
-      "drone": "Kancelář Wardové, se skupinou",
-      "mercer": "Kancelář Wardové, u přepravní dokumentace"
+      "event": "000121",
+      "rudolf": "Opustil DS-03",
+      "kara": "Opustila DS-03",
+      "drone": "Opustil DS-03",
+      "mercer": "Opustil DS-03"
     },
     "certainty": "Vstup a popsané prostory přímo pozorovány, nikoli podrobná prohlídka. Funkčnost zámku pokoje, sprchy, vody a stav zásob dosud neověřeny.",
     "joint_archive_review": {
@@ -2773,7 +2773,8 @@
             "other_unread_material_verified": false
           },
           "opened_by": "Kara",
-          "closed_event": "000120"
+          "closed_event": "000120",
+          "current_location": "Kara / DBE"
         },
         "photo": {
           "framed": true,
@@ -2799,15 +2800,17 @@
             "author_verified": false,
             "date": null,
             "shared_with_companions": false,
-            "removed_from_room": false,
+            "removed_from_room": true,
             "initials_discussed_with": [
               "Kara"
             ],
-            "kara_requested_to_see": true
+            "kara_requested_to_see": true,
+            "current_location": "Rudolf / DBE"
           },
           "certainty": "Vizuální rozpoznání a nalezený lístek; autorství iniciál a okolnosti fotografie neověřeny.",
           "kara_noticed_photo": true,
-          "kara_question": "To jsme my dva?"
+          "kara_question": "To jsme my dva?",
+          "current_location": "Rudolf / DBE"
         },
         "drawers_searched": false,
         "bookshelf_searched": false
@@ -2859,7 +2862,7 @@
           "coordinates": null,
           "copy_created": false,
           "actual_route_verified": false,
-          "held_by": "Položena před skupinu v kanceláři",
+          "held_by": "Výprava / DBE",
           "distance_straight_km_approx_reported": 140,
           "coordinates_valid_reported_by_mercer": true
         }
@@ -2939,11 +2942,13 @@
             "other_party_members_heard_call": false,
             "disclosure_reported": "Pomoc dalších lidí při obnově provozu DS-03",
             "certainty": "Danielovo svědectví; nezávislý záznam hovoru a skutečný stav DS-04 neověřeny."
-          }
+          },
+          "departed_with_party": true
         },
-        "departure_approved": false,
+        "departure_approved": true,
         "communication_attempted": true,
-        "unattended_operation_preparation_started": false
+        "unattended_operation_preparation_started": true,
+        "unattended_operation_preparation_completed": true
       }
     }
   },
@@ -3047,5 +3052,24 @@
       "party_left": true,
       "destination": "D-05 / kancelář Wardové"
     }
+  },
+  "onward_journey": {
+    "event": "000121",
+    "destination": "DS-04",
+    "unattended_preparation_completed_by": "Daniel Mercer",
+    "party_departed": [
+      "Rudolf",
+      "Kara",
+      "Daniel Mercer",
+      "Δ-47"
+    ],
+    "documents_taken": [
+      "modrá složka",
+      "přepravní dokumentace",
+      "fotografie a lístek"
+    ],
+    "inventory_ref": "inventories/expedition-ds03.json",
+    "travel_completed": true,
+    "arrival_ref": "world/expedition-ds04.json"
   }
 }

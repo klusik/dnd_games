@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "id": "expedition-ds04",
+  "kind": "expedition",
+  "status": "landed_party_inside_ship",
+  "origin": "DS-03",
+  "arrival": {
+    "event": "000121",
+    "day": 19,
+    "mode": "DBE planetární let",
+    "distance_straight_km_approx": 140,
+    "duration_minutes_approx": 12,
+    "landing": "Označená přistávací plocha",
+    "landing_completed": true,
+    "exact_coordinates": null,
+    "coordinates_note": "Přístupné postavě v předaných navigačních datech, dosud nevypsané číselně.",
+    "radio_message": "Danieli? Vidím vás. Přistaňte na označené ploše, přijdu za vámi.",
+    "observations": [
+      "Rozlehlejší komplex mezi skalami",
+      "Několik propojených budov",
+      "Dvě skleníkové kopule",
+      "Přistávací plocha",
+      "Zaparkované terénní vozidlo",
+      "Žena mává před lodí"
+    ],
+    "woman_identified_by_mercer": "Nadia Chen",
+    "identity_independently_verified": false,
+    "other_personnel_verified": false
+  },
+  "positions": {
+    "rudolf": "V Jumperu, u řízení",
+    "kara": "Uvnitř Jumperu, vstala ze sedadla",
+    "mercer": "Uvnitř Jumperu, odepnul pásy, čeká na rampu",
+    "drone": "Uvnitř Jumperu",
+    "woman": "Venku před lodí"
+  },
+  "inventory_ref": "inventories/expedition-ds03.json",
+  "ramp_opened": false,
+  "party_disembarked": false,
+  "interior_explored": false
+}

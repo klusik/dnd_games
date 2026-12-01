@@ -116,3 +116,7 @@ Kara předložila další list ze složky R-CLASS / SUSPENSION REVIEW: DAWNSTAR 
 ## Den 19, obnovený kontakt s DS-04 (event 000120)
 
 Daniel se vrátil z dříve oznámeného pokusu o spojení a uvedl, že téměř dvě minuty mluvil s Nadiou Chenovou. Podle jeho sdělení je všech pět přesunutých pracovníků včetně Wardové na DS-04 naživu, souřadnice přepravní dokumentace platí, vzdušná vzdálenost přibližně 140 km a přistání je možné. Jde o Danielovo svědectví, nikoli přímo vyslechnutý hovor nebo nezávislé ověření osob či přistávací plochy. Přepravní dokumentace zpět v kanceláři, přesné souřadnice zatím nepředloženy. Kara zavřela modrou složku a navrhla osobní rozhovor s pracovníky DS-04; odjezd, balení a dokončení přípravy DS-03 zatím nepotvrzeny.
+
+## Den 19, přílet na DS-04 (event 000121)
+
+Po přípravě DS-03 na bezobslužný provoz výprava včetně Daniela vzala důležité podklady, doplnila zásoby a vrátila se s SRV k Jumperu. Rudolf popsal nízký výkon, vysoký úbytek paliva a přehřívání dvou motorů; Daniel nabídl pomoc a za letu sledoval teploty. Předletová kontrola pro krátký planetární let úspěšná, palivo 75 % před a 72 % po letu. Let cca 140 km, 12 minut, bez komplikací; při použitém výkonu pod kritickou teplotou, širší stav motorů a příčina spotřeby neověřeny. Na DS-04 pozorován rozsáhlejší komplex, skleníkové kopule, přistávací plocha a vozidlo. Hlasová instrukce k přistání, Daniel označil čekající ženu jako Nadiu. Posádka stále uvnitř, rampa neotevřena, ostatní osoby dosud nepotvrzeny. Žádná konvergence ani nové poškození.

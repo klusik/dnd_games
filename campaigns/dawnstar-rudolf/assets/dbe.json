@@ -3,8 +3,8 @@
   "campaign_id": "dawnstar-rudolf",
   "id": "dbe",
   "kind": "vehicle",
-  "location": "DBE na přistávací ploše přibližně 1,2 km od komplexu DS-03, Gliese 5206 c",
-  "status": "Zaparkována a zabezpečena u DS-03, cca 1,2 km od komplexu. Posádka odjela SRV.",
+  "location": "Označená přistávací plocha DS-04, Gliese 5206 c",
+  "status": "Přistála na DS-04, posádka uvnitř, rampa neotevřena",
   "hull": "Dřívější opravy drží, bez nových deformací a nového zjevného poškození; pro atmosférický let se jeví dostatečně pevný.",
   "left_engine": "Funkční a čistý",
   "right_engine": "Provizorně opravený a mechanicky stabilizovaný motor; sekundární chladicí okruh utěsněn a ověřen tlakovou a cirkulační zkouškou, diagnostika bez závady chlazení.",
@@ -83,40 +83,40 @@
       "new_seal_intact": true
     }
   },
-  "fuel_percent": 75,
+  "fuel_percent": 72,
   "last_preflight": {
-    "event": "000015",
+    "event": "000121",
     "day": 19,
-    "result": "PASSED",
-    "fuel_percent_before_departure": 78,
-    "secondary_cooling_kpa": 240,
-    "leaks": "Bez nového úniku",
+    "result": "PASSED_FOR_SHORT_PLANETARY_FLIGHT",
+    "fuel_percent_before_departure": 75,
     "checks": [
       "Hlavní reaktor stabilní",
-      "Levý a pravý motor nominální při kontrole",
-      "Sekundární chlazení stabilní",
+      "Levý motor funkční",
+      "Pravý motor bez zjištěného úniku chlazení",
       "Manévrovací trysky funkční",
-      "Kabina bez nového úniku",
-      "Podpora života funkční",
-      "Náklad zajištěn",
-      "Podvozek funkční"
+      "Podpora života funkční pro tři osoby",
+      "SRV a náklad zajištěny",
+      "Tři bezpečnostní místa použita"
     ],
     "limitations": [
       "Omezené záložní napájení",
-      "Drobné nekompatibility HUD",
       "Omezené pokročilé senzory",
-      "Mezihvězdný režim FSD neověřen"
+      "Drobné HUD nekompatibility z dřívějška",
+      "Mezihvězdný FSD neověřen",
+      "Rudolf hlásí přehřívání a úbytek paliva; vyšší a dlouhodobá zátěž neověřena"
     ]
   },
   "last_flight": {
-    "event": "000015",
+    "event": "000121",
     "day": 19,
-    "origin": "Sirius 4B",
-    "destination": "Přistávací plocha cca 1,2 km od DS-03",
-    "duration_minutes_approx": 15,
+    "origin": "DS-03",
+    "destination": "DS-04",
+    "distance_straight_km_approx": 140,
+    "duration_minutes_approx": 12,
     "result": "Bez komplikací",
-    "fuel_percent_before": 78,
-    "fuel_percent_after": 75
+    "fuel_percent_before": 75,
+    "fuel_percent_after": 72,
+    "thermal_monitor": "Daniel sledoval teploty, při zvoleném výkonu pod kritickou mezí; přesné teploty a limity nevyčísleny."
   },
   "security_scan": {
     "event": "000016",
@@ -157,5 +157,16 @@
     "source": "ChatGPT log.txt:2270-2288",
     "certainty": "historical_log"
   },
-  "notes": "Historická konfigurace motorů se měnila a popis centrálního motoru se liší. Platí nejnovější předletová kontrola a let, nikoli staré procentní hodnoty."
+  "notes": "Historická konfigurace motorů se měnila a popis centrálního motoru se liší. Platí nejnovější předletová kontrola a let, nikoli staré procentní hodnoty.",
+  "operational_report": {
+    "event": "000121",
+    "reported_by": "Rudolf",
+    "reported_issues": [
+      "Špatné letové vlastnosti",
+      "Vysoký úbytek paliva",
+      "Přehřívání dvou ze tří motorů"
+    ],
+    "certainty": "Hráčovo hlášení zkušenosti, bez nového průkazu skutečného úniku paliva, určení konkrétních motorů nebo příčin. Dříve opravený sekundární chladicí okruh pravého motoru při kontrole bez zjištěného úniku.",
+    "mercer_offer": "Později pomoci s motory, případné náhradní díly neověřeny."
+  }
 }

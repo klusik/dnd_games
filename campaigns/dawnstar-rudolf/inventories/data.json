@@ -168,6 +168,36 @@
       "last_preparation_event": "000099",
       "archive_ref": "world/memory-isolation-archive.json",
       "last_review_event": "000101"
+    },
+    {
+      "id": "ds03-ward-review-paper",
+      "name": "Modrá složka R-CLASS / SUSPENSION REVIEW",
+      "status": "confirmed",
+      "quantity": 1,
+      "unit": "složka",
+      "source": "events/000117.json; events/000119.json; events/000121.json",
+      "notes": "Původní papírové podklady vzaty Karou; přečtené části viz modul výpravy DS-03.",
+      "location": "Kara / DBE"
+    },
+    {
+      "id": "ds03-transfer-route-paper",
+      "name": "Přepravní dokumentace DS-04",
+      "status": "confirmed",
+      "quantity": 1,
+      "unit": "soubor dokumentů",
+      "source": "events/000115.json; events/000117.json; events/000121.json",
+      "notes": "Obsahuje navigační údaje použité k příletu.",
+      "location": "Výprava / DBE"
+    },
+    {
+      "id": "ds03-ward-photo-note",
+      "name": "Fotografie z kanceláře Wardové a lístek K. V.",
+      "status": "confirmed",
+      "quantity": 1,
+      "unit": "soubor",
+      "source": "events/000117.json; events/000121.json",
+      "notes": "Lístek dosud nepředán Kaře; autorství neověřeno.",
+      "location": "Rudolf / DBE"
     }
   ],
   "notes": "Digitální kopie jsou evidovány dle potvrzeného přenosu; neznámý počet souborů není nula. Žádné tajné soubory ani původní soukromé podklady se nekopírují."

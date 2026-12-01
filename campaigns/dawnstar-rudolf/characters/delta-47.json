@@ -5,7 +5,7 @@
   "kind": "character_sheet",
   "portrait_ref": "characters/portraits/delta-47.webp",
   "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz.",
-  "location": "DS-03, D-05 PERSONNEL FACILITIES, uvnitř kanceláře Dr. Heleny Wardové",
+  "location": "Gliese 5206 c, DS-04, Jumper (DBE) na označené přistávací ploše, posádka uvnitř lodi",
   "status": "Provozuschopný",
   "functions": [
     "Scanning",
@@ -33,7 +33,7 @@
     "Extendable antenna array"
   ],
   "designation": "Δ-47",
-  "current_activity": "Na Rudolfovu žádost provedl omezený optický průzkum pod stolem a skříněmi v kanceláři Wardové. Zaznamenal jen zapadlé kancelářské potřeby, žádný další významný nález. Bez připojení či změn uložených dat.",
+  "current_activity": "Přepraven v Jumperu na DS-04; uvnitř lodi, dosavadní data zachována, bez nového příkazu.",
   "body": "Čtyřnohý nízký kloubový dron s otočnou hlavicí a vysouvací anténou; pozdější scény jej popisují i jako létající. Režim pohybu lze měnit jen podle doloženého vybavení, přesný pohon neověřen.",
   "original_designation": "SIRIUS MINING SECURITY NODE",
   "authorization": {

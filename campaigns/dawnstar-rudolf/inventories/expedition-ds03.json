@@ -65,6 +65,46 @@
       "source": "events/000019.json; events/000020.json",
       "notes": "Kara zapůjčila Rudolfovi během vizuální kontroly; poslední použití v SRV. Kdo jej nyní nese, neověřeno.",
       "location": "SRV / posádka"
+    },
+    {
+      "id": "exp-food-ds03-replenishment",
+      "name": "Doplnění jídla z DS-03",
+      "status": "confirmed",
+      "quantity": null,
+      "unit": "osobodní",
+      "source": "events/000121.json",
+      "notes": "Doplněno při přípravě odjezdu, množství nevyčísleno.",
+      "location": "DBE"
+    },
+    {
+      "id": "exp-water-ds03-replenishment",
+      "name": "Doplnění vody z DS-03",
+      "status": "confirmed",
+      "quantity": null,
+      "unit": "osobodní",
+      "source": "events/000121.json",
+      "notes": "Doplněno při přípravě odjezdu, množství nevyčísleno.",
+      "location": "DBE"
+    },
+    {
+      "id": "mercer-diagnostic-kit",
+      "name": "Danielova diagnostická sada",
+      "status": "confirmed",
+      "quantity": 1,
+      "unit": "sada",
+      "source": "events/000121.json",
+      "notes": "Danielovo vybavení, přesný obsah neurčen.",
+      "location": "DBE / Daniel"
+    },
+    {
+      "id": "mercer-personal-bag",
+      "name": "Danielovo osobní zavazadlo",
+      "status": "confirmed",
+      "quantity": 1,
+      "unit": "ks",
+      "source": "events/000121.json",
+      "notes": "Osobní věci Daniela, obsah neurčen.",
+      "location": "DBE / Daniel"
     }
   ],
   "supplies_record": {
@@ -77,5 +117,5 @@
     "distribution": "Část zásob a servisního vybavení přímo v SRV, zbytek v DBE; přesné rozdělení nevyčísleno.",
     "service_tools": true
   },
-  "notes": "Jednotka dny pro dva není dny na jednotlivce. Položky jsou expediční inventář, nikoli automaticky v rukou pěší skupiny; SRV uzamčené před závorou. 'supplies_record' je metadata původního naložení, při spotřebě aktualizuj items, historické naložení nepřepisuj."
+  "notes": "Jednotka dny pro dva není dny na jednotlivce. Položky jsou expediční inventář, nikoli automaticky v rukou pěší skupiny; SRV uzamčené před závorou. 'supplies_record' je metadata původního naložení, při spotřebě aktualizuj items, historické naložení nepřepisuj. Event 000121: SRV naložen v DBE, inventář výpravy pokračuje na DS-04, původní naložení zachováno jako historická metadata."
 }

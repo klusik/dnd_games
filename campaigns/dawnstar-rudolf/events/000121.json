@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 120,
+  "revision": 121,
+  "day": 19,
+  "type": "ds04_preflight_transit_and_arrival",
+  "player_action": "K DM: Jo, děkuji.\n\n„Jo, jasně, poberem to nejdůležitější a můžeme vyrazit, jen zkontroluju výbavu před letem, máme to trochu, ehm, rozbité,“ podívám na Daniela.\n\nDoplnění dialogu při příchodu k DBE: „Jop, DBE, ale letí to jako když to neletí, palivo z toho utíhá a 2 ze tří motorů se přehřívaj... ale na běžný let to stačí.“",
+  "dm_response": "Rudolf schválil odjezd na DS-04 po sbalení důležitých věcí a předletové kontrole. Daniel připravil DS-03 na bezobslužný provoz, sbalil osobní věci, diagnostické nářadí a doplnil zásoby během cca půlhodiny. Kara vzala důležité dokumenty z kanceláře, včetně modré složky; přepravní dokumentace k DS-04 rovněž naložena. Rudolfova nalezená fotografie a lístek u něj v rámci odnesení důležitých podkladů; obsah lístku dosud Kaře nesdělil. Skupina s Δ-47 se přes SRV vrátila k Jumperu, SRV a náklad naloženy a zajištěny. Daniel při pohledu na loď ocenil opravy. Rudolf jej upozornil na špatné letové vlastnosti, vysoký úbytek paliva a přehřívání dvou ze tří motorů; běžný let podle něj možný. Daniel nabídl pomoc a pozdější prohlídku motorů, případné náhradní díly na DS-04 neověřeny. Předletová kontrola: palivo 75 %, stabilní reaktor, levý motor funkční, pravý motor bez zjištěného úniku chlazení, manévrovací trysky funkční, podpora života funkční pro tři osoby, záložní napájení omezené, pokročilé senzory omezené, mezihvězdný FSD neověřen, SRV a náklad zajištěny. Pro krátký planetární let připraveno. Daniel obsadil třetí bezpečnostní sedadlo v obytné části a předal Rudolfovi navigační údaje z přepravního dokumentu; číselné souřadnice ve výstupu nevypsány. Vzlet a přibližně dvanáctiminutový planetární let na DS-04 (cca 140 km vzdušnou čarou) bez komplikací. Daniel sledoval provozní teploty, při zvoleném výkonu motory nepřekročily kritické hodnoty. Z lodi vidět mezi skalami rozsáhlejší komplex než DS-03, několik propojených budov, dvě skleníkové kopule, přistávací plocha a zaparkované terénní vozidlo. Ženský hlas v komunikátoru: „Danieli? Vidím vás. Přistaňte na označené ploše, přijdu za vámi.“ Loď přistála na označené ploše, z kokpitu viditelná mávající žena. Daniel ji označil „To je Nadia!“, odepnul bezpečnostní pásy. Kara vstala: „Tak jsme tady.“ Po přistání palivoměr 72 %, Daniel poznamenal: „No, úsporná zrovna není.“ Čeká na otevření výstupní rampy; všichni dosud uvnitř, žádný osobní rozhovor s ženou. Živý rádiový kontakt a přistání potvrzeny, totožnost ženy zatím Danielovo rozpoznání. Stav ostatních osob a interiéru DS-04 neověřen. Daniel doplnil zásoby jídla a vody, množství dosud nevyčísleno; osobní zavazadlo a jedna sada diagnostického nářadí. Přibližně 55 minut celkem včetně přípravy, kontroly a letu. Rutinní práce a let bez hodu v návaznosti na dřívější úspěšné opravy a bezpečnou předletovou kontrolu; žádné nové poškození ani změny zdraví, implantátu, paměti nebo konvergence. Původní pokus o zápis nedokončen kvůli limitu volání; tato revize obnovuje již odehranou scénu bez opakování letu.",
+  "rolls": [],
+  "changes": [
+    "Příprava DS-03 na bezobslužný provoz dokončena, Daniel se přidal k výpravě. Důležité dokumenty, jeho osobní věci, nářadí a doplněné zásoby vzaty; nové množství zásob zatím nezměřeno.",
+    "Rudolf popsal špatné letové vlastnosti, vysoký úbytek paliva a přehřívání dvou motorů. Daniel nabídl pomoc a sledoval teploty; příčina závad neověřena.",
+    "SRV a náklad naloženy, předletová kontrola pro krátký planetární let s třemi osobami úspěšná. Palivo 75 %.",
+    "Dokončen let cca 140 km za 12 minut, bez komplikací; teploty pod kritickými hodnotami při použitém výkonu. Palivo po přistání 72 %.",
+    "Přistání na DS-04, žena označena Danielem jako Nadia, posádka dosud uvnitř, rampa zavřená. Bez změny HP, implantátu či konvergence. Dodatečný zápis dříve odehrané události."
+  ],
+  "sources": [
+    "events/000013.json",
+    "events/000015.json",
+    "events/000117.json",
+    "events/000119.json",
+    "events/000120.json",
+    "assets/dbe.json",
+    "assets/srv.json",
+    "inventories/expedition-ds03.json",
+    "Přímý odehraný průběh předchozích tahů v konverzaci"
+  ],
+  "correction_of": null
+}
