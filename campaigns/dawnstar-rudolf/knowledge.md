@@ -108,3 +108,7 @@ Požadavek na jeho opětovné operační nasazení bez nového výslovného souh
 ## Den 19, návrh výpravy na DS-04 (event 000118)
 
 Kara souhlasí s případným průzkumem DS-04, nejprve chce dočíst složku Wardové a zjistit, kdo žádal opětovné nasazení Rudolfa. Rudolf naznačil shodu iniciál K. V. s jejím jménem; Kara požádala o lístek, obsah jí zatím nesdělen a autorství neověřeno. Daniel navrhl nový pokus o spojení s DS-04 po obnově synchronizace a požádal o účast kvůli Nadie; před odjezdem chce připravit DS-03 na bezobslužný provoz. Jde o návrhy, nikoli provedené akce. Odjezd ani Danielova účast zatím neschváleny.
+
+## Den 19, žádost o nové operační nasazení (event 000119)
+
+Kara předložila další list ze složky R-CLASS / SUSPENSION REVIEW: DAWNSTAR / OPERATIONAL REASSIGNMENT REQUEST, Dr. Havel-R8, RDF-ΔK452, Primary Trigger Host, DS-01, SEED CORE reactivation, DENIED. Odůvodnění: „V současné době není k dispozici alternativní subjekt s odpovídajícími autorizačními oprávněními a kompatibilitou s integračním rozhraním.“ Dokument lze porovnat s dříve zjištěným označením Havel-R8 a již provedeným SEED_REBOOT na DS-01. Skutečné motivy, absence alternativního subjektu, časový kontext a autenticita záznamu nezávisle neověřeny. Rudolf schválil Danielovu účast na případné výpravě; Daniel odešel s přepravní dokumentací směrem ke komunikačnímu středisku a chce zkusit spojení. Příchod, test, příprava bezobslužného provozu, sbalení zásob ani odjezd dosud nepotvrzeny. Kara se ptá na fotografii, obsah lístku stále zná pouze Rudolf.

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 118,
+  "revision": 119,
+  "day": 19,
+  "type": "mercer_participation_and_reassignment_request",
+  "player_action": "„jo, určitě, každá ruka se hodí“, usměju se na Daniela.\n\n„Do lodi se všichni vejdeme,“ naznačím Danielovi, že jsme ani sem nepřijeli na babetě.",
+  "dm_response": "Rudolf souhlasil s Danielovou účastí na případné výpravě a sdělil mu, že se všichni vejdou do lodi. Daniel se viditelně potěšil: „Děkuju. Ani nevíte, jak rád se odsud na chvíli dostanu. Vezmu si nějaké osobní věci, zásoby a nářadí. Nejdřív ale zkusím to spojení s DS-04. Budu v komunikačním středisku.“ Vzal přepravní dokumentaci s přílohou plánované trasy a odešel z kanceláře směrem k D-02; příchod, nový pokus o spojení ani jeho výsledek zatím nezaznamenány. Osobní věci, zásoby a nářadí zatím nesbalil. Přípravu bezobslužného provozu dosud nezahájil. Rudolfovo ujištění o kapacitě lodi je sdělení postavy; počet bezpečných míst a kapacita podpory života pro tři osoby se nyní neměřily. Kara se posadila do křesla a pokračovala ve čtení modré složky. Po chvíli natočila k Rudolfovi další list: „Hele, Havela už přece známe z těch záznamů.“ DAWNSTAR / OPERATIONAL REASSIGNMENT REQUEST: žadatel Dr. Havel-R8, subjekt RDF-ΔK452, zařazení Primary Trigger Host, místo DS-01, úkol SEED CORE reactivation, rozhodnutí DENIED. Odůvodnění: „V současné době není k dispozici alternativní subjekt s odpovídajícími autorizačními oprávněními a kompatibilitou s integračním rozhraním.“ Kara spojila úkol s již provedenou aktivací DS-01: „Takže ta věc, kterou jsi na jedničce před několika dny spustil, byla přesně to, kvůli čemu tě chtěli zpátky.“ Jde o shodu popisu úkolu s dříve provedeným SEED_REBOOT a Kařinu interpretaci, nikoli potvrzení totožného úplného operačního zadání nebo motivů žadatele. Odložila složku a podívala se na fotografii drženou Rudolfem: „To jsme my dva?“ Fotografie a skrytý lístek jí dosud nepředány, text lístku nezná; Daniel nový dokument neviděl. Rudolf, Kara a Δ-47 zůstávají v kanceláři Wardové. Přibližně tři minuty rozhovoru a čtení, bez hodu, změn zdraví, inventáře, konfigurace, implantátu, paměti nebo konvergence. Odjezd zatím výslovně nenařízen; Danielův doprovod schválen.",
+  "rolls": [],
+  "changes": [
+    "Rudolf schválil Danielův doprovod na případnou výpravu a ujistil ho, že se vejdou do lodi. Kapacita bezpečných míst a podpory života se nově neověřovala.",
+    "Daniel vzal přepravní dokumentaci včetně nalezené přílohy trasy a odešel směrem ke komunikačnímu středisku, chce zkusit spojení s DS-04 a poté připravit osobní vybavení a stanici. Žádný nový pokus, příjezd do D-02, sbalení zásob či příprava bezobslužného provozu dosud nepotvrzeny.",
+    "Kara při čtení složky nalezla a Rudolfovi předložila žádost Dr. Havel-R8 o nové operační nasazení RDF-ΔK452 na DS-01 k reaktivaci SEED CORE, DENIED; důvod dle dokumentu absence alternativního kompatibilního subjektu s oprávněními. Dokument a dřívější záznamy umožňují srovnání s provedeným SEED_REBOOT, motivace, časový kontext a autenticita neověřeny.",
+    "Kara odložila složku a všimla si fotografie držené Rudolfem, ptá se, zda jsou na ní oni dva. Obsah skrytého lístku nadále nezná. Daniel novou žádost neviděl.",
+    "Přibližně tři minuty, bez hodu, změny zdraví, zdrojů, konfigurace, implantátu nebo konvergence. Výprava dosud nezahájena."
+  ],
+  "sources": [
+    "events/000015.json",
+    "events/000096.json",
+    "events/000106.json",
+    "events/000114.json",
+    "events/000117.json",
+    "events/000118.json",
+    "history.md",
+    "characters/archival.json",
+    "world/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu a odhalený dokument"
+  ],
+  "correction_of": null
+}

@@ -2523,11 +2523,11 @@
       }
     },
     "positions": {
-      "event": "000117",
-      "rudolf": "DS-03, D-05 PERSONNEL FACILITIES, uvnitř kanceláře Dr. Heleny Wardové",
-      "kara": "Kancelář Wardové, u pracovního stolu",
-      "drone": "DS-03, D-05 PERSONNEL FACILITIES, uvnitř kanceláře Dr. Heleny Wardové",
-      "mercer": "Kancelář Wardové, u nástěnky"
+      "event": "000119",
+      "rudolf": "Gliese 5206 c, DS-03, D-05 PERSONNEL FACILITIES, uvnitř kanceláře Dr. Heleny Wardové",
+      "kara": "Kancelář Wardové, v křesle",
+      "drone": "Kancelář Wardové, se skupinou",
+      "mercer": "Na cestě z kanceláře Wardové do D-02"
     },
     "certainty": "Vstup a popsané prostory přímo pozorovány, nikoli podrobná prohlídka. Funkčnost zámku pokoje, sprchy, vody a stav zásob dosud neověřeny.",
     "joint_archive_review": {
@@ -2735,8 +2735,25 @@
               "Rudolf",
               "Kara"
             ],
-            "other_content_presented": false,
-            "certainty": "Pozorovaný archivní dokument, nezávislá autenticita, časový kontext, skutečný průběh a motivace neověřeny."
+            "other_content_presented": true,
+            "certainty": "Pozorovaný archivní dokument, nezávislá autenticita, časový kontext, skutečný průběh a motivace neověřeny.",
+            "reassignment_request": {
+              "title": "DAWNSTAR / OPERATIONAL REASSIGNMENT REQUEST",
+              "requester": "Dr. Havel-R8",
+              "subject": "RDF-ΔK452",
+              "assignment": "Primary Trigger Host",
+              "deployment_location": "DS-01",
+              "task": "SEED CORE reactivation",
+              "decision": "DENIED",
+              "justification": "V současné době není k dispozici alternativní subjekt s odpovídajícími autorizačními oprávněními a kompatibilitou s integračním rozhraním.",
+              "date": null,
+              "read_by": [
+                "Rudolf",
+                "Kara"
+              ],
+              "certainty": "Nově odhalený fikční dokument v modré složce. Dokládá znění žádosti a evidované zamítnutí, nikoli nezávislou autenticitu, skutečnou absenci alternativy, přesný časový kontext, motivaci žadatele či totožnost osoby označené Havel-R8 mimo evidenci."
+            },
+            "other_unread_material_verified": false
           },
           "opened_by": "Kara"
         },
@@ -2770,7 +2787,9 @@
             ],
             "kara_requested_to_see": true
           },
-          "certainty": "Vizuální rozpoznání a nalezený lístek; autorství iniciál a okolnosti fotografie neověřeny."
+          "certainty": "Vizuální rozpoznání a nalezený lístek; autorství iniciál a okolnosti fotografie neověřeny.",
+          "kara_noticed_photo": true,
+          "kara_question": "To jsme my dva?"
         },
         "drawers_searched": false,
         "bookshelf_searched": false
@@ -2821,14 +2840,15 @@
           "waypoints_read_by_rudolf": false,
           "coordinates": null,
           "copy_created": false,
-          "actual_route_verified": false
+          "actual_route_verified": false,
+          "held_by": "Daniel Mercer"
         }
       },
       "mercer_statement": "Zkoušel jsem se tam několikrát dovolat, ale nikdy mi nikdo neodpověděl.",
       "positions": {
         "rudolf": "U pracovního stolu s fotografií a nalezeným lístkem, viděl stanovisko",
-        "kara": "U pracovního stolu s otevřenou modrou složkou",
-        "mercer": "U nástěnky s přepravní dokumentací",
+        "kara": "V křesle v kanceláři, odložila složku a ptá se na fotografii",
+        "mercer": "Odešel z kanceláře s přepravní dokumentací směrem k D-02, příchod dosud neověřen",
         "drone": "V kanceláři po optické kontrole"
       },
       "elapsed_minutes_approx": 3,
@@ -2872,7 +2892,14 @@
           "requests_to_join_if_departure": true,
           "motivation": "Zjistit, co se stalo s Nadiou.",
           "condition": "Před odjezdem připravit DS-03 na bezobslužný provoz.",
-          "participation_approved": false
+          "participation_approved": true,
+          "participation_approved_event": "000119",
+          "player_reported_ship_capacity_for_party": true,
+          "ship_capacity_independently_verified": false,
+          "left_office": true,
+          "destination": "D-02 COMMUNICATIONS CONTROL",
+          "arrival_verified": false,
+          "plans_personal_items_supplies_tools": true
         },
         "departure_approved": false,
         "communication_attempted": false,

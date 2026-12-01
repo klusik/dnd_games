@@ -78,7 +78,8 @@
     "Den 19, event 000114: Přečetla individuální profil RDF-ΔK452 s R-CLASS ACTIVE a PERSONNEL CLEARANCE SUSPENDED, rozsahem oprávnění, historií a poznámkou Dr. Heleny Wardové o zákazu dalšího povolávání přes zaměstnanecká oprávnění a zachování bezpečnostních a obnovovacích funkcí. Vyložila to jako pokus zachovat Rudolfovi možnost zasáhnout bez povinnosti práce pro projekt, nikoli potvrzenou motivaci. Daniel uvedl, že Wardová měla kancelář v personální části a od jejího odjezdu tam nebyl. Dosud neprohlédnuto.",
     "Den 19, event 000115: V kanceláři Wardové našla papírový PERSONNEL TRANSFER ORDER, pět ostatních zaměstnanců včetně Wardové a Nadii označeno k přesunu na DS-04, Daniel zůstává na DS-03, návrat nestanoven. Daniel po přečtení uvedl, že se tam opakovaně nedovolal. Skutečný příjezd, poloha a osud neověřeny. Zatím neví, že Rudolf zaznamenal nápis na modré složce nebo fotografii.",
     "Den 19, event 000117: V modré složce přečetla a předložila Rudolfovi stanovisko Wardové: vyhovění žádosti ukončit operační povinnosti, zachování R-CLASS na vlastní žádost subjektu pro nezávislý zásah při ohrožení bezpečnosti projektu, odmítnutí nového nasazení bez výslovného souhlasu. Vyjádřila interpretaci, že se Rudolf rozhodl odejít a někdo jej chtěl znovu nasadit. Autenticita, kontext a totožnost žadatele neověřeny. Daniel nahlásil nalezení trasy na DS-04. Rudolf jí zatím neukázal fotografii ani skrytý lístek.",
-    "Den 19, event 000118: Rudolf upozornil na iniciály K. V. a spojil je s jejím jménem. Kara požádala o prohlédnutí lístku, jeho znění ani fotografii zatím nepřevzala. Podporuje cestu na DS-04 po dočtení složky. Daniel navrhl nový pokus spojit se s DS-04 a požádal o možnost doprovázet skupinu kvůli Nadie, před odjezdem chce stanici připravit na bezobslužný provoz."
+    "Den 19, event 000118: Rudolf upozornil na iniciály K. V. a spojil je s jejím jménem. Kara požádala o prohlédnutí lístku, jeho znění ani fotografii zatím nepřevzala. Podporuje cestu na DS-04 po dočtení složky. Daniel navrhl nový pokus spojit se s DS-04 a požádal o možnost doprovázet skupinu kvůli Nadie, před odjezdem chce stanici připravit na bezobslužný provoz.",
+    "Den 19, event 000119: Našla v modré složce žádost Dr. Havel-R8 o nové operační nasazení RDF-ΔK452 / Primary Trigger Host na DS-01 k reaktivaci SEED CORE, DENIED; důvod dle dokumentu absence alternativního kompatibilního subjektu s oprávněními. Spojila to s Rudolfovým dřívějším SEED_REBOOT, ale přesný kontext, autenticita a motivy neověřeny. Rudolf schválil Danielův doprovod; Daniel odešel směrem k D-02 s přepravní dokumentací. Všimla si fotografie a ptá se, zda jsou na ní s Rudolfem; lístek zatím nečetla."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -93,7 +94,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "U pracovního stolu, požádala o prohlédnutí Rudolfova lístku a navrhla dočíst modrou složku před případným odjezdem na DS-04.",
+  "current_activity": "Sedí v křesle v kanceláři Wardové, předložila žádost Dr. Havel-R8 a odložila složku. Všimla si Rudolfovy fotografie a ptá se, zda jsou na ní oni dva.",
   "level": null,
   "xp": null,
   "species": "Human",
