@@ -128,3 +128,7 @@ Technology 17+6=23, výrazný úspěch. Pět pravděpodobných lidských tepeln�
 ## Den 19, setkání Daniela s Nadiou (event 000123)
 
 Rudolf uvedl, že vše vypadá v pořádku. Daniel se rádiem ozval Nadie, po kontrole vnějších podmínek otevřel rampu a vystoupil, Nadia ho objala a zeptala se na společníky. Kara čeká uvnitř u rampy, Rudolf i Δ-47 uvnitř. Jména a role jí dosud nesděleny; ostatní personál dosud nepotkán.
+
+## Den 19, Nadia oslovuje Karu před představením (event 000125)
+
+Insight 7+4=11, částečný úspěch. Nadie překvapení působilo spontánně, jeho emocionální význam nerozlišen. Nadia udělala krok směrem ke Kaře a zeptala se: „Karo? Ty jsi ještě na planetě?“ Znala tedy Kařino jméno bez představení; důvod otázky, dřívější vztah a okolnosti případného odletu dosud neověřeny. Poté pohlédla na Rudolfa, ale neoslovila ho, jeho poznání nejasné. Daniel se chystá odpovědět, Rudolf má příležitost ho zastavit; zatím tak neučinil.

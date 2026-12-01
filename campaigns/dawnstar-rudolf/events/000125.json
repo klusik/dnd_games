@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 124,
+  "revision": 125,
+  "day": 19,
+  "type": "nadia_recognizes_kara_insight_result",
+  "player_action": "Hod 7, pokouším se sledovat a případně jsem připraven Daniela zastavit.",
+  "dm_response": "Rudolf vyhodnotil čekající Insight: 7 na kostce +4 =11, částečný úspěch. Nadie překvapení působí spontánně, mírně pootevřela ústa, pustila Danielovo předloktí a udělala krok směrem ke Kaře. Rudolf nedokáže rozlišit příjemné překvapení od obav; jde o omezené pozorování, nikoli jistotu o motivaci. Nadia: „Karo? Ty jsi ještě na planetě?“ Kara překvapeně zamrkala. Nadia se pak podívala přímo na Rudolfa, neoslovila jej; z jejího výrazu Rudolf nedokázal určit, zda ho poznala. Nadia zná Kařino jméno bez představení a její otázka naznačuje, že očekávala možnost Kařina odletu, ale důvod, kontext a skutečný předchozí plán nejsou známy. Daniel se nadechl k odpovědi, ale dosud nepromluvil; Rudolf má prostor ho zastavit, pokud se tak rozhodne. Rudolf zatím Daniela nezastavil ani sám nepromluvil. Všichni tři lidé z výpravy a Nadia jsou u rampy, Δ-47 uvnitř lodi. Žádné nové představení Rudolfa, odhalení implantátu, předání dokumentů, změna zdraví, inventáře či konvergence. Časový posun pouze několik vteřin.",
+  "rolls": [
+    {
+      "actor": "rudolf",
+      "skill": "Insight",
+      "dice": "1d20",
+      "roll": 7,
+      "modifier": 4,
+      "total": 11,
+      "outcome": "partial_success",
+      "result": "Spontánně působící překvapení Nadie, nerozlišený emocionální význam; po jejím přímém oslovení je zřejmé, že zná Kařino jméno. Zda poznala Rudolfa, nelze z reakce určit."
+    }
+  ],
+  "changes": [
+    "Vyhodnocen čekající Insight 7+4=11, částečný úspěch; pending uzavřen.",
+    "Nadia oslovila Karu jménem před představením a zeptala se, zda je ještě na planetě. Rudolf zaznamenal spontánně působící překvapení, ale nerozlišil emoci ani to, zda ho také poznala. Důvod jejího očekávání dosud neznámý.",
+    "Daniel se chystá odpovědět, ještě nepromluvil. Rudolf připraven případně jej zastavit, dosud to neudělal.",
+    "Bez přesunu, změny zdraví, inventáře, implantátu, paměti nebo konvergence."
+  ],
+  "sources": [
+    "events/000123.json",
+    "events/000124.json",
+    "characters/rudolf.json",
+    "rules.md",
+    "Nový fikční průběh aktuálního tahu a skutečný hráčův hod"
+  ],
+  "correction_of": null
+}

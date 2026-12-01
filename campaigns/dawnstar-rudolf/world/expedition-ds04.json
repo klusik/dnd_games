@@ -31,9 +31,9 @@
   "positions": {
     "rudolf": "Venku na přistávací ploše u rampy Jumperu",
     "kara": "Venku vedle Rudolfa u rampy",
-    "mercer": "Venku u Nadie, chystá se promluvit",
+    "mercer": "Venku vedle Nadie, nadechl se k odpovědi, zatím nemluví",
     "drone": "Uvnitř Jumperu",
-    "woman": "Venku vedle Daniela, pozoruje Rudolfa a Karu"
+    "woman": "Venku u rampy, přistoupila blíže ke Kaře, pohlédla na Rudolfa"
   },
   "inventory_ref": "inventories/expedition-ds03.json",
   "ramp_opened": true,
@@ -78,7 +78,7 @@
   "first_contact": {
     "event": "000123",
     "person_identified_by_mercer": "Nadia Chen",
-    "conversation": "Daniel informoval Nadiu, že jsou v pořádku; přivítali se objetím. Nadia: „Proboha, Danieli, já už myslela, že tě neuvidím.“ Poté se zeptala: „A koho jsi nám to přivezl?“",
+    "conversation": "Daniel informoval Nadiu, že jsou v pořádku; přivítali se objetím. Nadia: „Proboha, Danieli, já už myslela, že tě neuvidím.“ Poté se zeptala: „A koho jsi nám to přivezl?“ Nadia před představením oslovila Karu: „Karo? Ty jsi ještě na planetě?“ Daniel se nadechl k odpovědi, dosud nepromluvil.",
     "rudolf_introduced": false,
     "kara_introduced": false,
     "other_personnel_met": false,
@@ -91,8 +91,32 @@
         "Pohled z Kary na Rudolfa a zpět na Karu",
         "Několik vteřin se odmlčela"
       ],
-      "interpretation": null,
-      "pending_insight": true
-    }
+      "interpretation": "Spontánně působící překvapení Nadie, nerozlišený emocionální význam; po jejím přímém oslovení je zřejmé, že zná Kařino jméno. Zda poznala Rudolfa, nelze z reakce určit.",
+      "pending_insight": false,
+      "insight_roll": {
+        "actor": "rudolf",
+        "skill": "Insight",
+        "dice": "1d20",
+        "roll": 7,
+        "modifier": 4,
+        "total": 11,
+        "outcome": "partial_success",
+        "result": "Spontánně působící překvapení Nadie, nerozlišený emocionální význam; po jejím přímém oslovení je zřejmé, že zná Kařino jméno. Zda poznala Rudolfa, nelze z reakce určit."
+      },
+      "additional_observations": [
+        "Mírně pootevřela ústa",
+        "Pustila Danielovo předloktí",
+        "Udělala krok směrem ke Kaře",
+        "Pohlédla přímo na Rudolfa, neoslovila jej"
+      ],
+      "nadia_spoke": "Karo? Ty jsi ještě na planetě?",
+      "kara_name_recognized": true,
+      "rudolf_recognized": null,
+      "event_result": "000125"
+    },
+    "kara_recognized_by_name": true,
+    "rudolf_recognized": null,
+    "mercer_about_to_speak": true,
+    "mercer_interrupted": false
   }
 }
