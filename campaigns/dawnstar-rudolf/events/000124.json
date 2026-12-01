@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 123,
+  "revision": 124,
+  "day": 19,
+  "type": "ds04_first_visual_contact_insight_pending",
+  "player_action": "Vystoupíme spolu s Karou a detailně sleduju, jestli třeba podle mimiky nepoznám překvapení, nebo že nás poznávají, než promluvím",
+  "dm_response": "Rudolf a Kara sešli po rampě na přistávací plochu DS-04. Nadia stála těsně vedle Daniela s rukou na jeho předloktí. Jakmile je spatřila, přestala se usmívat, přejela pohledem z Kary na Rudolfa a zpět na Karu, na několik vteřin se odmlčela. Daniel se chystá promluvit. Rudolf zatím nemluví a pozoruje její mimiku a řeč těla. Čeká na Insight 1d20+4. Pozorovaná změna výrazu je zatím jen vnější reakce, její význam dosud nevyhodnocen. Δ-47 zůstává uvnitř lodi, rampa otevřená, ostatní osoby DS-04 dosud nepotkány. Bez změny zdraví, inventáře, paměti, implantátu nebo konvergence; bez významného uplynutí času.",
+  "rolls": [],
+  "changes": [
+    "Rudolf a Kara vystoupili na označenou přistávací plochu k Danielovi a Nadie; Δ-47 zůstává uvnitř Jumperu.",
+    "Nadia přestala s úsměvem, pohlédla z Kary na Rudolfa a zpět na Karu a krátce se odmlčela. Význam dosud nevyhodnocen.",
+    "Rudolf čeká s promluvením a zkoumá její reakci. Pending Insight 1d20+4. Bez odhalení DC a bez hodu za hráče."
+  ],
+  "sources": [
+    "events/000123.json",
+    "characters/rudolf.json",
+    "rules.md",
+    "Nový fikční průběh aktuálního tahu"
+  ],
+  "correction_of": null
+}

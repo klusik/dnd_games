@@ -3,7 +3,7 @@
   "campaign_id": "dawnstar-rudolf",
   "id": "expedition-ds04",
   "kind": "expedition",
-  "status": "landed_mercer_outside_ramp_open",
+  "status": "human_party_disembarked_at_ramp",
   "origin": "DS-03",
   "arrival": {
     "event": "000121",
@@ -29,11 +29,11 @@
     "other_personnel_verified": false
   },
   "positions": {
-    "rudolf": "Uvnitř Jumperu u řízení",
-    "kara": "Uvnitř Jumperu u výstupní rampy",
-    "mercer": "Venku u rampy s Nadiou",
+    "rudolf": "Venku na přistávací ploše u rampy Jumperu",
+    "kara": "Venku vedle Rudolfa u rampy",
+    "mercer": "Venku u Nadie, chystá se promluvit",
     "drone": "Uvnitř Jumperu",
-    "woman": "Venku u rampy s Danielem"
+    "woman": "Venku vedle Daniela, pozoruje Rudolfa a Karu"
   },
   "inventory_ref": "inventories/expedition-ds03.json",
   "ramp_opened": true,
@@ -71,7 +71,9 @@
     "message": "Danieli, jste v pořádku? Potřebujete pomoct s lodí?"
   },
   "disembarked_members": [
-    "Daniel Mercer"
+    "Daniel Mercer",
+    "Rudolf",
+    "Kara"
   ],
   "first_contact": {
     "event": "000123",
@@ -81,6 +83,16 @@
     "kara_introduced": false,
     "other_personnel_met": false,
     "external_conditions_checked_by": "Daniel Mercer",
-    "external_conditions_measurements": null
+    "external_conditions_measurements": null,
+    "visual_reaction": {
+      "event": "000124",
+      "observations": [
+        "Přestala se usmívat",
+        "Pohled z Kary na Rudolfa a zpět na Karu",
+        "Několik vteřin se odmlčela"
+      ],
+      "interpretation": null,
+      "pending_insight": true
+    }
   }
 }
