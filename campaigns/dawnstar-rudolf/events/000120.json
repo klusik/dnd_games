@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 119,
+  "revision": 120,
+  "day": 19,
+  "type": "ds04_voice_contact_and_change_of_pacing",
+  "player_action": "„Přiznám se, že se začínám ztrácet, přijde mi, že řešíme dokla pořád to samé.“",
+  "dm_response": "Rudolf vyjádřil pocit, že dosavadní pátrání opakuje stejné informace. Kara přikývla a zavřela složku: „Mně taky. Pořád nacházíme další potvrzení toho, co už víme, ale vlastně nám nikdo nevysvětlil, co je ta brána, proč je tak důležitá a proč jsme oba skončili po havárii na téhle planetě. Myslím, že už potřebujeme mluvit s živými lidmi.“ Po několika minutách se Daniel vrátil do kanceláře a oznámil: „Dovolal jsem se Nadie! Jsou na čtyřce, všech pět je naživu. Mluvil jsem s ní skoro dvě minuty. Řekl jsem jí, že se mi s pomocí dalších lidí podařilo obnovit provoz stanice.“ Daniel položil přepravní dokumentaci před skupinu: „Helena je tam taky. Vzdušnou čarou je to přibližně 140 kilometrů. Nadia potvrdila, že souřadnice v dokumentaci stále platí. Můžeme tam přistát.“ Danielovo hlášení potvrzuje, že dle jeho svědectví proběhl obousměrný hlasový hovor s osobou, kterou identifikoval jako Nadiu Chenovou; poloha, stav všech pěti osob, souřadnice a použitelnost přistávací plochy jsou zatím jeho zprostředkovaná tvrzení, nezávislé ověření neprovedeno. Přesné navigační údaje Rudolfovi zatím nebyly vypsány ani přeneseny do navigace; přepravní dokumentace je zpět v kanceláři před skupinou. Kara vstala z křesla: „Tak co říkáš? Necháme papíry papírama a pojedeme se jich zeptat osobně?“ Žádný přesun skupiny, zahájení letu, sbalení Danielových věcí ani dokončení přípravy DS-03 na bezobslužný provoz. Daniel nový obsah složky ani lístku neviděl, Rudolf Kaře lístek dosud nepředal. Přibližně pět minut, bez hodu, změn zdraví, inventáře, implantátu, paměti nebo konvergence.",
+  "rolls": [],
+  "changes": [
+    "Kara souhlasila s Rudolfovým pocitem opakování, zavřela složku a navrhla přejít od archivů k osobnímu rozhovoru s lidmi.",
+    "Daniel dokončil dříve oznámený pokus o spojení a vrátil se z D-02. Podle svého sdělení téměř dvě minuty mluvil s Nadiou, která potvrdila přítomnost všech pěti pracovníků na DS-04 a platnost souřadnic v přepravní dokumentaci. Daniel sdělil pouze pomoc dalších lidí při obnově stanice, jejich jména či implantát nebyly podle hlášení sděleny. Skupina hovor neslyšela.",
+    "Daniel oznámil přibližnou vzdušnou vzdálenost 140 km a možnost přistání; konkrétní místo a bezpečnost přistání dosud neověřeny. Přepravní dokumentace položena před skupinu v kanceláři. Přesné souřadnice zatím nepředloženy.",
+    "Kara se zvedla a navrhla osobní návštěvu DS-04. Příprava stanice na bezobslužný provoz a balení Danielových zásob nepotvrzeny. Odjezd ani let dosud nezahájeny.",
+    "Bez hodu a změn mechanického stavu, přibližně pět minut.",
+    "DM uznal, že předchozí vyprávění opakovalo stejné informace v dokumentech a terminálech. Další průběh má více využívat přímé události, postavy a skutečný posun děje; rutinní technické úkony řešit souhrnně, pokud nenastane zajímavý problém. Jde o zpřesnění tempa v souladu s dm-style.md, nikoli nové herní pravidlo nebo odhalení budoucích událostí."
+  ],
+  "sources": [
+    "events/000087.json",
+    "events/000096.json",
+    "events/000106.json",
+    "events/000115.json",
+    "events/000117.json",
+    "events/000118.json",
+    "events/000119.json",
+    "dm-style.md",
+    "Nový fikční průběh tohoto tahu a Danielovo hlášení"
+  ],
+  "correction_of": null
+}

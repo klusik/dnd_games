@@ -1949,6 +1949,23 @@
       "certainty": "Mercerova nabídka a popis; stav zařízení, počet volných lůžek a množství zásob dosud osobně neověřeny.",
       "arrival_event": "000098",
       "rest_event": "000099"
+    },
+    "ds04_contact_report": {
+      "event": "000120",
+      "reported_by": "Daniel Mercer",
+      "mode": "Obousměrný hlasový hovor",
+      "remote_person_reported": "Nadia Chen",
+      "remote_location_reported": "DS-04",
+      "duration_minutes_approx": 2,
+      "all_five_alive_reported": true,
+      "ward_present_reported": true,
+      "coordinates_valid_reported": true,
+      "straight_line_distance_km_approx": 140,
+      "landing_possible_reported": true,
+      "landing_site_verified": false,
+      "other_party_members_heard_call": false,
+      "disclosure_reported": "Pomoc dalších lidí při obnově provozu DS-03",
+      "certainty": "Danielovo svědectví; nezávislý záznam hovoru a skutečný stav DS-04 neověřeny."
     }
   },
   "engineering_approach": {
@@ -2523,11 +2540,11 @@
       }
     },
     "positions": {
-      "event": "000119",
+      "event": "000120",
       "rudolf": "Gliese 5206 c, DS-03, D-05 PERSONNEL FACILITIES, uvnitř kanceláře Dr. Heleny Wardové",
-      "kara": "Kancelář Wardové, v křesle",
+      "kara": "Kancelář Wardové, u křesla",
       "drone": "Kancelář Wardové, se skupinou",
-      "mercer": "Na cestě z kanceláře Wardové do D-02"
+      "mercer": "Kancelář Wardové, u přepravní dokumentace"
     },
     "certainty": "Vstup a popsané prostory přímo pozorovány, nikoli podrobná prohlídka. Funkčnost zámku pokoje, sprchy, vody a stav zásob dosud neověřeny.",
     "joint_archive_review": {
@@ -2725,7 +2742,7 @@
         "folder": {
           "label": "R-CLASS / SUSPENSION REVIEW",
           "color": "modrá",
-          "opened": true,
+          "opened": false,
           "contents": {
             "partial_read": true,
             "section": "Stanovisko vedoucí stanice, poslední odstavec",
@@ -2755,7 +2772,8 @@
             },
             "other_unread_material_verified": false
           },
-          "opened_by": "Kara"
+          "opened_by": "Kara",
+          "closed_event": "000120"
         },
         "photo": {
           "framed": true,
@@ -2841,14 +2859,16 @@
           "coordinates": null,
           "copy_created": false,
           "actual_route_verified": false,
-          "held_by": "Daniel Mercer"
+          "held_by": "Položena před skupinu v kanceláři",
+          "distance_straight_km_approx_reported": 140,
+          "coordinates_valid_reported_by_mercer": true
         }
       },
       "mercer_statement": "Zkoušel jsem se tam několikrát dovolat, ale nikdy mi nikdo neodpověděl.",
       "positions": {
         "rudolf": "U pracovního stolu s fotografií a nalezeným lístkem, viděl stanovisko",
-        "kara": "V křesle v kanceláři, odložila složku a ptá se na fotografii",
-        "mercer": "Odešel z kanceláře s přepravní dokumentací směrem k D-02, příchod dosud neověřen",
+        "kara": "Stojí u křesla, složka zavřena",
+        "mercer": "Zpět v kanceláři u přepravní dokumentace",
         "drone": "V kanceláři po optické kontrole"
       },
       "elapsed_minutes_approx": 3,
@@ -2885,7 +2905,8 @@
           "wants_full_folder_review": true,
           "question": "Kdo požadoval Rudolfovo opětovné operační nasazení?",
           "requested_to_see_note": true,
-          "note_contents_known": false
+          "note_contents_known": false,
+          "current_proposal": "Osobní návštěva DS-04 a rozhovor namísto dalšího opakovaného čtení archivů."
         },
         "mercer": {
           "proposes_retry_ds04_communications": true,
@@ -2899,10 +2920,29 @@
           "left_office": true,
           "destination": "D-02 COMMUNICATIONS CONTROL",
           "arrival_verified": false,
-          "plans_personal_items_supplies_tools": true
+          "plans_personal_items_supplies_tools": true,
+          "returned_to_office": true,
+          "returned_event": "000120",
+          "latest_contact_report": {
+            "event": "000120",
+            "reported_by": "Daniel Mercer",
+            "mode": "Obousměrný hlasový hovor",
+            "remote_person_reported": "Nadia Chen",
+            "remote_location_reported": "DS-04",
+            "duration_minutes_approx": 2,
+            "all_five_alive_reported": true,
+            "ward_present_reported": true,
+            "coordinates_valid_reported": true,
+            "straight_line_distance_km_approx": 140,
+            "landing_possible_reported": true,
+            "landing_site_verified": false,
+            "other_party_members_heard_call": false,
+            "disclosure_reported": "Pomoc dalších lidí při obnově provozu DS-03",
+            "certainty": "Danielovo svědectví; nezávislý záznam hovoru a skutečný stav DS-04 neověřeny."
+          }
         },
         "departure_approved": false,
-        "communication_attempted": false,
+        "communication_attempted": true,
         "unattended_operation_preparation_started": false
       }
     }
