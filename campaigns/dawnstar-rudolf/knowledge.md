@@ -124,3 +124,7 @@ Po přípravě DS-03 na bezobslužný provoz výprava včetně Daniela vzala dů
 ## Den 19, pasivní kontrola DS-04 (event 000122)
 
 Technology 17+6=23, výrazný úspěch. Pět pravděpodobných lidských tepelných signatur, z toho jedna venku a čtyři uvnitř v dostupném výhledu. Aktivní vegetace v obou sklenících a stabilní stacionární energetické zdroje. Bez detekovaných zaměřovacích radarů, pohybu vozidel, EM anomálií či dalších lodí. Omezené senzory a stíněné prostory vylučují úplné ověření bezpečnosti. Rampa zůstala zavřená, Nadia se rádiem zeptala na stav lodi a posádky.
+
+## Den 19, setkání Daniela s Nadiou (event 000123)
+
+Rudolf uvedl, že vše vypadá v pořádku. Daniel se rádiem ozval Nadie, po kontrole vnějších podmínek otevřel rampu a vystoupil, Nadia ho objala a zeptala se na společníky. Kara čeká uvnitř u rampy, Rudolf i Δ-47 uvnitř. Jména a role jí dosud nesděleny; ostatní personál dosud nepotkán.

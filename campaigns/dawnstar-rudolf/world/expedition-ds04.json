@@ -3,7 +3,7 @@
   "campaign_id": "dawnstar-rudolf",
   "id": "expedition-ds04",
   "kind": "expedition",
-  "status": "landed_party_inside_ship",
+  "status": "landed_mercer_outside_ramp_open",
   "origin": "DS-03",
   "arrival": {
     "event": "000121",
@@ -29,14 +29,14 @@
     "other_personnel_verified": false
   },
   "positions": {
-    "rudolf": "V Jumperu, u řízení",
-    "kara": "Uvnitř Jumperu, sedí vedle Rudolfa",
-    "mercer": "Uvnitř Jumperu, čeká na Rudolfovo rozhodnutí",
+    "rudolf": "Uvnitř Jumperu u řízení",
+    "kara": "Uvnitř Jumperu u výstupní rampy",
+    "mercer": "Venku u rampy s Nadiou",
     "drone": "Uvnitř Jumperu",
-    "woman": "Venku před lodí"
+    "woman": "Venku u rampy s Danielem"
   },
   "inventory_ref": "inventories/expedition-ds03.json",
-  "ramp_opened": false,
+  "ramp_opened": true,
   "party_disembarked": false,
   "interior_explored": false,
   "passive_scan": {
@@ -69,5 +69,18 @@
     "event": "000122",
     "speaker": "Nadia (identifikace Danielem)",
     "message": "Danieli, jste v pořádku? Potřebujete pomoct s lodí?"
+  },
+  "disembarked_members": [
+    "Daniel Mercer"
+  ],
+  "first_contact": {
+    "event": "000123",
+    "person_identified_by_mercer": "Nadia Chen",
+    "conversation": "Daniel informoval Nadiu, že jsou v pořádku; přivítali se objetím. Nadia: „Proboha, Danieli, já už myslela, že tě neuvidím.“ Poté se zeptala: „A koho jsi nám to přivezl?“",
+    "rudolf_introduced": false,
+    "kara_introduced": false,
+    "other_personnel_met": false,
+    "external_conditions_checked_by": "Daniel Mercer",
+    "external_conditions_measurements": null
   }
 }

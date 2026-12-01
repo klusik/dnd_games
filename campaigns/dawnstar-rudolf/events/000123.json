@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 122,
+  "revision": 123,
+  "day": 19,
+  "type": "mercer_nadia_reunion_at_ramp",
+  "player_action": "„Vše vypadá OK,“ uklidním Daniela.",
+  "dm_response": "Rudolf uklidnil Daniela, že vše vypadá v pořádku. Daniel přikývl a vzal komunikátor: „Nadio, všechno v pořádku. Jen jsme kontrolovali okolí. Už jdu.“ Po kontrole vnějších podmínek Daniel otevřel výstupní rampu a samostatně vyšel ven. Nadia mu vykročila naproti a pevně ho objala: „Proboha, Danieli, já už myslela, že tě neuvidím.“ Chvíli spolu stojí u rampy, Nadia se podívala směrem do lodi: „A koho jsi nám to přivezl?“ Kara se postavila k výstupu uvnitř lodi a čeká na Rudolfa. Rudolf zůstal uvnitř, Δ-47 také; jeho výstup nebyl nařízen. Danielovo otevření rampy a výstup jsou vlastní NPC akcí v návaznosti na Rudolfovo ujištění, nikoli rozhodnutí či pohyb Rudolfa. Přesné vnější podmínky, stav skafandrů a fyzické parametry atmosféry nebyly vyčísleny. Bez dalšího sdílení totožnosti Rudolfa a Kary s Nadiou, žádný rozhovor s ostatními pracovníky. Přibližně jedna minuta, bez hodu, změny zdraví, inventáře, implantátu, paměti nebo konvergence.",
+  "rolls": [],
+  "changes": [
+    "Rudolf ujistil Daniela, že okolí vypadá v pořádku. Daniel odpověděl Nadie rádiem, zkontroloval vnější podmínky, otevřel rampu a samostatně vystoupil.",
+    "Daniel se setkal s ženou označenou jako Nadia, objali se; Nadia se zeptala, koho přivezl. Jména a role Rudolfa a Kary jí dosud nebyly sděleny.",
+    "Kara u výstupu uvnitř lodi, Rudolf a Δ-47 uvnitř; žádný výstup hráče ani drona.",
+    "Bez hodu a změny mechanického stavu."
+  ],
+  "sources": [
+    "events/000106.json",
+    "events/000120.json",
+    "events/000121.json",
+    "events/000122.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

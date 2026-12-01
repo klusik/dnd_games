@@ -5,7 +5,7 @@
   "kind": "character_sheet",
   "portrait_ref": "characters/portraits/kara.webp",
   "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz.",
-  "location": "Gliese 5206 c, DS-04, Jumper (DBE) na označené přistávací ploše, posádka uvnitř lodi",
+  "location": "Jumper na DS-04, uvnitř u výstupní rampy",
   "role": "Spojenkyně, analýza biologických vzorků",
   "relationship": "Vzájemná důvěra, společná historie; samostatná osobnost",
   "health": null,
@@ -82,7 +82,8 @@
     "Den 19, event 000119: Našla v modré složce žádost Dr. Havel-R8 o nové operační nasazení RDF-ΔK452 / Primary Trigger Host na DS-01 k reaktivaci SEED CORE, DENIED; důvod dle dokumentu absence alternativního kompatibilního subjektu s oprávněními. Spojila to s Rudolfovým dřívějším SEED_REBOOT, ale přesný kontext, autenticita a motivy neověřeny. Rudolf schválil Danielův doprovod; Daniel odešel směrem k D-02 s přepravní dokumentací. Všimla si fotografie a ptá se, zda jsou na ní s Rudolfem; lístek zatím nečetla.",
     "Den 19, event 000120: Souhlasila, že archivní pátrání opakuje stejné informace a neobjasnilo bránu ani okolnosti havárií. Daniel se vrátil a ohlásil hlasový hovor s Nadiou na DS-04, všech pět pracovníků včetně Wardové podle něj žije, souřadnice dokumentace platí, vzdálenost cca 140 km vzdušnou čarou. Hovor sama neslyšela. Navrhla osobní návštěvu DS-04; Rudolf zatím neschválil odjezd. Lístek jí dosud nepředal.",
     "Den 19, event 000121: Skupina včetně Daniela a Δ-47 odletěla po předletové kontrole na DS-04. Po cca 12 minutách přistála podle hlasové instrukce. Daniel označil ženu před lodí jako Nadiu. Kara vzala modrou složku a důležité podklady; Rudolfův lístek stále nečetla.",
-    "Den 19, event 000122: Rudolf zastavil výstup a provedl pasivní kontrolu. Kara sedí vedle něj a slyšela dotaz Nadie, zda jsou v pořádku. Výsledky Rudolf zatím výslovně nekomentoval."
+    "Den 19, event 000122: Rudolf zastavil výstup a provedl pasivní kontrolu. Kara sedí vedle něj a slyšela dotaz Nadie, zda jsou v pořádku. Výsledky Rudolf zatím výslovně nekomentoval.",
+    "Den 19, event 000123: Rudolf uvedl, že vše vypadá v pořádku. Daniel vystoupil a objal se s Nadiou, která se ptá na přivezené společníky. Kara čeká u výstupu."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -97,7 +98,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Sedí vedle Rudolfa v Jumperu při pasivní kontrole okolí DS-04, čeká na jeho rozhodnutí.",
+  "current_activity": "Stojí uvnitř u výstupu a čeká na Rudolfa. Daniel s Nadiou venku.",
   "level": null,
   "xp": null,
   "species": "Human",
