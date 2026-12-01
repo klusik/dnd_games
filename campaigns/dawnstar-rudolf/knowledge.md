@@ -104,3 +104,7 @@ Investigation 13+4=17, úspěch. Rudolf poznal sebe a Karu na civilní skupinov�
 Přístupová oprávnění R-CLASS byla zachována na jeho vlastní žádost, aby mohl nezávisle zasáhnout v případě ohrožení bezpečnosti projektu.
 
 Požadavek na jeho opětovné operační nasazení bez nového výslovného souhlasu subjektu zamítám.“ Ostatní části složky nepředloženy. Jde o archivní tvrzení a Kařinu interpretaci, nikoli nezávisle potvrzené okolnosti či motivaci, totožnost osoby žádající nové nasazení neznámá. Daniel našel přílohu přepravní dokumentace s plánovanou trasou vozidla na DS-04 a navigačními body; přesné údaje a kopie dosud nezískány, skutečný příjezd neověřen. Dron při omezeném optickém průzkumu pod nábytkem bez významného nálezu. Všichni zůstávají v kanceláři, bez změny implantátu či konvergence.
+
+## Den 19, návrh výpravy na DS-04 (event 000118)
+
+Kara souhlasí s případným průzkumem DS-04, nejprve chce dočíst složku Wardové a zjistit, kdo žádal opětovné nasazení Rudolfa. Rudolf naznačil shodu iniciál K. V. s jejím jménem; Kara požádala o lístek, obsah jí zatím nesdělen a autorství neověřeno. Daniel navrhl nový pokus o spojení s DS-04 po obnově synchronizace a požádal o účast kvůli Nadie; před odjezdem chce připravit DS-03 na bezobslužný provoz. Jde o návrhy, nikoli provedené akce. Odjezd ani Danielova účast zatím neschváleny.

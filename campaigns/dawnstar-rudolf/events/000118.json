@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 117,
+  "revision": 118,
+  "day": 19,
+  "type": "ds04_discussion_and_mercer_request",
+  "player_action": "„Tak K.V. není moc skryté vodítko, kdo by to mohl být, co myslíš KARO VELIN, že?“, řeknu trošku sarkasticky.\n\n„Ale pořád nevíme pořádně, o co jde. Myslíš, že bychom se měli vydat do té další stanice tedy?“",
+  "dm_response": "Rudolf sarkasticky spojil iniciály K. V. s Karou Velin a zeptal se na její názor na cestu na DS-04. Kara se pobaveně pousmála: „Výborná dedukce, Rudolfe. Ještě že tě máme.“ Natáhla ruku směrem k lístku: „Ukaž, co jsi našel.“ Rudolf jí zatím lístek nepředal ani nesdělil jeho obsah, pouze naznačil možné autorství iniciál. Kara: „Na DS-04 bych určitě jela. Pokud tam Helena opravdu je, konečně bychom mohli mluvit s někým, kdo ví, co jsme tu dělali. Ale ještě bych dočetla tuhle složku. Zajímá mě, kdo požadoval tvoje opětovné nasazení.“ Daniel od přepravní dokumentace: „Teď, když jsme obnovili synchronizaci, bych se ještě jednou pokusil se čtyřkou spojit. A jestli se tam rozhodnete vyrazit, mohl bych jet s vámi? Rád bych věděl, co se stalo s Nadiou.“ Doplnil: „Jen bych před odjezdem musel připravit stanici na bezobslužný provoz.“ Jde o návrhy a vlastní záměry NPC, nikoli rozhodnutí hráče či provedené operace. Spojení s DS-04 nebylo znovu testováno, stanice zatím nepřipravována, Danielův doprovod neschválen, odjezd neschválen. Modrá složka mimo dříve přečtené stanovisko dosud nepředložena. Přibližně jedna minuta rozhovoru, bez hodu, přesunu, změn zdraví, inventáře, konfigurace, implantátu, paměti nebo konvergence.",
+  "rolls": [],
+  "changes": [
+    "Rudolf upozornil Karu na shodu iniciál K. V. s jejím jménem; Kara vtipně reagovala a požádala o prohlédnutí lístku. Obsah a fyzický lístek jí zatím nepředány, autorství neověřeno.",
+    "Kara podporuje cestu na DS-04, předtím chce dočíst modrou složku a zjistit, kdo žádal nové operační nasazení Rudolfa.",
+    "Daniel navrhl nový pokus o spojení s DS-04 po obnově synchronizace a požádal o možnost jet s Rudolfem a Karou kvůli osudu Nadii. Uvedl podmínku přípravy DS-03 na bezobslužný provoz. Žádná operace, přenos ani příprava zahájena, účast a odjezd neschváleny.",
+    "Krátký rozhovor, bez hodu a změn mechanického stavu."
+  ],
+  "sources": [
+    "events/000106.json",
+    "events/000107.json",
+    "events/000115.json",
+    "events/000117.json",
+    "characters/kara.json",
+    "world/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}

@@ -2764,7 +2764,11 @@
             "author_verified": false,
             "date": null,
             "shared_with_companions": false,
-            "removed_from_room": false
+            "removed_from_room": false,
+            "initials_discussed_with": [
+              "Kara"
+            ],
+            "kara_requested_to_see": true
           },
           "certainty": "Vizuální rozpoznání a nalezený lístek; autorství iniciál a okolnosti fotografie neověřeny."
         },
@@ -2853,6 +2857,26 @@
         },
         "exhaustive_search_confirmed": false,
         "elapsed_minutes_approx": 8
+      },
+      "next_steps_discussion": {
+        "event": "000118",
+        "kara": {
+          "supports_ds04_visit": true,
+          "wants_full_folder_review": true,
+          "question": "Kdo požadoval Rudolfovo opětovné operační nasazení?",
+          "requested_to_see_note": true,
+          "note_contents_known": false
+        },
+        "mercer": {
+          "proposes_retry_ds04_communications": true,
+          "requests_to_join_if_departure": true,
+          "motivation": "Zjistit, co se stalo s Nadiou.",
+          "condition": "Před odjezdem připravit DS-03 na bezobslužný provoz.",
+          "participation_approved": false
+        },
+        "departure_approved": false,
+        "communication_attempted": false,
+        "unattended_operation_preparation_started": false
       }
     }
   },
