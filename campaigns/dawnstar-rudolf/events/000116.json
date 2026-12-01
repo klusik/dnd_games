@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 115,
+  "revision": 116,
+  "day": 19,
+  "type": "ward_office_investigation_pending",
+  "player_action": "Pořádně se rozhlédnu, jeslti si ještě nevšimnu nějakých detialů, skrytých poznámek a podobně.",
+  "dm_response": "Rudolf zahájil důkladnou prohlídku kanceláře Wardové se zaměřením na pracovní stůl, nástěnku, prostor kolem knihovny a možná místa se založenými či skrytými poznámkami. Kara a Daniel mezitím procházejí dokumenty na nástěnce. Čeká na hráčův hod Investigation 1d20+4. Jde o fyzickou prohlídku, bez použití technologických traitů či asistence dronu. Dosud žádný výsledek prohlídky, žádná potvrzená manipulace s modrou složkou či fotografií, žádné nové nálezy, spotřeba, změna zdraví ani posun času do dokončení hodu.",
+  "rolls": [],
+  "changes": [
+    "Zahájena důkladná fyzická prohlídka kanceláře na žádost hráče; Kara a Daniel procházejí nástěnku.",
+    "Uložen čekající Investigation 1d20+4, dosud bez výsledku. Žádné schopnosti spotřebovány, žádné skryté prahy uloženy.",
+    "Bez nových nálezů, změny zdraví, zásob, konfigurace, implantátu, paměti nebo konvergence."
+  ],
+  "sources": [
+    "events/000115.json",
+    "characters/rudolf.json",
+    "rules.md",
+    "world/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu"
+  ],
+  "correction_of": null
+}
