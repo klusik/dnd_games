@@ -31,9 +31,9 @@
   "positions": {
     "rudolf": "Venku na přistávací ploše u rampy Jumperu",
     "kara": "Venku vedle Rudolfa u rampy",
-    "mercer": "Venku vedle Nadie, nadechl se k odpovědi, zatím nemluví",
+    "mercer": "Venku vedle Nadie u rampy",
     "drone": "Uvnitř Jumperu",
-    "woman": "Venku u rampy, přistoupila blíže ke Kaře, pohlédla na Rudolfa"
+    "woman": "Nadia u rampy s komunikátorem, zavolala Helenu"
   },
   "inventory_ref": "inventories/expedition-ds03.json",
   "ramp_opened": true,
@@ -78,7 +78,7 @@
   "first_contact": {
     "event": "000123",
     "person_identified_by_mercer": "Nadia Chen",
-    "conversation": "Daniel informoval Nadiu, že jsou v pořádku; přivítali se objetím. Nadia: „Proboha, Danieli, já už myslela, že tě neuvidím.“ Poté se zeptala: „A koho jsi nám to přivezl?“ Nadia před představením oslovila Karu: „Karo? Ty jsi ještě na planetě?“ Daniel se nadechl k odpovědi, dosud nepromluvil. Rudolf se představil, Nadia uvedla, že znala jeho jméno od Kary, ale osobně ho dříve nepotkala. Vzpomněla na Kařin plán vyzvednout někoho na DS-01 a odletět z planety. Kara si rozhovor nepamatuje, Nadia žádá vysvětlení.",
+    "conversation": "Daniel informoval Nadiu, že jsou v pořádku; přivítali se objetím. Nadia: „Proboha, Danieli, já už myslela, že tě neuvidím.“ Poté se zeptala: „A koho jsi nám to přivezl?“ Nadia před představením oslovila Karu: „Karo? Ty jsi ještě na planetě?“ Daniel se nadechl k odpovědi, dosud nepromluvil. Rudolf se představil, Nadia uvedla, že znala jeho jméno od Kary, ale osobně ho dříve nepotkala. Vzpomněla na Kařin plán vyzvednout někoho na DS-01 a odletět z planety. Kara si rozhovor nepamatuje, Nadia žádá vysvětlení. Rudolf sdělil Nadie vlastní amnézii. Nadia tvrdí, že se s Karou znali před DAWNSTAR a Rudolf byl důvodem jejího nástupu; měla za to, že plánovali návrat domů. Daniel uvedl, že oba ztroskotali. Nadia zavolala Helenu, která přijde osobně.",
     "rudolf_introduced": true,
     "kara_introduced": true,
     "other_personnel_met": false,
@@ -122,28 +122,39 @@
     "handshake_offered": true,
     "handshake_accepted": null,
     "latest_exchange": {
-      "event": "000126",
-      "wrong_name_test": {
-        "name_used": "David",
-        "target": "Daniel Mercer",
-        "player_winked_at_mercer": true,
-        "nadia_observed_response": "Povytáhla obočí a zeptala se Daniela, zda se přejmenoval.",
-        "mercer_response": "Pochopil mrknutí a označil to za Rudolfův humor.",
-        "conclusive_hidden_intent_inference": false
-      },
+      "event": "000127",
+      "rudolf_memory_disclosed": true,
+      "kara_memory_disclosed": true,
+      "crashes_disclosed_by_mercer": true,
+      "approx_survival_duration_reported": "Téměř tři týdny",
       "nadia_self_report": {
-        "knows_rudolf_from_kara_stories": true,
-        "prior_personal_meeting_with_rudolf_reported": false,
-        "prior_conversation_with_kara": "Kara říkala, že se vrací na DS-01 někoho vyzvednout a potom odletí z planety.",
-        "relative_time": "Před přesunem personálu na DS-04",
-        "person_to_pick_up": null,
-        "actual_departure_verified": false,
-        "certainty": "Přímé svědectví NPC, okolnosti a přesná chronologie nezávisle neověřeny."
+        "relationship_predates_project_reported": true,
+        "source_of_information": "Dřívější Kařino vyprávění",
+        "kara_accepted_job_because_of_rudolf_reported": true,
+        "planned_return_home": "Nadie tehdejší dojem",
+        "relationship_type": null,
+        "home_location": null,
+        "certainty": "Svědectví NPC a její interpretace, nezávisle neověřeno."
       },
-      "kara_response": "Nadio, já si ten rozhovor vůbec nepamatuju.",
-      "nadia_last_question": "Jak to myslíš, že nepamatuješ?",
       "implant_disclosed": false,
-      "full_amnesia_disclosed": false
+      "archive_disclosed": false
     }
+  },
+  "ward_contact": {
+    "event": "000127",
+    "channel": "hlasový komunikátor Nadie",
+    "remote_speaker_identified_by_nadia": "Helena Ward",
+    "remote_identity_independently_verified": false,
+    "disclosed": [
+      "Daniel se vrátil",
+      "Kara Velinová přítomna",
+      "Rudolf přítomen"
+    ],
+    "memory_disclosed": false,
+    "crashes_disclosed": false,
+    "implant_disclosed": false,
+    "response": "Dobře. Nikam je neposílej, přijdu za vámi osobně.",
+    "arrival_promised": true,
+    "physical_arrival_observed": false
   }
 }

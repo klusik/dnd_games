@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 126,
+  "revision": 127,
+  "day": 19,
+  "type": "nadia_memory_disclosure_and_ward_called",
+  "player_action": "„Nechci vás přerušovat v rozhovorech, ale já si taky nic nepamatuju... vlastně ani Karu ne...“",
+  "dm_response": "Rudolf Nadie sdělil, že si také nic nepamatuje, včetně Kary (v kontextu dosavadního pátrání jde o autobiografické vzpomínky před havárií, nikoli novou ztrátu vzpomínek na aktuální výpravu). Nadia se podívala na Rudolfa a Karu: „Ani Karu? Ale vy dva jste se přece znali už před projektem DAWNSTAR.“ Kara překvapeně zvedla obočí: „Před projektem? Tím jsi si jistá?“ Nadia: „Vždyť jsi mi říkala, že Rudolf je důvod, proč jsi tu práci vůbec přijala. Když jsme spolu mluvily o vašem odletu, měla jsem za to, že se prostě chcete vrátit domů.“ Jde o Nadie vzpomínku na Kařino dřívější sdělení a její tehdejší interpretaci plánovaného odletu, nikoli potvrzený typ vztahu, motivaci nebo místo domova. Kara si tyto události nevybavuje. Daniel řekl: „Nadio, oba ztroskotali. Poslední skoro tři týdny se snažili přežít a zjistit, kdo vlastně jsou.“ Nadia vytáhla komunikátor: „Heleno, můžeš prosím přijít na přistávací plochu? Daniel je zpátky. A je tu i Kara.“ Z reproduktoru ženský hlas: „Kara Velinová?“ Nadia: „Ano. A je tu s Rudolfem.“ Po krátké odmlce hlas: „Dobře. Nikam je neposílej, přijdu za vámi osobně.“ Předpokládaná Helena Wardová zatím fyzicky nepřišla, její identita přes rádio je založena na Nadie oslovení. Z hovoru ví o Danielově návratu a přítomnosti Kary a Rudolfa, nikoli výslovně o amnézii, haváriích nebo implantátu. Nadia nyní ví o obou haváriích a rozsáhlém výpadku autobiografických vzpomínek, nikoli o implantátu, jeho architektuře, konkrétních archivních zjištěních či konvergenci. Skupina stále na přistávací ploše, Δ-47 uvnitř lodi, žádné podání ruky Rudolfem potvrzeno. Krátký rozhovor, přibližně jedna minuta, bez hodu, přesunu nebo změny zdraví, inventáře, paměti, implantátu či konvergence.",
+  "rolls": [],
+  "changes": [
+    "Rudolf sdělil Nadie výpadek dřívějších vzpomínek včetně vzpomínek na Karu; nejde o nové poškození nebo ztrátu paměti během scény.",
+    "Nadia tvrdí na základě dřívějšího Kařina vyprávění, že se Rudolf s Karou znali již před DAWNSTAR a Rudolf byl důvodem, proč Kara přijala práci na projektu. Její tehdejší dojem byl, že spolu plánovali návrat domů. Typ vztahu, místo domova a přesná chronologie neověřeny.",
+    "Daniel Nadie sdělil, že oba ztroskotali a téměř tři týdny se snaží přežít a zjistit vlastní minulost. Rozsah implantátu ani archivní podklady neprozrazeny.",
+    "Nadia zavolala Helenu na přistávací plochu, oznámila návrat Daniela a přítomnost Kary a Rudolfa. Ženský hlas přislíbil osobní příchod; zatím není na místě. Skupina stále u rampy, dron uvnitř.",
+    "Bez hodu a změny mechanického stavu."
+  ],
+  "sources": [
+    "events/000101.json",
+    "events/000106.json",
+    "events/000117.json",
+    "events/000120.json",
+    "events/000125.json",
+    "events/000126.json",
+    "Nový fikční průběh aktuálního tahu a svědectví NPC"
+  ],
+  "correction_of": null
+}

@@ -86,7 +86,8 @@
     "Den 19, event 000123: Rudolf uvedl, že vše vypadá v pořádku. Daniel vystoupil a objal se s Nadiou, která se ptá na přivezené společníky. Kara čeká u výstupu.",
     "Den 19, event 000124: Vystoupila s Rudolfem a stojí u rampy před Danielem a Nadiou. Představení zatím neproběhlo.",
     "Den 19, event 000125: Nadia ji před představením oslovila „Karo? Ty jsi ještě na planetě?“ a poté se podívala na Rudolfa. Kara překvapeně zamrkala. Důvod Nadiiny otázky a její znalost Rudolfa neobjasněny. Daniel dosud neodpověděl.",
-    "Den 19, event 000126: Nadia uvedla, že o Rudolfovi několikrát slyšela od Kary, osobně se s ním nesetkala. Před přesunem personálu na DS-04 jí Kara údajně sdělila plán návratu na DS-01 někoho vyzvednout a odletět z planety. Kara tento rozhovor vědomě nevybavuje. Nadia se ptá, zda šlo o Rudolfa, a na význam výpadku vzpomínky. Implantát ani úplný rozsah amnézie jí zatím nesděleny."
+    "Den 19, event 000126: Nadia uvedla, že o Rudolfovi několikrát slyšela od Kary, osobně se s ním nesetkala. Před přesunem personálu na DS-04 jí Kara údajně sdělila plán návratu na DS-01 někoho vyzvednout a odletět z planety. Kara tento rozhovor vědomě nevybavuje. Nadia se ptá, zda šlo o Rudolfa, a na význam výpadku vzpomínky. Implantát ani úplný rozsah amnézie jí zatím nesděleny.",
+    "Den 19, event 000127: Rudolf přiznal Nadie rozsáhlou amnézii. Nadia tvrdí, že se Kara s Rudolfem znala před DAWNSTAR, Rudolf byl podle Kařiných dřívějších slov důvodem jejího přijetí práce a Nadia měla za to, že oba chtěli odletět domů. Kara se překvapeně zeptala, zda si je jistá; typ vztahu a místo domova neověřeny. Daniel sdělil obě havárie a téměř tři týdny přežívání. Nadia přivolala Helenu, která přislíbila osobní příchod; implantát ani archivní zjištění Nadie nesděleny."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -101,7 +102,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Stojí vedle Rudolfa u rampy, Nadie přiznala, že si jejich dřívější rozhovor nepamatuje. Nadia se ptá na vysvětlení.",
+  "current_activity": "Stojí vedle Rudolfa u rampy. Překvapilo ji Nadie sdělení, že se s Rudolfem údajně znala před DAWNSTAR. Čeká na osobní příchod Heleny.",
   "level": null,
   "xp": null,
   "species": "Human",

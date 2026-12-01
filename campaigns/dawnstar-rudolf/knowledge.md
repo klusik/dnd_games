@@ -136,3 +136,7 @@ Insight 7+4=11, částečný úspěch. Nadie překvapení působilo spontánně,
 ## Den 19, svědectví Nadie o plánovaném odletu (event 000126)
 
 Po představení Nadia uvedla, že o Rudolfovi již slyšela od Kary, ale osobně ho dle své výpovědi nikdy nepotkala. Při posledním rozhovoru před přesunem personálu na DS-04 jí Kara údajně řekla, že se vrací na DS-01 někoho vyzvednout a potom odletí z planety. Nadia se zeptala, zda šlo o Rudolfa; Kara si rozhovor nepamatuje. Svědectví dosud nezávisle neověřeno, identita pasažéra, přesný čas a provedení plánu neznámy. Nadia žádá vysvětlení Kařina výpadku vzpomínky. Žádné sdělení implantátu či úplného archivu. Skupina stále na přistávací ploše.
+
+## Den 19, svědectví Nadie o době před projektem (event 000127)
+
+Po Rudolfově přiznání amnézie Nadia uvedla, že podle Kařina dřívějšího vyprávění se znali před projektem DAWNSTAR a Rudolf byl důvodem, proč Kara práci přijala. Nadia měla za to, že plánují odletět domů. Jde o přímé svědectví Nadie o dřívějším rozhovoru a její interpretaci, nikoli potvrzení typu vztahu či místa domova. Daniel sdělil, že oba ztroskotali a téměř tři týdny přežívají. Nadia zavolala Helenu a oznámila jí návrat Daniela a přítomnost Kary a Rudolfa. Hlas přislíbil osobní příchod na plochu, fyzické setkání ještě nenastalo. Implantát, archivní záznamy ani konvergence nebyly Nadie či Heleně odhaleny. Skupina stále u rampy.
