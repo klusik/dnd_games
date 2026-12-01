@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 112,
+  "revision": 113,
+  "day": 19,
+  "type": "data_center_local_authorization_policy",
+  "player_action": "„Jo, pojďme,“ zavelím a jdeme :-)",
+  "dm_response": "Kara se zvedla od stolu, Rudolf, Kara, Daniel a Δ-47 se společně vrátili přes D-05 a pravý koridor k recepci. Daniel je zavedl k D-03 DATA CENTER, přiložil vlastní dlaň ke čtečce, dveře po krátkém pípnutí otevřeny. Vstoupili všichni. V místnosti znatelně chladněji než v obytném zázemí, podél stěn řady serverových skříní s běžícími ventilátory, uprostřed dvě pracovní stanice s velkými monitory. Daniel se u jedné přihlásil a po několika minutách hledání nalezl původní servisní žádanku včetně dokumentace a akceptačních testů. Přisunul židli a ukázal DS-03 / LOCAL AUTHORIZATION POLICY: R-CLASS, SUBJECT-BOUND, Live biometrics, Delegation Prohibited, Personnel clearance dependency None, Offline authorization Enabled, Local audit logging Mandatory. Odůvodnění požadavku: „Zachovat přístup subjektu k definovaným kritickým operacím i v případě ztráty nebo odvolání jeho běžných personálních oprávnění.“ Daniel vysvětlil, že podle tohoto dokumentu není R-CLASS nouzovým zaměstnaneckým účtem, ale oprávněním navázaným přímo na subjekt; přetrvá i při zrušení služebního účtu pro operace definované jeho profilem. Kara spojila požadavek s předchozí žádankou, kterou dle výkazu zadal Rudolf a schválila ona. Daniel v seznamu příloh našel odkaz na individuální autorizační profil Rudolfa a zeptal se: „Tenhle dokument už není součástí servisní evidence. Chcete se na něj podívat?“ Profil neotevřen; jeho obsah a přístupnost neověřeny. Obsah akceptačních testů zatím nepřečten. Dokument dokládá deklarované lokální pravidlo DS-03, nikoli nezávisle ověřené globální oprávnění, jeho skutečné historické odvolání nebo důvod konkrétního požadavku mimo jeho znění. Všichni u pracovní stanice v D-03. Dveře při průchodu otevřeny, následná poloha neověřena. Přibližně pět minut přesunu a rutinního hledání, bez hodu, změn zdraví, inventáře, konvergence, implantátu či konfigurace. Danielovi nebyly sděleny nové informace o implantátu ani předány archivní soubory.",
+  "rolls": [],
+  "changes": [
+    "Rudolf schválil přesun do datového centra; celá skupina přes D-05, pravý koridor a recepci do D-03. Daniel vlastní biometrií otevřel D-03 a přihlásil se na pracovní stanici. První fyzická návštěva D-03.",
+    "Pozorovány řady provozovaných serverových skříní s ventilátory, dvě pracovní stanice, nižší teplota než v D-05 bez měření. Daniel nalezl originál servisní žádanky, dokumentaci a akceptační testy; obsah testů dosud nepřečten.",
+    "Přečtena lokální R-CLASS politika DS-03 a odůvodnění požadavku: přístup k individuálně definovaným kritickým operacím i při ztrátě nebo odvolání běžných personálních oprávnění; živá biometrie, nepřenositelnost, nezávislost na personální autorizaci, offline režim a lokální audit. Skutečné odvolání oprávnění ani globální platnost neprokázány.",
+    "Daniel našel odkaz na individuální autorizační profil Rudolfa a požádal o souhlas k otevření. Profil neotevřen, jeho obsah a přístupnost neověřeny.",
+    "Přibližně 5 minut, bez hodu, změny zdraví, zdrojů, inventáře, implantátu či konvergence."
+  ],
+  "sources": [
+    "events/000048.json",
+    "events/000054.json",
+    "events/000087.json",
+    "events/000096.json",
+    "events/000111.json",
+    "events/000112.json",
+    "world/expedition-ds03.json",
+    "Nový fikční průběh tohoto tahu a odhalený dokument"
+  ],
+  "correction_of": null
+}

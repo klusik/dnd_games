@@ -5,7 +5,7 @@
   "kind": "character_sheet",
   "portrait_ref": "characters/portraits/kara.webp",
   "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz.",
-  "location": "DS-03, uvnitř D-05 PERSONNEL FACILITIES ve společenské místnosti u jídelního stolu",
+  "location": "DS-03, uvnitř D-03 DATA CENTER u pracovní stanice",
   "role": "Spojenkyně, analýza biologických vzorků",
   "relationship": "Vzájemná důvěra, společná historie; samostatná osobnost",
   "health": null,
@@ -73,7 +73,8 @@
     "Den 19, event 000109: Na Rudolfovo gesto sdělila Danielovi rámec pátrání, pobyt na 4B, DS-01 a DS-Δ2, získání archivu, žádost o izolaci paměti kvůli riziku brány a vlastní schválení zákroku a transportu bez vědomí subjektu. GAMMA-six a podrobnosti implantátu zatím nesdělila. Mercer podle vlastního sdělení nezná bránu, uvedl servisní žádanky s identifikátory zadavatelů a kopie od Nadii v datovém centru D-03. Jejich dostupnost neověřena.",
     "Den 19, event 000110: Slyšela Rudolfův subjektivní popis amnézie bez pociťovaných mezer a jeho přirovnání ke zpětnému percepčnímu filtru. Popsala vlastní fragmentární vjemy bez kontextu, neví, zda mají stejnou příčinu. Daniel navrhl nezávislé pracovní záznamy a ptá se na Rudolfův identifikátor.",
     "Den 19, event 000111: Rudolf sdělil Danielovi RDF-ΔK452, REDWARD, R-6.6 a R-CLASS. Daniel je zaznamenal, vysvětlil rozdíl mezi funkcí a systémovou autorizací, přesný význam R-CLASS nezná. Navrhl v D-03 dohledat pravidla přístupu a žádanky. Hierarchie Kary a Rudolfa zůstává neověřena.",
-    "Den 19, event 000112: Viděla lokální pracovní výkaz z Danielova datapadu: RDF-ΔK452 zadal nouzovou lokální autorizaci R-CLASS bez centrální infrastruktury s lokálním logem, VELIN.KARA schválila, Mercer a Chen řešili, COMPLETED. Daniel uvedl, že si zakázku vybavuje, s Rudolfem tehdy osobně nejednal. Úplná dokumentace dle Daniela v D-03, zatím neověřeno. Kara spojila výkaz s dnešní autorizací."
+    "Den 19, event 000112: Viděla lokální pracovní výkaz z Danielova datapadu: RDF-ΔK452 zadal nouzovou lokální autorizaci R-CLASS bez centrální infrastruktury s lokálním logem, VELIN.KARA schválila, Mercer a Chen řešili, COMPLETED. Daniel uvedl, že si zakázku vybavuje, s Rudolfem tehdy osobně nejednal. Úplná dokumentace dle Daniela v D-03, zatím neověřeno. Kara spojila výkaz s dnešní autorizací.",
+    "Den 19, event 000113: Viděla lokální politiku DS-03 R-CLASS a její odůvodnění, subjektově vázaná nepřenosná živá biometrie nezávislá na personálních oprávněních, offline autorizace a lokální audit. Podle dokumentu má přístup k definovaným kritickým operacím přetrvat i při ztrátě nebo odvolání běžného personálního oprávnění. Spojuje to s dříve nalezenou žádankou. Skutečné odvolání či globální platnost neověřeny. Daniel nalezl odkaz na Rudolfův individuální profil, neotevřen."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -88,7 +89,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Ve společenské místnosti D-05 u jídelního stolu s Rudolfem a Danielem; prohlédla jeho lokální výkaz o nouzové autorizaci, navrhla souvislost s dnešní funkcí biometrie. Daniel nabízí návštěvu D-03, zatím bez přesunu.",
+  "current_activity": "U pracovní stanice D-03 společně s Rudolfem, Danielem a Δ-47. Přečetla lokální politiku a odůvodnění R-CLASS; čeká na Rudolfovu odpověď na Danielův dotaz ohledně individuálního profilu.",
   "level": null,
   "xp": null,
   "species": "Human",

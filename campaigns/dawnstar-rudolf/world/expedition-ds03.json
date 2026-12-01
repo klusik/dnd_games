@@ -2670,6 +2670,77 @@
       },
       "data_center_visit_proposed": true,
       "data_center_visit_started": false
+    },
+    "departure": {
+      "event": "000113",
+      "party_left": true,
+      "destination": "D-03 DATA CENTER"
     }
+  },
+  "data_center": {
+    "event": "000113",
+    "door": "D-03",
+    "entry": {
+      "route": [
+        "D-05",
+        "Pravý koridor",
+        "RECEPTION",
+        "D-03"
+      ],
+      "operator": "Daniel Mercer",
+      "method": "LOCAL BIOMETRIC AUTHENTICATION",
+      "opened": true,
+      "party_entered": true,
+      "door_position_after_entry": null
+    },
+    "room": {
+      "observed": true,
+      "temperature_relative": "Chladněji než v D-05, přesná teplota neměřena.",
+      "server_racks": "Řady podél stěn, běžící ventilátory.",
+      "workstations": 2
+    },
+    "workstation": {
+      "operator": "Daniel Mercer",
+      "login_successful": true,
+      "local_work_order_found": true,
+      "documentation_found": true,
+      "acceptance_tests_found": true,
+      "acceptance_tests_read": false,
+      "display": "Seznam příloh původní servisní žádanky",
+      "profile_link": {
+        "subject": "RDF-ΔK452",
+        "found": true,
+        "opened": false,
+        "access_verified": false,
+        "contents": null
+      }
+    },
+    "local_authorization_policy": {
+      "title": "DS-03 / LOCAL AUTHORIZATION POLICY",
+      "fields": {
+        "Authorization class": "R-CLASS",
+        "Authorization type": "SUBJECT-BOUND",
+        "Authentication": "Live biometrics",
+        "Delegation": "Prohibited",
+        "Personnel clearance dependency": "None",
+        "Offline authorization": "Enabled",
+        "Local audit logging": "Mandatory"
+      },
+      "justification": "Zachovat přístup subjektu k definovaným kritickým operacím i v případě ztráty nebo odvolání jeho běžných personálních oprávnění.",
+      "read_by": [
+        "Rudolf",
+        "Kara",
+        "Daniel Mercer"
+      ],
+      "certainty": "Odhalený archivní dokument s lokální politikou DS-03; skutečná globální platnost, dřívější odvolání účtu a autenticita mimo lokální evidenci neověřeny."
+    },
+    "positions": {
+      "event": "000113",
+      "rudolf": "DS-03, uvnitř D-03 DATA CENTER u pracovní stanice",
+      "kara": "DS-03, uvnitř D-03 DATA CENTER u pracovní stanice",
+      "drone": "DS-03, uvnitř D-03 DATA CENTER u pracovní stanice",
+      "mercer": "U pracovní stanice D-03, přihlášen; žádá souhlas s otevřením individuálního profilu."
+    },
+    "elapsed_minutes_approx": 5
   }
 }
