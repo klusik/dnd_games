@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 116,
+  "revision": 117,
+  "day": 19,
+  "type": "ward_office_investigation_and_review_findings",
+  "player_action": "hod 13\n\nA řeknu „prosím, mrkněte, jestli něco nenajdete, každá informace se může hodit.“ A to myslím Daniela, Karu i drona.",
+  "dm_response": "Hráč vyhodnotil čekající Investigation: 13 na kostce +4 celkový bonus =17, úspěch. Rudolf požádal Daniela, Karu i Δ-47, aby pomohli s hledáním. Kara: „Jasně, vezmu si ty složky,“ Daniel začal procházet dokumenty kolem nástěnky, dron opticky kontroloval přístupný prostor pod nábytkem. Rudolf při prohlídce pracovního stolu vzal do ruky zarámovanou fotografii a poznal sebe a Karu v civilním oblečení vedle dvou dosud neidentifikovaných žen. Kara jej drží kolem ramen, smějí se; na pozadí rozpoznatelný stožár DS-03. Datum, okolnosti a totožnost dalších žen neověřeny. Mezi kartonem a rámem našel přeložený lístek: „Rudolf má pravdu. Schopnost něco udělat ještě neznamená povinnost to udělat. Promluvit s Helenou před dalším jednáním.“ Iniciály K. V. Pisatel, datum a kontext neověřeny; lístek zatím viděl jen Rudolf, Kaře ani Danielovi jej výslovně neukázal. Fotografie a lístek dosud neodneseny. Kara otevřela modrou složku R-CLASS / SUSPENSION REVIEW a předložila Rudolfovi poslední odstavec stanoviska vedoucí stanice: „Žádosti subjektu o ukončení operačních povinností vyhovuji.\n\nPřístupová oprávnění R-CLASS byla zachována na jeho vlastní žádost, aby mohl nezávisle zasáhnout v případě ohrožení bezpečnosti projektu.\n\nPožadavek na jeho opětovné operační nasazení bez nového výslovného souhlasu subjektu zamítám.“ Podepsáno Dr. Helena Ward, Station Supervisor. Ostatní části složky zatím nebyly Rudolfovi předloženy. Daniel sejmul z nástěnky přepravní dokumentaci, našel přílohu s plánovanou trasou vozidla na DS-04 včetně navigačních bodů, nabídl její použití. Přesné údaje Rudolfovi ještě nepředloženy, kopie nevytvořena; skutečný příjezd ani průjezdnost trasy neověřeny. Δ-47 dokončil optickou kontrolu pod stolem a skříněmi, kromě zapadlých kancelářských potřeb nic dalšího nezaznamenal. Kara: „Takže ses tehdy rozhodl odejít. A někdo tě chtěl přimět, aby ses vrátil k práci.“ Jde o její interpretaci přečteného stanoviska, nikoli nezávislé potvrzení motivace, autenticity, totožnosti žadatele o nasazení nebo přesného časového kontextu. Všichni stále v kanceláři Wardové. Přibližně osm minut prohlídky; NPC provedly rutinní čtení a omezenou optickou kontrolu bez samostatných hodů. Žádné nové technické operace, přenos, změna zdraví, inventáře, implantátu, paměti či konvergence. Danielovi informace o implantátu nesděleny.",
+  "rolls": [
+    {
+      "actor": "rudolf",
+      "skill": "Investigation",
+      "dice": "1d20",
+      "roll": 13,
+      "modifier": 4,
+      "total": 17,
+      "outcome": "success",
+      "result": "Rozpoznány osoby na fotografii a stožár DS-03, nalezen skrytý lístek s iniciálami K. V."
+    }
+  ],
+  "changes": [
+    "Vyhodnocen čekající hod Investigation 13+4=17, úspěch; pending uzavřen. Rudolf požádal všechny tři společníky o pomoc.",
+    "Rudolf prohlédl fotografii, poznal sebe a Karu v civilním oblečení, dvě další ženy zatím neidentifikované; rozeznal stožár DS-03. Na zadní straně mezi kartonem a rámem nalezl lístek s iniciálami K. V. a poznámkou o svobodě rozhodování a jednání s Helenou. Pisatel a datum neověřeny, lístek zatím zná pouze Rudolf.",
+    "Kara otevřela modrou složku a předložila Rudolfovi stanovisko Wardové o vyhovění žádosti o ukončení operačních povinností, zachování R-CLASS na vlastní žádost subjektu a zamítnutí opětovného nasazení bez nového výslovného souhlasu. Další obsah složky nepředložen. Kara vyjádřila interpretaci, nikoli potvrzený kontext.",
+    "Daniel našel přílohu přepravní dokumentace s plánovanou trasou na DS-04 a navigačními body, zatím nepředložil přesné údaje. Žádná kopie, skutečný průjezd ani příjezd nepotvrzen.",
+    "Δ-47 provedl omezený optický průzkum pod nábytkem, nic významného nezaznamenal. Rutinní činnosti NPC bez hodů. Přibližně osm minut, bez mechanických změn."
+  ],
+  "sources": [
+    "events/000101.json",
+    "events/000112.json",
+    "events/000114.json",
+    "events/000115.json",
+    "events/000116.json",
+    "characters/rudolf.json",
+    "characters/kara.json",
+    "characters/delta-47.json",
+    "rules.md",
+    "Nový fikční průběh a pozorované dokumenty tohoto tahu"
+  ],
+  "correction_of": null
+}

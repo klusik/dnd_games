@@ -5,7 +5,7 @@
   "kind": "character_sheet",
   "portrait_ref": "characters/portraits/kara.webp",
   "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz.",
-  "location": "Kancelář Wardové, D-05 PERSONNEL FACILITIES, u nástěnky",
+  "location": "Kancelář Wardové, D-05 PERSONNEL FACILITIES, u pracovního stolu",
   "role": "Spojenkyně, analýza biologických vzorků",
   "relationship": "Vzájemná důvěra, společná historie; samostatná osobnost",
   "health": null,
@@ -76,7 +76,8 @@
     "Den 19, event 000112: Viděla lokální pracovní výkaz z Danielova datapadu: RDF-ΔK452 zadal nouzovou lokální autorizaci R-CLASS bez centrální infrastruktury s lokálním logem, VELIN.KARA schválila, Mercer a Chen řešili, COMPLETED. Daniel uvedl, že si zakázku vybavuje, s Rudolfem tehdy osobně nejednal. Úplná dokumentace dle Daniela v D-03, zatím neověřeno. Kara spojila výkaz s dnešní autorizací.",
     "Den 19, event 000113: Viděla lokální politiku DS-03 R-CLASS a její odůvodnění, subjektově vázaná nepřenosná živá biometrie nezávislá na personálních oprávněních, offline autorizace a lokální audit. Podle dokumentu má přístup k definovaným kritickým operacím přetrvat i při ztrátě nebo odvolání běžného personálního oprávnění. Spojuje to s dříve nalezenou žádankou. Skutečné odvolání či globální platnost neověřeny. Daniel nalezl odkaz na Rudolfův individuální profil, neotevřen.",
     "Den 19, event 000114: Přečetla individuální profil RDF-ΔK452 s R-CLASS ACTIVE a PERSONNEL CLEARANCE SUSPENDED, rozsahem oprávnění, historií a poznámkou Dr. Heleny Wardové o zákazu dalšího povolávání přes zaměstnanecká oprávnění a zachování bezpečnostních a obnovovacích funkcí. Vyložila to jako pokus zachovat Rudolfovi možnost zasáhnout bez povinnosti práce pro projekt, nikoli potvrzenou motivaci. Daniel uvedl, že Wardová měla kancelář v personální části a od jejího odjezdu tam nebyl. Dosud neprohlédnuto.",
-    "Den 19, event 000115: V kanceláři Wardové našla papírový PERSONNEL TRANSFER ORDER, pět ostatních zaměstnanců včetně Wardové a Nadii označeno k přesunu na DS-04, Daniel zůstává na DS-03, návrat nestanoven. Daniel po přečtení uvedl, že se tam opakovaně nedovolal. Skutečný příjezd, poloha a osud neověřeny. Zatím neví, že Rudolf zaznamenal nápis na modré složce nebo fotografii."
+    "Den 19, event 000115: V kanceláři Wardové našla papírový PERSONNEL TRANSFER ORDER, pět ostatních zaměstnanců včetně Wardové a Nadii označeno k přesunu na DS-04, Daniel zůstává na DS-03, návrat nestanoven. Daniel po přečtení uvedl, že se tam opakovaně nedovolal. Skutečný příjezd, poloha a osud neověřeny. Zatím neví, že Rudolf zaznamenal nápis na modré složce nebo fotografii.",
+    "Den 19, event 000117: V modré složce přečetla a předložila Rudolfovi stanovisko Wardové: vyhovění žádosti ukončit operační povinnosti, zachování R-CLASS na vlastní žádost subjektu pro nezávislý zásah při ohrožení bezpečnosti projektu, odmítnutí nového nasazení bez výslovného souhlasu. Vyjádřila interpretaci, že se Rudolf rozhodl odejít a někdo jej chtěl znovu nasadit. Autenticita, kontext a totožnost žadatele neověřeny. Daniel nahlásil nalezení trasy na DS-04. Rudolf jí zatím neukázal fotografii ani skrytý lístek."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -91,7 +92,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Našla a s Danielem čte plán přesunu personálu na DS-04. Čeká na další akci Rudolfa.",
+  "current_activity": "Otevřela složku R-CLASS / SUSPENSION REVIEW, ukázala Rudolfovi poslední odstavec stanoviska Wardové a komentovala jej.",
   "level": null,
   "xp": null,
   "species": "Human",

@@ -96,3 +96,11 @@ Na Rudolfův souhlas otevřel Daniel profil RDF-ΔK452 / REDWARD / R-CLASS. Lok�
 ## Den 19, kancelář Wardové a plán přesunu (event 000115)
 
 Daniel odhlásil D-03 a vedl skupinu do kanceláře Wardové v D-05, dveře nezamčené. Kara našla na nástěnce papírový PERSONNEL TRANSFER ORDER: Helena Ward, Marcus Hale, Elena Voss, Nadia Chen a Adrian Cole k přesunu na DS-04, Daniel Mercer zůstává na DS-03, návrat nestanoven. Datum a podpis nezjištěny. Dokument je plán, nikoli potvrzení skutečného příjezdu nebo současného osudu. Daniel uvedl opakované neúspěšné pokusy spojit se s DS-04. Rudolf vidí na stole modrou složku R-CLASS / SUSPENSION REVIEW (neotevřena) a zarámovanou fotografii několika lidí v civilním oblečení před neidentifikovanou budovou (tváře z aktuální pozice nerozpoznány). Terminál vypnutý, žádná podrobná prohlídka nebo manipulace. Všichni uvnitř kanceláře; bez hodu, změn zdrojů, implantátu či konvergence.
+
+## Den 19, prohlídka kanceláře a stanovisko Wardové (event 000117)
+
+Investigation 13+4=17, úspěch. Rudolf poznal sebe a Karu na civilní skupinové fotografii u stožáru DS-03, dvě další ženy neidentifikované. Za rámečkem mezi kartonem a rámem nalezl lístek: „Rudolf má pravdu. Schopnost něco udělat ještě neznamená povinnost to udělat. Promluvit s Helenou před dalším jednáním.“ Iniciály K. V.; autorství, datum a okolnosti neověřeny, lístek dosud nesdělen společníkům. Kara otevřela modrou složku a ukázala Rudolfovi stanovisko Dr. Heleny Wardové: „Žádosti subjektu o ukončení operačních povinností vyhovuji.
+
+Přístupová oprávnění R-CLASS byla zachována na jeho vlastní žádost, aby mohl nezávisle zasáhnout v případě ohrožení bezpečnosti projektu.
+
+Požadavek na jeho opětovné operační nasazení bez nového výslovného souhlasu subjektu zamítám.“ Ostatní části složky nepředloženy. Jde o archivní tvrzení a Kařinu interpretaci, nikoli nezávisle potvrzené okolnosti či motivaci, totožnost osoby žádající nové nasazení neznámá. Daniel našel přílohu přepravní dokumentace s plánovanou trasou vozidla na DS-04 a navigačními body; přesné údaje a kopie dosud nezískány, skutečný příjezd neověřen. Dron při omezeném optickém průzkumu pod nábytkem bez významného nálezu. Všichni zůstávají v kanceláři, bez změny implantátu či konvergence.

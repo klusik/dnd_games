@@ -2523,9 +2523,9 @@
       }
     },
     "positions": {
-      "event": "000115",
+      "event": "000117",
       "rudolf": "DS-03, D-05 PERSONNEL FACILITIES, uvnitř kanceláře Dr. Heleny Wardové",
-      "kara": "Kancelář Wardové, u nástěnky",
+      "kara": "Kancelář Wardové, u pracovního stolu",
       "drone": "DS-03, D-05 PERSONNEL FACILITIES, uvnitř kanceláře Dr. Heleny Wardové",
       "mercer": "Kancelář Wardové, u nástěnky"
     },
@@ -2725,15 +2725,48 @@
         "folder": {
           "label": "R-CLASS / SUSPENSION REVIEW",
           "color": "modrá",
-          "opened": false,
-          "contents": null
+          "opened": true,
+          "contents": {
+            "partial_read": true,
+            "section": "Stanovisko vedoucí stanice, poslední odstavec",
+            "text": "Žádosti subjektu o ukončení operačních povinností vyhovuji.\n\nPřístupová oprávnění R-CLASS byla zachována na jeho vlastní žádost, aby mohl nezávisle zasáhnout v případě ohrožení bezpečnosti projektu.\n\nPožadavek na jeho opětovné operační nasazení bez nového výslovného souhlasu subjektu zamítám.",
+            "signatory": "Dr. Helena Ward, Station Supervisor",
+            "read_by": [
+              "Rudolf",
+              "Kara"
+            ],
+            "other_content_presented": false,
+            "certainty": "Pozorovaný archivní dokument, nezávislá autenticita, časový kontext, skutečný průběh a motivace neověřeny."
+          },
+          "opened_by": "Kara"
         },
         "photo": {
           "framed": true,
-          "visible": "Několik lidí v civilním oblečení před budovou",
+          "visible": "Rudolf a Kara v civilním oblečení vedle dvou neidentifikovaných žen, Kara drží Rudolfa kolem ramen, smějí se; na pozadí stožár DS-03.",
           "people_identified": false,
           "building_identified": false,
-          "inspected_close": false
+          "inspected_close": true,
+          "people_identified_partial": [
+            "Rudolf",
+            "Kara"
+          ],
+          "other_people_unidentified": 2,
+          "background_identified": "komunikační stožár DS-03",
+          "held_by": "Rudolf",
+          "date": null,
+          "hidden_note": {
+            "text": "Rudolf má pravdu. Schopnost něco udělat ještě neznamená povinnost to udělat. Promluvit s Helenou před dalším jednáním.",
+            "initials": "K. V.",
+            "found_between": "karton a rám",
+            "read_by": [
+              "Rudolf"
+            ],
+            "author_verified": false,
+            "date": null,
+            "shared_with_companions": false,
+            "removed_from_room": false
+          },
+          "certainty": "Vizuální rozpoznání a nalezený lístek; autorství iniciál a okolnosti fotografie neověřeny."
         },
         "drawers_searched": false,
         "bookshelf_searched": false
@@ -2775,16 +2808,52 @@
           "Kara",
           "Daniel Mercer"
         ],
-        "certainty": "Pozorovaný papírový plán přesunu; nepředstavuje nezávislé potvrzení skutečného cíle, příjezdu, přežití či současné polohy osob. Podpis a datum dosud nezjištěny."
+        "certainty": "Pozorovaný papírový plán přesunu; nepředstavuje nezávislé potvrzení skutečného cíle, příjezdu, přežití či současné polohy osob. Podpis a datum dosud nezjištěny.",
+        "route_attachment": {
+          "found_by": "Daniel Mercer",
+          "event": "000117",
+          "description": "Přepravní dokumentace s plánovanou trasou vozidla na DS-04 včetně navigačních bodů",
+          "waypoints_present_reported": true,
+          "waypoints_read_by_rudolf": false,
+          "coordinates": null,
+          "copy_created": false,
+          "actual_route_verified": false
+        }
       },
       "mercer_statement": "Zkoušel jsem se tam několikrát dovolat, ale nikdy mi nikdo neodpověděl.",
       "positions": {
-        "rudolf": "Uvnitř kanceláře, v dosahu pohledu na stůl",
-        "kara": "U nástěnky",
-        "mercer": "U Kary u nástěnky",
-        "drone": "Uvnitř kanceláře se skupinou"
+        "rudolf": "U pracovního stolu s fotografií a nalezeným lístkem, viděl stanovisko",
+        "kara": "U pracovního stolu s otevřenou modrou složkou",
+        "mercer": "U nástěnky s přepravní dokumentací",
+        "drone": "V kanceláři po optické kontrole"
       },
-      "elapsed_minutes_approx": 3
+      "elapsed_minutes_approx": 3,
+      "search": {
+        "event": "000117",
+        "rudolf": {
+          "skill": "Investigation",
+          "roll": 13,
+          "modifier": 4,
+          "total": 17,
+          "outcome": "success",
+          "result": "Fotografie a skrytý lístek"
+        },
+        "kara": {
+          "activity": "Prošla složku a předložila stanovisko",
+          "roll_required": false
+        },
+        "mercer": {
+          "activity": "Prošel přepravní dokumentaci a našel přílohu trasy",
+          "roll_required": false
+        },
+        "drone": {
+          "activity": "Omezená optická kontrola prostoru pod stolem a skříněmi",
+          "result": "Zapadlé kancelářské potřeby, bez dalšího významného pozorování",
+          "roll_required": false
+        },
+        "exhaustive_search_confirmed": false,
+        "elapsed_minutes_approx": 8
+      }
     }
   },
   "data_center": {
