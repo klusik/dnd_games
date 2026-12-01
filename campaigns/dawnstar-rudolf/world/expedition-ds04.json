@@ -30,13 +30,44 @@
   },
   "positions": {
     "rudolf": "V Jumperu, u řízení",
-    "kara": "Uvnitř Jumperu, vstala ze sedadla",
-    "mercer": "Uvnitř Jumperu, odepnul pásy, čeká na rampu",
+    "kara": "Uvnitř Jumperu, sedí vedle Rudolfa",
+    "mercer": "Uvnitř Jumperu, čeká na Rudolfovo rozhodnutí",
     "drone": "Uvnitř Jumperu",
     "woman": "Venku před lodí"
   },
   "inventory_ref": "inventories/expedition-ds03.json",
   "ramp_opened": false,
   "party_disembarked": false,
-  "interior_explored": false
+  "interior_explored": false,
+  "passive_scan": {
+    "event": "000122",
+    "mode": "PASSIVE_RX_ONLY",
+    "roll": {
+      "actor": "rudolf",
+      "skill": "Technology",
+      "dice": "1d20",
+      "roll": 17,
+      "modifier": 6,
+      "total": 23,
+      "outcome": "strong_success"
+    },
+    "results": {
+      "probable_human_thermal_signatures": 5,
+      "outside_signature_count": 1,
+      "inside_visible_signature_count": 4,
+      "vegetation": "Výrazná aktivita v obou sklenících",
+      "energy_sources": "Stabilní stacionární zdroje",
+      "targeting_radars": "Nedetekovány",
+      "moving_vehicles": "Nedetekována",
+      "electromagnetic_anomalies": "Nedetekovány",
+      "other_ships": "Nedetekovány"
+    },
+    "limitations": "Omezené pokročilé senzory Jumperu a stíněné stěny. Počet pravděpodobných signatur není potvrzení individuální identity, úplného počtu osob ani absolutní bezpečnosti.",
+    "active_transmission": false
+  },
+  "last_radio_message": {
+    "event": "000122",
+    "speaker": "Nadia (identifikace Danielem)",
+    "message": "Danieli, jste v pořádku? Potřebujete pomoct s lodí?"
+  }
 }

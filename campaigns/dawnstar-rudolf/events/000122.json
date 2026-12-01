@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 121,
+  "revision": 122,
+  "day": 19,
+  "type": "ds04_passive_security_scan",
+  "player_action": "„Moment, moment...“ zastavím rukou Daniela, „prominte mi moji paranoiu, ale... raději nejdřív prubnu senzory, mám z toho divný pocit, tohle bylo až moc jednoduché...“\n\nHod 17",
+  "dm_response": "Rudolf zastavil Daniela před výstupem a požádal o prověření okolí. Daniel: „Dobře. Měsíc jsem s nimi nebyl v kontaktu, takže vás vlastně chápu.“ Kara se vrátila na sedadlo vedle Rudolfa, Nadia čekala venku. Rudolf spustil pasivní sken biologických signatur, energetických zdrojů, možných obranných systémů, vozidel a EM emisí, bez aktivního vysílání. Hráč hodil Technology 17+6=23, výrazný úspěch. Po krátké kalibraci pravděpodobných pět lidských tepelných signatur: jedna odpovídá ženě označené Danielem jako Nadia, čtyři v dostupném výhledu uvnitř stanice. Výrazná aktivita vegetace v obou sklenících, stabilní stacionární zdroje energie. Zaměřovací radary, pohybující se vozidla, EM anomálie a další lodě nedetekovány. Žádné známky bezprostředního ohrožení v dostupném pokrytí, stíněné části stanice neprozkoumány a celková bezpečnost nepotvrzena. Nadia přiložila ruku ke komunikátoru: „Danieli, jste v pořádku? Potřebujete pomoct s lodí?“ Daniel se podíval na Rudolfa. Rampa zavřená, všichni uvnitř, bez nového výstupu, spotřeby nebo mechanických změn. Přibližně dvě minuty. Čekající hod a výsledek uloženy společně po přerušeném zápisu, skutečný výsledek hráče nebyl opakován.",
+  "rolls": [
+    {
+      "actor": "rudolf",
+      "skill": "Technology",
+      "dice": "1d20",
+      "roll": 17,
+      "modifier": 6,
+      "total": 23,
+      "outcome": "strong_success",
+      "result": "Pět pravděpodobných lidských tepelných signatur, vegetace a stabilní energetické zdroje. Bez detekovaných zaměřovacích radarů, pohybu vozidel, EM anomálií nebo dalších lodí v dostupném pokrytí."
+    }
+  ],
+  "changes": [
+    "Rudolf zastavil výstup a pasivně zkontroloval okolí, Technology 17+6=23; bez dodatečných bonusů.",
+    "Pět pravděpodobných lidských signatur, jedna venku a čtyři uvnitř, obě skleníkové kopule vegetačně aktivní, stacionární energetické zdroje stabilní; žádné detekované bezprostřední ohrožení v dostupném pokrytí.",
+    "Kara se posadila vedle Rudolfa, Nadia se rádiem zeptala, zda jsou v pořádku. Všichni ještě uvnitř, rampa zavřená.",
+    "Přerušené uložení čekajícího hodu obnoveno společně s jeho skutečným výsledkem, žádný nový hod. Bez změny zdraví, inventáře či implantátu."
+  ],
+  "sources": [
+    "events/000017.json",
+    "events/000121.json",
+    "characters/rudolf.json",
+    "assets/dbe.json",
+    "rules.md",
+    "Přímý odehraný průběh předchozích tahů a skutečný hráčův hod"
+  ],
+  "correction_of": null
+}

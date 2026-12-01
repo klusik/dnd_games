@@ -120,3 +120,7 @@ Daniel se vrátil z dříve oznámeného pokusu o spojení a uvedl, že téměř
 ## Den 19, přílet na DS-04 (event 000121)
 
 Po přípravě DS-03 na bezobslužný provoz výprava včetně Daniela vzala důležité podklady, doplnila zásoby a vrátila se s SRV k Jumperu. Rudolf popsal nízký výkon, vysoký úbytek paliva a přehřívání dvou motorů; Daniel nabídl pomoc a za letu sledoval teploty. Předletová kontrola pro krátký planetární let úspěšná, palivo 75 % před a 72 % po letu. Let cca 140 km, 12 minut, bez komplikací; při použitém výkonu pod kritickou teplotou, širší stav motorů a příčina spotřeby neověřeny. Na DS-04 pozorován rozsáhlejší komplex, skleníkové kopule, přistávací plocha a vozidlo. Hlasová instrukce k přistání, Daniel označil čekající ženu jako Nadiu. Posádka stále uvnitř, rampa neotevřena, ostatní osoby dosud nepotvrzeny. Žádná konvergence ani nové poškození.
+
+## Den 19, pasivní kontrola DS-04 (event 000122)
+
+Technology 17+6=23, výrazný úspěch. Pět pravděpodobných lidských tepelných signatur, z toho jedna venku a čtyři uvnitř v dostupném výhledu. Aktivní vegetace v obou sklenících a stabilní stacionární energetické zdroje. Bez detekovaných zaměřovacích radarů, pohybu vozidel, EM anomálií či dalších lodí. Omezené senzory a stíněné prostory vylučují úplné ověření bezpečnosti. Rampa zůstala zavřená, Nadia se rádiem zeptala na stav lodi a posádky.

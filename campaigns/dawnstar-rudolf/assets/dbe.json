@@ -119,37 +119,30 @@
     "thermal_monitor": "Daniel sledoval teploty, při zvoleném výkonu pod kritickou mezí; přesné teploty a limity nevyčísleny."
   },
   "security_scan": {
-    "event": "000016",
+    "event": "000122",
     "mode": "PASSIVE_RX_ONLY",
-    "status": "completed_limited_confidence",
-    "preliminary": {
-      "visible_ships": "Žádné pozorované",
-      "moving_vehicles": "Nedetekována",
-      "radio": "Známý signál DS-03",
-      "thermal": "Probíhá analýza",
-      "automated_defenses": "Neověřeno",
-      "terrain": "Skalní zákryty, omezená viditelnost"
+    "roll": {
+      "actor": "rudolf",
+      "skill": "Technology",
+      "dice": "1d20",
+      "roll": 17,
+      "modifier": 6,
+      "total": 23,
+      "outcome": "strong_success"
     },
-    "limitations": "Pokročilé senzory omezené; negativní zjištění nejsou důkazem nepřítomnosti hrozeb.",
-    "result_event": "000017",
-    "duration_minutes_approx": 5,
-    "technology_total": 11,
     "results": {
-      "ships": "Nedetekovány",
-      "vehicles": "Nedetekována",
-      "surface_movement": "Nedetekován v dostupném zorném poli",
-      "radio": "Pouze známý DS-03",
-      "thermal": {
-        "strong_source_count": 1,
-        "location": "Uvnitř budovy u paty stožáru",
-        "motion": "Stacionární",
-        "intensity": "Stabilní při pozorování",
-        "possible_explanation": "Napájecí jednotka nebo elektronika, neověřeno"
-      },
-      "biological_life": "Neprůkazné",
-      "automated_defenses": "Neověřeno",
-      "blind_areas": "Za budovou a okolními skalami, slabší zdroje nerozlišeny"
-    }
+      "probable_human_thermal_signatures": 5,
+      "outside_signature_count": 1,
+      "inside_visible_signature_count": 4,
+      "vegetation": "Výrazná aktivita v obou sklenících",
+      "energy_sources": "Stabilní stacionární zdroje",
+      "targeting_radars": "Nedetekovány",
+      "moving_vehicles": "Nedetekována",
+      "electromagnetic_anomalies": "Nedetekovány",
+      "other_ships": "Nedetekovány"
+    },
+    "limitations": "Omezené pokročilé senzory Jumperu a stíněné stěny. Počet pravděpodobných signatur není potvrzení individuální identity, úplného počtu osob ani absolutní bezpečnosti.",
+    "active_transmission": false
   },
   "inventory_ref": "inventories/expedition-ds03.json",
   "historical_identification": {
