@@ -2675,6 +2675,15 @@
       "event": "000113",
       "party_left": true,
       "destination": "D-03 DATA CENTER"
+    },
+    "ward_office_lead": {
+      "event": "000114",
+      "reported_by": "Daniel Mercer",
+      "location": "Personální část DS-03",
+      "not_visited_by_mercer_since_departure": true,
+      "access_verified": false,
+      "party_visited": false,
+      "certainty": "Mercerovo vlastní sdělení; existence, přesné umístění a obsah dosud neověřeny."
     }
   },
   "data_center": {
@@ -2706,13 +2715,42 @@
       "documentation_found": true,
       "acceptance_tests_found": true,
       "acceptance_tests_read": false,
-      "display": "Seznam příloh původní servisní žádanky",
+      "display": "Individuální autorizační profil RDF-ΔK452 včetně historie a poznámky Wardové",
       "profile_link": {
         "subject": "RDF-ΔK452",
         "found": true,
-        "opened": false,
-        "access_verified": false,
-        "contents": null
+        "opened": true,
+        "access_verified": true,
+        "contents": {
+          "title": "DAWNSTAR / INDIVIDUAL AUTHORIZATION PROFILE",
+          "subject": "RDF-ΔK452",
+          "classification": "R-CLASS",
+          "operational_identity": "REDWARD",
+          "personnel_clearance": "SUSPENDED",
+          "subject_authorization": "ACTIVE",
+          "scope": [
+            "Přístup ke kritické infrastruktuře",
+            "Obnova komunikačních a synchronizačních uzlů",
+            "Autorizace změn kryptografických klíčů",
+            "Přístup k vlastním archivovaným datům",
+            "Nouzové odstavení lokálních systémů"
+          ],
+          "history": [
+            "Instalace nezávislé autorizace R-CLASS.",
+            "Pozastavení běžných personálních oprávnění.",
+            "Zachování všech individuálních oprávnění R-CLASS."
+          ],
+          "last_personnel_change_approved_by": "Dr. Helena Ward, P-001",
+          "note": "Subjekt nesmí být nadále povoláván k operačním úkolům projektu DAWNSTAR na základě svých zaměstnaneckých oprávnění. Přístup k bezpečnostním a obnovovacím funkcím infrastruktury musí zůstat zachován.",
+          "absolute_dates": null,
+          "read_by": [
+            "Rudolf",
+            "Kara",
+            "Daniel Mercer"
+          ],
+          "certainty": "Nově odhalený fikční záznam dostupný v D-03. Výpis deklaruje stav a rozsah autorizace v evidenci; nezávislá autenticita, globální vynutitelnost, úplnost a aktuálnost neověřeny. Nejde o novou aktivaci, právní posouzení ani souhlas s konvergencí."
+        },
+        "opened_event": "000114"
       }
     },
     "local_authorization_policy": {
@@ -2735,11 +2773,11 @@
       "certainty": "Odhalený archivní dokument s lokální politikou DS-03; skutečná globální platnost, dřívější odvolání účtu a autenticita mimo lokální evidenci neověřeny."
     },
     "positions": {
-      "event": "000113",
+      "event": "000114",
       "rudolf": "DS-03, uvnitř D-03 DATA CENTER u pracovní stanice",
-      "kara": "DS-03, uvnitř D-03 DATA CENTER u pracovní stanice",
+      "kara": "Sedí vedle Rudolfa u pracovní stanice D-03",
       "drone": "DS-03, uvnitř D-03 DATA CENTER u pracovní stanice",
-      "mercer": "U pracovní stanice D-03, přihlášen; žádá souhlas s otevřením individuálního profilu."
+      "mercer": "U pracovní stanice D-03, profil otevřen; nabídl návštěvu kanceláře Wardové"
     },
     "elapsed_minutes_approx": 5
   }

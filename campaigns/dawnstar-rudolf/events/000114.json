@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 113,
+  "revision": 114,
+  "day": 19,
+  "type": "individual_r_class_authorization_profile_read",
+  "player_action": "„jasně, otevřete to, prosím.“",
+  "dm_response": "Na Rudolfův výslovný souhlas Daniel otevřel odkaz na individuální autorizační profil a natočil monitor pro Rudolfa a Karu. Profil DAWNSTAR / INDIVIDUAL AUTHORIZATION PROFILE, RDF-ΔK452, R-CLASS, REDWARD, PERSONNEL CLEARANCE SUSPENDED, SUBJECT AUTHORIZATION ACTIVE. Rozsah: Přístup ke kritické infrastruktuře; Obnova komunikačních a synchronizačních uzlů; Autorizace změn kryptografických klíčů; Přístup k vlastním archivovaným datům; Nouzové odstavení lokálních systémů. Historie v uvedeném pořadí: Instalace nezávislé autorizace R-CLASS. Pozastavení běžných personálních oprávnění. Zachování všech individuálních oprávnění R-CLASS.. Poslední personální změnu schválila Dr. Helena Ward, P-001. Poznámka Wardové: „Subjekt nesmí být nadále povoláván k operačním úkolům projektu DAWNSTAR na základě svých zaměstnaneckých oprávnění. Přístup k bezpečnostním a obnovovacím funkcím infrastruktury musí zůstat zachován.“ Daniel si sundal brýle, otřel je o rukáv a řekl: „Tak tohle jsem nevěděl. My jsme při instalaci testovali jen technickou stránku věci.“ Kara si přitáhla druhou židli, posadila se vedle Rudolfa a řekla: „Rudolfe, my jsme ti ta oprávnění nenechali náhodou. Někdo se postaral o to, abys nemusel dál pracovat pro projekt, ale zároveň sis zachoval možnost zasáhnout do jeho fungování.“ Daniel přikývl: „Wardová měla kancelář v personální části. Pokud vás zajímá, proč to schválila, můžeme se tam podívat. Od jejího odjezdu jsem tam nebyl.“ Jde o nově pozorovaný profil a poznámku v lokální evidenci, Danielovo svědectví a Kařinu interpretaci, nikoli nezávisle ověřené úmysly, přesná data, globální platnost oprávnění, aktuální status všech systémů nebo potvrzený skutečný důvod izolace. Kancelář Wardové dle Daniela v personální části, dosud neprohlédnuta a její přístupnost neověřena. Nikdo zatím neopustil D-03. Profil otevřen a přečten, bez změny konfigurace či práv, žádný nový export, implantát ani binární archiv Danielovi nesděleny, bez konvergence. Přibližně dvě minuty, bez hodu, změny zdraví či inventáře.",
+  "rolls": [],
+  "changes": [
+    "Daniel se souhlasem Rudolfa otevřel individuální profil, který přečetli všichni tři. Profil eviduje R-CLASS aktivní a běžné personální oprávnění pozastavené; uvádí REDWARD a RDF-ΔK452, pět oblastí autorizace a posloupnost instalace, pozastavení a zachování R-CLASS.",
+    "Poznámka Wardové explicitně žádá zákaz dalšího povolávání subjektu na základě zaměstnaneckých oprávnění a zachování bezpečnostních a obnovovacích funkcí. Wardová označena jako schvalující poslední personální změnu. Přesná data, širší kontext, nezávislá autenticita a globální platnost neověřeny.",
+    "Daniel tvrdí, že při instalaci testovali jen technickou stránku. Kara interpretuje záznam jako záměr zachovat Rudolfovi schopnost zasáhnout bez povinnosti pracovat pro projekt; není to potvrzení skutečných motivů.",
+    "Daniel sdělil, že kancelář Wardové je v personální části a od jejího odjezdu ji nenavštívil. Nabízí návštěvu; nikdo se ještě nepřesunul, kancelář a přístup dosud neověřeny.",
+    "Bez hodu, změn zdraví, inventáře, konfigurace, oprávnění, implantátu, paměti či konvergence. Přibližně dvě minuty."
+  ],
+  "sources": [
+    "events/000025.json",
+    "events/000096.json",
+    "events/000101.json",
+    "events/000106.json",
+    "events/000111.json",
+    "events/000112.json",
+    "events/000113.json",
+    "world/memory-isolation-archive.json",
+    "Nový fikční průběh tohoto tahu a odhalený dokument"
+  ],
+  "correction_of": null
+}
