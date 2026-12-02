@@ -20,7 +20,7 @@
     "git_blob_sha": "49a3bd2d99ae18d0316c20d2f15055490e58b90e",
     "original_uploaded_bytes_preserved": true
   },
-  "location": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
+  "location": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
   "health": null,
   "hp": null,
   "ac": null,
@@ -57,6 +57,11 @@
       "event": "000131",
       "description": "Vysvětlila Phase 1 a uvedla umístění přijímací komory i uchovaného předmětu na DS-04, nabídla jejich prohlídku.",
       "certainty": "npc_claim"
+    },
+    {
+      "event": "000132",
+      "description": "Doprovodila skupinu do přijímací laboratoře, vysvětlila nevyřešenou otázku kontinuity hmoty, ukázala údajně první úspěšně přenesený předmět.",
+      "certainty": "npc_claim_and_observed_action"
     }
   ],
   "knowledge": [
@@ -64,9 +69,10 @@
     "Den 19, event 000128: Nadia jí osobně sdělila havárie a problémy s pamětí obou. Helena nabídla vysvětlení projektu.",
     "Den 19, event 000129: Rudolf požádal o rozhovor uvnitř, protože se na ploše necítí bezpečně. Helena skupinu zavedla do zasedací místnosti a zeptala se na poslední vzpomínky.",
     "Den 19, event 000130: Rudolf popsal střípky výcviku a běžné znalosti při ztrátě identity. Kara při otázce prozradila, že s Rudolfem zprovoznili DS-01. Přesný stav, průběh reaktivace, implantát a archiv nebyly sděleny.",
-    "Den 19, event 000131: Rudolf před přítomnými sdělil hibernaci DS-01, biometricky autorizovaný SEED REBOOT, zahájení Phase 1, setkání s Danielem a obnovu synchronizace před příletem. Nesdělil implantát ani archiv."
+    "Den 19, event 000131: Rudolf před přítomnými sdělil hibernaci DS-01, biometricky autorizovaný SEED REBOOT, zahájení Phase 1, setkání s Danielem a obnovu synchronizace před příletem. Nesdělil implantát ani archiv.",
+    "Den 19, event 000132: Rudolf požádal o objasnění teleportace a schválil prohlídku. Helena vysvětlila nejasnou kontinuitu hmoty a nabídla prohlídku vzorku. Zatím žádná manipulace ani test."
   ],
-  "current_activity": "Stojí v zasedací místnosti DS-04 a nabízí prohlídku přijímací komory a přeneseného předmětu.",
+  "current_activity": "V přijímací laboratoři DS-04, předložila kovový váleček v krabičce na stole, nabídla jeho prohlídku.",
   "sheet_provenance": {
     "identity": "events/000053.json, 000114, 000117, 000128",
     "observed_appearance": "events/000128.json",
@@ -103,5 +109,20 @@
     "visit_offered": true,
     "visit_approved": false,
     "visit_started": false
+  },
+  "public_testimony_transfer_sample": {
+    "event": "000132",
+    "claim": "Helena osobně viděla objevení na DS-04 po vložení na DS-01; podle ní rozměry, hmotnost a povrchové poškození odpovídaly původnímu předmětu.",
+    "origin_claim": "Helena tvrdí, že prstenec nevyrobili oni; okolní zařízení je jejich výroby.",
+    "mechanism": {
+      "event": "000132",
+      "source": "Helena Ward",
+      "approximate_description": "Teleportace",
+      "physical_continuity_unknown": true,
+      "reconstruction_not_excluded": true,
+      "human_safety_unknown": true,
+      "reported_reason_for_rudolf_withdrawal": "Nelze vyloučit zánik člověka a vytvoření kopie.",
+      "confirmed_mechanism": null
+    }
   }
 }

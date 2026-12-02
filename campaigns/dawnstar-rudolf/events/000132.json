@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 131,
+  "revision": 132,
+  "day": 19,
+  "type": "ds04_receiving_lab_visit_and_transfer_sample",
+  "player_action": "„Rozhodně to chci vidět,“ řeknu Heleně. „A ten přenos, tím myslíte přesně co? Vyloženě něco jako teleportaci? Nejsem si jistý, že přesně chápu ten systém.“",
+  "dm_response": "Rudolf schválil prohlídku přijímací komory a požádal o objasnění přenosu. Helena při odchodu ze zasedací místnosti: „Teleportace je asi nejbližší označení. Ale nevíme, zda skutečně přemisťujeme původní hmotu, nebo zda ji zařízení nějakým způsobem rekonstruuje na druhém konci. U neživého předmětu je ten rozdíl obtížné prokázat. U člověka je ovšem naprosto zásadní.“ Skupina prošla spojovací chodbou do sousední budovy, sestoupila o jedno podlaží, Nadia odemkla dveře přijímací laboratoře. V hale přímo pozorován přibližně tři metry vysoký prstenec z tmavého matného materiálu bez zjevných šroubů, svarů a spojů, kolem měřicí přístroje a konstrukce s elektromagnetickými cívkami. Helena: „Ten prstenec není naše výroba. Všechno kolem něj ano.“ Nadia ukázala odpojené napájecí konektory řídicího systému, nikdo zatím neprovedl vlastní technické ověření ostatních zdrojů energie nebo bezpečnosti. Helena vyjmula z prosklené skříně průhlednou krabičku s kovovým válečkem dlouhým odhadem osm centimetrů, vyrytým sériovým číslem a nepravidelným vrypem na jedné straně. Helena tvrdí, že jde o první úspěšně přenesený předmět, vložený na DS-01 do vysílací komory, jehož objevení na DS-04 osobně viděla. Rozměry, hmotnost i povrchové poškození podle ní odpovídaly původnímu předmětu. Přesná měření ani původní záznamy zatím neukázala. Kara: „Takže jste nedokázali vyloučit, že byste při přenosu člověka zabili a na druhé straně vytvořili jeho kopii?“ Helena: „Přesně. A právě proto Rudolf odmítl pokračovat.“ Jde o nevyřešenou otázku kontinuity hmoty a osoby, nikoli potvrzený způsob fungování či skutečné usmrcení. Helena položila krabičku na laboratorní stůl a nabídla Rudolfovi prohlídku. Rudolf s předmětem dosud nemanipuloval, neměřil jej, nespouštěl žádný přístroj ani neschválil test přenosu. Všech pět lidí v přijímací laboratoři, Δ-47 uvnitř Jumperu. Přibližně pět minut přesunu a rozhovoru. Bez hodu, spotřeby, změny zdraví, inventáře či implantátu. Žádné nové sdělení implantátu či archivu izolace, žádná aktivace brány ani konvergence.",
+  "rolls": [],
+  "changes": [
+    "Helena vysvětlila teleportaci jako přibližný popis pozorovaného přenosu; skutečná kontinuita hmoty versus rekonstrukce zůstává neznámá.",
+    "Skupina vstoupila do přijímací laboratoře DS-04 přes spojovací chodbu a schody do podzemního podlaží. Nadia odemkla dveře. Prstenec, měřicí technika, cívky a odpojené konektory přímo pozorovány; původ prstence dle Heleny, úplný stav napájení neověřen.",
+    "Helena předložila údajně první přenesený předmět, osm centimetrů dlouhý kovový váleček se sériovým číslem a vrypem v průhledné krabičce. Tvrdí, že byla při jeho objevení na DS-04 a že rozměry, hmotnost a poškození odpovídaly původnímu předmětu. Zatím žádná nezávislá kontrola ani původní měření.",
+    "Helena potvrdila, že možnost zániku a rekonstrukce člověka nedokázali vyloučit, a označila to za důvod Rudolfova odmítnutí pokračovat. Nejde o potvrzení, že k takovému zániku dochází.",
+    "Helena nabídla fyzickou prohlídku vzorku, zatím neprovedena. Žádná aktivace, přenos, konvergence, hod nebo změna mechanického stavu."
+  ],
+  "sources": [
+    "events/000130.json",
+    "events/000131.json",
+    "Nový fikční průběh aktuálního tahu, pozorování a svědectví NPC"
+  ],
+  "correction_of": null
+}

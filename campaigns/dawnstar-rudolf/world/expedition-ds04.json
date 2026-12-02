@@ -3,7 +3,7 @@
   "campaign_id": "dawnstar-rudolf",
   "id": "expedition-ds04",
   "kind": "expedition",
-  "status": "meeting_in_main_building",
+  "status": "receiving_lab_visit",
   "origin": "DS-03",
   "arrival": {
     "event": "000121",
@@ -29,11 +29,11 @@
     "other_personnel_verified": false
   },
   "positions": {
-    "rudolf": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
-    "kara": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
-    "mercer": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
-    "woman": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
-    "ward": "V zasedací místnosti, vstala od stolu a nabízí prohlídku komory",
+    "rudolf": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
+    "kara": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
+    "mercer": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
+    "woman": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
+    "ward": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
     "drone": "Uvnitř Jumperu na přistávací ploše DS-04"
   },
   "inventory_ref": "inventories/expedition-ds03.json",
@@ -236,15 +236,16 @@
       "ward_last_question": "Chcete ji vidět? Myslím, že vám to řekne víc než moje vysvětlování.",
       "implant_disclosed": false,
       "archive_disclosed": false,
-      "convergence_started": false
+      "convergence_started": false,
+      "followup_visit_event": "000132"
     }
   },
   "receiving_chamber": {
     "discovery_event": "000131",
     "source": "Helena Ward a Nadia Chen",
-    "location": "DS-04, konkrétní část komplexu dosud neurčena",
-    "physically_observed": false,
-    "original_object_observed": false,
+    "location": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
+    "physically_observed": true,
+    "original_object_observed": true,
     "testimony": {
       "event": "000131",
       "source": "Helena Ward",
@@ -258,10 +259,62 @@
       "nadia_reported_ds01_signal_approx_days_ago": 5,
       "certainty": "Přímá svědectví NPC, stav komory, předmětu, původ a mechanismus brány nezávisle neověřeny.",
       "visit_offered": true,
-      "visit_approved": false,
-      "visit_started": false
+      "visit_approved": true,
+      "visit_started": true
     },
-    "accessed": false,
-    "activated": false
+    "accessed": true,
+    "activated": false,
+    "original_object_identity_independently_verified": false,
+    "visit": {
+      "event": "000132",
+      "route": [
+        "Spojovací chodba z hlavní budovy do sousední budovy",
+        "Schody o podlaží níže",
+        "Nadia odemkla dveře laboratoře"
+      ],
+      "participants": [
+        "Rudolf",
+        "Kara",
+        "Daniel Mercer",
+        "Nadia Chen",
+        "Helena Ward"
+      ],
+      "observations": {
+        "ring_height_m_approx": 3,
+        "ring_surface": "Tmavý matný materiál bez viditelných šroubů, svarů nebo spojů",
+        "surrounding_equipment": [
+          "Měřicí přístroje",
+          "Konstrukce s elektromagnetickými cívkami"
+        ],
+        "disconnected_power_connectors_shown": true,
+        "independent_power_safety_verified": false
+      },
+      "origin_claim": "Helena tvrdí, že prstenec nevyrobili oni; okolní zařízení je jejich výroby.",
+      "activation": false
+    },
+    "transfer_sample": {
+      "event": "000132",
+      "description": "Kovový váleček odhadem 8 cm dlouhý, vyryté sériové číslo (hodnota dosud neopsána), nepravidelný vryp na jedné straně",
+      "storage_before": "Prosklená skříň",
+      "current_location": "Průhledná krabička na laboratorním stole",
+      "shown_by": "Helena Ward",
+      "observed": true,
+      "original_transfer_claim": "Helena osobně viděla objevení na DS-04 po vložení na DS-01; podle ní rozměry, hmotnost a povrchové poškození odpovídaly původnímu předmětu.",
+      "original_identity_verified": false,
+      "measurements_presented": false,
+      "independent_examination_done": false,
+      "handling_offered": true,
+      "acquired_by_player": false
+    },
+    "mechanism_testimony": {
+      "event": "000132",
+      "source": "Helena Ward",
+      "approximate_description": "Teleportace",
+      "physical_continuity_unknown": true,
+      "reconstruction_not_excluded": true,
+      "human_safety_unknown": true,
+      "reported_reason_for_rudolf_withdrawal": "Nelze vyloučit zánik člověka a vytvoření kopie.",
+      "confirmed_mechanism": null
+    }
   }
 }
