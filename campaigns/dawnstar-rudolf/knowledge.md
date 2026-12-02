@@ -140,3 +140,7 @@ Po představení Nadia uvedla, že o Rudolfovi již slyšela od Kary, ale osobn�
 ## Den 19, svědectví Nadie o době před projektem (event 000127)
 
 Po Rudolfově přiznání amnézie Nadia uvedla, že podle Kařina dřívějšího vyprávění se znali před projektem DAWNSTAR a Rudolf byl důvodem, proč Kara práci přijala. Nadia měla za to, že plánují odletět domů. Jde o přímé svědectví Nadie o dřívějším rozhovoru a její interpretaci, nikoli potvrzení typu vztahu či místa domova. Daniel sdělil, že oba ztroskotali a téměř tři týdny přežívají. Nadia zavolala Helenu a oznámila jí návrat Daniela a přítomnost Kary a Rudolfa. Hlas přislíbil osobní příchod na plochu, fyzické setkání ještě nenastalo. Implantát, archivní záznamy ani konvergence nebyly Nadie či Heleně odhaleny. Skupina stále u rampy.
+
+## Den 19, osobní setkání s Wardovou (event 000128)
+
+Helena Wardová přišla na přistávací plochu po Nadiině přivolání a oslovila Rudolfa a Karu jménem. Nadia jí sdělila havárie a amnézii. Helena uvedla, že ji Havel ještě před přesunem na DS-04 požádal o blokaci povolení k odletu obou; ona odmítla. Dle ní Rudolf jako jediný dokázal dokončit jeho experiment a Havel nechtěl přijmout jeho rozhodnutí skončit. Příčinu havárií nezná. Jde o její svědectví, skutečná blokace, motivy a příčina havárií neověřeny. Nabídla vysvětlení náplně projektu, dosud je nepodala. Skupina zůstává u rampy. OOC oprava eventu 000127: oba již dávno vědí o své společné minulosti, nové je pouze Nadie časové upřesnění a tvrzený důvod nástupu; přehnaná reakce Kary byla chyba DM, nikoli stopa.

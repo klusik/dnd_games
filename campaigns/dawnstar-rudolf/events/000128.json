@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 127,
+  "revision": 128,
+  "day": 19,
+  "type": "ward_arrival_and_departure_block_request",
+  "player_action": "K DM: Nechápu, proč je Kara překvapená, to, že jsme se znali, už přece jsme dávno pochopili oba.\n\nNo, tak čekáme.",
+  "dm_response": "Skupina na Rudolfův záměr počkala přibližně tři minuty na přistávací ploše. Z hlavní budovy vyšla žena odhadem kolem padesáti let, krátké prošedivělé vlasy, tmavá pracovní kombinéza. Přistoupila ke skupině a představené osoby oslovila: „Rudolfe! Karo!“ Jde o Helenu Wardovou dle návaznosti na Nadiino přivolání a její příchod; samostatná kontrola identity neprovedena. Nadia jí stručně sdělila havárie a problémy s pamětí obou. Helena: „Takže jste se z té planety vůbec nedostali.“ Poté uvedla: „Musím vám něco říct. Ještě před naším přesunem sem mě Havel požádal, abych zablokovala vaše povolení k odletu. Odmítla jsem. Neměl žádné oprávnění vás tady držet.“ Kara: „A proč nás tady chtěl držet?“ Helena: „Protože Rudolf byl jediný, kdo dokázal dokončit jeho experiment. A Havel nebyl ochotný přijmout, že se ho Rudolf rozhodl ukončit.“ Helena se obrátila k Rudolfovi: „Nevím, jestli má Havel něco společného s vašimi haváriemi. Ale jestli si skutečně nic nepamatuješ, bude nejlepší, když ti vysvětlím, na čem jsme tady vlastně pracovali.“ Jde o nové svědectví Wardové o konkrétním požadavku Havela na blokaci odletu a jejím odmítnutí; tvrzení o jeho motivaci, jedinečnosti Rudolfa a pravomoci je její výpověď, nikoli nezávisle ověřený fakt. Příčina havárií ani skutečná pozdější blokace odletu nepotvrzena. Helena zatím nepopsala vlastní experiment ani podstatu brány. Skupina zůstává u rampy, Δ-47 uvnitř lodi; žádné nové sdílení implantátu či archivních podkladů Heleně nebo Nadie, žádný přesun, hod, změna zdraví, inventáře či konvergence. Přibližně čtyři minuty celkem. DM uznal chybu v reakci Kary v eventu 000127. Rudolf i Kara již dlouho vědí, že se znali před haváriemi; nejde o nové odhalení. Nová informace z Nadie svědectví je pouze konkrétnější časové zařazení před DAWNSTAR a tvrzený důvod Kařina nástupu. Přehnané překvapení Kary není záměrná stopa ani nový výpadek paměti. Historický event zachován.",
+  "rolls": [],
+  "changes": [
+    "DM uznal chybu v reakci Kary v eventu 000127. Rudolf i Kara již dlouho vědí, že se znali před haváriemi; nejde o nové odhalení. Nová informace z Nadie svědectví je pouze konkrétnější časové zařazení před DAWNSTAR a tvrzený důvod Kařina nástupu. Přehnané překvapení Kary není záměrná stopa ani nový výpadek paměti. Historický event zachován.",
+    "Helena Wardová dorazila osobně na přistávací plochu, oslovila Rudolfa a Karu. Nadia jí sdělila havárie a problémy s pamětí.",
+    "Helena tvrdí, že ještě před přesunem personálu na DS-04 ji Havel požádal o blokaci povolení k odletu obou, ona odmítla; Havel dle ní neměl takovou pravomoc. Jako důvod uvádí Rudolfovu jedinečnou schopnost dokončit experiment a jeho rozhodnutí skončit. Příčinu havárií nezná; skutečná blokace či zavinění neověřeny.",
+    "Helena nabídla přímé vysvětlení náplně projektu, zatím je nepodala. Skupina stále na ploše, dron uvnitř. Bez hodu a změn mechanického stavu."
+  ],
+  "sources": [
+    "events/000101.json",
+    "events/000114.json",
+    "events/000117.json",
+    "events/000119.json",
+    "events/000126.json",
+    "events/000127.json",
+    "dm-style.md",
+    "OOC oprava hráče a nový fikční průběh aktuálního tahu"
+  ],
+  "correction_of": "000127"
+}

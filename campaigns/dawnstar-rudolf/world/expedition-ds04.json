@@ -33,7 +33,8 @@
     "kara": "Venku vedle Rudolfa u rampy",
     "mercer": "Venku vedle Nadie u rampy",
     "drone": "Uvnitř Jumperu",
-    "woman": "Nadia u rampy s komunikátorem, zavolala Helenu"
+    "woman": "Nadia u rampy s Danielem a Helenou",
+    "ward": "Venku na přistávací ploše u rampy s ostatními"
   },
   "inventory_ref": "inventories/expedition-ds03.json",
   "ramp_opened": true,
@@ -78,10 +79,10 @@
   "first_contact": {
     "event": "000123",
     "person_identified_by_mercer": "Nadia Chen",
-    "conversation": "Daniel informoval Nadiu, že jsou v pořádku; přivítali se objetím. Nadia: „Proboha, Danieli, já už myslela, že tě neuvidím.“ Poté se zeptala: „A koho jsi nám to přivezl?“ Nadia před představením oslovila Karu: „Karo? Ty jsi ještě na planetě?“ Daniel se nadechl k odpovědi, dosud nepromluvil. Rudolf se představil, Nadia uvedla, že znala jeho jméno od Kary, ale osobně ho dříve nepotkala. Vzpomněla na Kařin plán vyzvednout někoho na DS-01 a odletět z planety. Kara si rozhovor nepamatuje, Nadia žádá vysvětlení. Rudolf sdělil Nadie vlastní amnézii. Nadia tvrdí, že se s Karou znali před DAWNSTAR a Rudolf byl důvodem jejího nástupu; měla za to, že plánovali návrat domů. Daniel uvedl, že oba ztroskotali. Nadia zavolala Helenu, která přijde osobně.",
+    "conversation": "Daniel informoval Nadiu, že jsou v pořádku; přivítali se objetím. Nadia: „Proboha, Danieli, já už myslela, že tě neuvidím.“ Poté se zeptala: „A koho jsi nám to přivezl?“ Nadia před představením oslovila Karu: „Karo? Ty jsi ještě na planetě?“ Daniel se nadechl k odpovědi, dosud nepromluvil. Rudolf se představil, Nadia uvedla, že znala jeho jméno od Kary, ale osobně ho dříve nepotkala. Vzpomněla na Kařin plán vyzvednout někoho na DS-01 a odletět z planety. Kara si rozhovor nepamatuje, Nadia žádá vysvětlení. Rudolf sdělil Nadie vlastní amnézii. Nadia tvrdí, že se s Karou znali před DAWNSTAR a Rudolf byl důvodem jejího nástupu; měla za to, že plánovali návrat domů. Daniel uvedl, že oba ztroskotali. Nadia zavolala Helenu, která přijde osobně. Helena dorazila a uvedla Havelův požadavek na blokaci odletu, který odmítla; nabídla přímé vysvětlení projektu.",
     "rudolf_introduced": true,
     "kara_introduced": true,
-    "other_personnel_met": false,
+    "other_personnel_met": true,
     "external_conditions_checked_by": "Daniel Mercer",
     "external_conditions_measurements": null,
     "visual_reaction": {
@@ -138,7 +139,10 @@
       },
       "implant_disclosed": false,
       "archive_disclosed": false
-    }
+    },
+    "other_personnel_met_names": [
+      "Helena Ward"
+    ]
   },
   "ward_contact": {
     "event": "000127",
@@ -150,11 +154,26 @@
       "Kara Velinová přítomna",
       "Rudolf přítomen"
     ],
-    "memory_disclosed": false,
-    "crashes_disclosed": false,
+    "memory_disclosed": true,
+    "crashes_disclosed": true,
     "implant_disclosed": false,
     "response": "Dobře. Nikam je neposílej, přijdu za vámi osobně.",
     "arrival_promised": true,
-    "physical_arrival_observed": false
+    "physical_arrival_observed": true,
+    "arrival_event": "000128",
+    "appearance": "Žena odhadem kolem 50 let, krátké prošedivělé vlasy, tmavá pracovní kombinéza",
+    "disclosure_by": "Nadia Chen",
+    "identity_basis": "Příchod na Nadiino přivolání; samostatná kontrola identity neprovedena",
+    "personal_exchange": {
+      "event": "000128",
+      "greeting": "Rudolfe! Karo!",
+      "statement": "Havel před přesunem na DS-04 požádal Wardovou o zablokování povolení k odletu obou; odmítla, dle ní k zadržení neměl oprávnění.",
+      "reported_motivation": "Rudolf jediný dokázal dokončit Havelův experiment a rozhodl se jej ukončit.",
+      "actual_departure_block_verified": false,
+      "crash_cause_known": false,
+      "offer": "Vysvětlit, na čem pracovali",
+      "explanation_given": false,
+      "certainty": "Přímé svědectví NPC, skutečné motivy a pravomoci, příčiny havárií a případná pozdější blokace nezávisle neověřeny."
+    }
   }
 }
