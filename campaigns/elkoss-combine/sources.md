@@ -1,0 +1,2 @@
+# Zdroje a rozhodnutí
+Výchozí zadání DM: chat 2026-12-02, nová samostatná sci-fi kampaň, tři univerzitní přátelé a nečekané setkání v Elkoss Combine. Jména, věk, civilní profesní historie, vybavení, 32bodový systém, sedm atributů a mechanické role jsou hráčskou tvorbou k odsouhlasení DM. Mechaniky vycházejí z tradičního d20 jádra D&D 5e 2014, s výslovně popsanými domácími úpravami. Fallout je inspirace pro oddělené vnímání. Žádná událost z Dawnstar ani Mass Effect nebyla importována. Svět, skutečné důvody pozvání a další děj zůstávají DM.

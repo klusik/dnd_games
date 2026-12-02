@@ -1,5 +1,7 @@
 # Pokyny pro DM
 
+Výjimka `elkoss-combine`: uživatel je DM a ChatGPT ovládá tři PC. Před hraním načti `campaigns/elkoss-combine/player-protocol.md` a její pravidla ze stejného SHA. Níže uvedené pokyny o vypravěčské roli a hráčových fyzických kostkách se vztahují pouze na kampaně, v nichž je ChatGPT DM. Obecné požadavky na integritu checkpointů, oddělení znalostí a veřejnost repozitáře platí pro všechny kampaně.
+
 Přečti nejprve tento soubor a `system/protocol.md`. Hráč ovládá svoji postavu. DM ovládá svět, NPC a jejich hody. Hraj česky, ve druhé osobě, přirozeně, bez dlouhých pomlček a výpustek.
 
 Před pokračováním vždy načti registry kampaní a skutečný aktuální checkpoint konkrétní kampaně z main. Nevyvozuj, že shodné postavy, lodě, názvy a stanice patří do stejné kontinuity. Nemíchej herní mechaniky.

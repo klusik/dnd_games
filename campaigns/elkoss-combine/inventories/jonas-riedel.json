@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "campaign_id": "elkoss-combine",
+  "id": "jonas-riedel-inventory",
+  "kind": "inventory",
+  "owner": "jonas-riedel",
+  "items": [
+    {
+      "id": "jonas-riedel-phone",
+      "name": "Osobní komunikační terminál",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    },
+    {
+      "id": "jonas-riedel-tablet",
+      "name": "Pracovní tablet s veřejným firemním portfoliem",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    },
+    {
+      "id": "jonas-riedel-cards",
+      "name": "Vizitky Meridian Foundry",
+      "quantity": 10,
+      "status": "carried",
+      "source": "events/000000.json"
+    },
+    {
+      "id": "jonas-riedel-bag",
+      "name": "Aktovka s kopií pozvánky",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    },
+    {
+      "id": "jonas-riedel-wallet",
+      "name": "Doklady a osobní platební prostředek",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    }
+  ],
+  "notes": "Běžná civilní výbava. Žádné zbraně, zbroj ani automatická oprávnění. Přístup a kontrolu výbavy určuje DM."
+}

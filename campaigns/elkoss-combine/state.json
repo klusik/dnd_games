@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "layout_version": 2,
+  "campaign_id": "elkoss-combine",
+  "revision": 0,
+  "last_event": "000000",
+  "status": "active",
+  "language": "cs",
+  "roles": {
+    "dm": "Rudolf",
+    "players": "ChatGPT",
+    "mode": "human_dm_ai_party"
+  },
+  "scene": {
+    "day": 1,
+    "time": null,
+    "location": "Vstupní hala Elkoss Combine",
+    "system": null,
+    "planet": null,
+    "phase": "social",
+    "resume": "DM otevře scénu. Tři bývalí spolužáci nezávisle přicházejí na pozvání Elkoss Combine; pořadí příchodů, rozpoznání a interakce se odehrají až v herním tahu.",
+    "pending": null,
+    "certainty": "premise",
+    "source": "events/000000.json"
+  },
+  "character": {
+    "id": "party",
+    "sheet_ref": "characters/party.json"
+  },
+  "world": {
+    "assets": {},
+    "npcs": {},
+    "locations": {
+      "elkoss-lobby": {
+        "name": "Vstupní hala Elkoss Combine",
+        "details": null
+      }
+    },
+    "known_facts": [
+      "Elkoss Combine je největší výrobce zbraní v planetárním systému.",
+      "Kampaň je samostatná hard sci-fi kontinuita."
+    ]
+  },
+  "objectives": [
+    {
+      "id": "attend-invitation",
+      "title": "Dostavit se na jednání v Elkoss Combine",
+      "status": "active",
+      "source": "events/000000.json"
+    }
+  ],
+  "uncertainties": [
+    "Datum a čas, název planetárního systému a planety, podoba haly a skutečný důvod pozvánek určí DM.",
+    "Není potvrzeno, zda jsou postavy již zaměstnané, ani jejich budoucí pozice.",
+    "Žádná konkrétní spekulativní technologie zatím nebyla stanovena."
+  ]
+}

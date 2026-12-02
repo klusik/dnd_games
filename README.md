@@ -1,6 +1,6 @@
 # DnD Games
 
-Trvalé úložiště pro více nezávislých stolních RPG kampaní hraných s ChatGPT jako DM. Výchozím jazykem je čeština.
+Trvalé úložiště pro více nezávislých stolních RPG kampaní hraných s ChatGPT jako DM nebo jako hráčem. Výchozím jazykem je čeština.
 
 ## Spuštění a pokračování
 
@@ -15,6 +15,7 @@ Trvalé úložiště pro více nezávislých stolních RPG kampaní hraných s C
 | --- | --- | --- |
 | dawnstar-rudolf | Elite Dangerous: Dawnstar | Aktivní, modulární snapshot |
 | dawnstar-agent | Elite Dangerous: AGNT-06 | Importováno, samostatná kontinuita |
+| elkoss-combine | Elkoss Combine: Po deseti letech | Aktivní, uživatel DM, ChatGPT hraje tři PC |
 
 ## Git
 
@@ -25,3 +26,5 @@ Repozitář je veřejný. DM podklady, neodhalená tajemství a původní neprov
 Kontrola lokálně: `python3 tools/validate.py`. Testy: `python3 -m unittest discover -s tests`. Samotná hra nevyžaduje běžící server ani externí knihovny. GitHub konektor používá přímé čtení a zápis souborů.
 
 Pro Dawnstar Rudolf je připraven [prompt pro pokračování](campaigns/dawnstar-rudolf/resume-prompt.md), [audit rekonstrukce](campaigns/dawnstar-rudolf/audit.md) a [registr postav](campaigns/dawnstar-rudolf/characters/index.json). Odkazy v state.json jsou kanonické; moduly nečti všechny při každém tahu.
+
+Pro Elkoss Combine je připraven [přehled kampaně](campaigns/elkoss-combine/README.md) a [prompt pro pokračování](campaigns/elkoss-combine/resume-prompt.md).

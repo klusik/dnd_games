@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "campaign_id": "elkoss-combine",
+  "id": "elias-voss-inventory",
+  "kind": "inventory",
+  "owner": "elias-voss",
+  "items": [
+    {
+      "id": "elias-voss-phone",
+      "name": "Osobní komunikační terminál",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    },
+    {
+      "id": "elias-voss-notebook",
+      "name": "Papírový poznámkový blok",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    },
+    {
+      "id": "elias-voss-pen",
+      "name": "Propiska",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    },
+    {
+      "id": "elias-voss-bag",
+      "name": "Taška s pracovními podklady a kopií pozvánky",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    },
+    {
+      "id": "elias-voss-wallet",
+      "name": "Doklady a osobní platební prostředek",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    }
+  ],
+  "notes": "Běžná civilní výbava. Žádné zbraně, zbroj ani automatická oprávnění. Přístup a kontrolu výbavy určuje DM."
+}

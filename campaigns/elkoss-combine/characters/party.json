@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "campaign_id": "elkoss-combine",
+  "id": "party",
+  "kind": "party_sheet",
+  "name": "Tři bývalí spolužáci",
+  "controller": "ChatGPT",
+  "leader": null,
+  "members": [
+    {
+      "id": "elias-voss",
+      "sheet_ref": "characters/elias-voss.json"
+    },
+    {
+      "id": "noemi-laurent",
+      "sheet_ref": "characters/noemi-laurent.json"
+    },
+    {
+      "id": "jonas-riedel",
+      "sheet_ref": "characters/jonas-riedel.json"
+    }
+  ],
+  "shared_knowledge": [
+    "Společné studium a přátelství do absolvování před deseti lety."
+  ],
+  "party_formed_in_game": false,
+  "shared_resources": [],
+  "notes": "Každý člen má samostatný sheet, inventář, znalosti a rozhodovací pravomoc. Společný hráč neznamená telepatii."
+}

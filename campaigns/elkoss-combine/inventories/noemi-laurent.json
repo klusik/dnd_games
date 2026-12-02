@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "campaign_id": "elkoss-combine",
+  "id": "noemi-laurent-inventory",
+  "kind": "inventory",
+  "owner": "noemi-laurent",
+  "items": [
+    {
+      "id": "noemi-laurent-phone",
+      "name": "Osobní komunikační terminál",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    },
+    {
+      "id": "noemi-laurent-tablet",
+      "name": "Kreslicí tablet s portfoliem a stylusem",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    },
+    {
+      "id": "noemi-laurent-sketchbook",
+      "name": "Skicář",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    },
+    {
+      "id": "noemi-laurent-bag",
+      "name": "Malá taška s kopií pozvánky",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    },
+    {
+      "id": "noemi-laurent-wallet",
+      "name": "Doklady a osobní platební prostředek",
+      "quantity": 1,
+      "status": "carried",
+      "source": "events/000000.json"
+    }
+  ],
+  "notes": "Běžná civilní výbava. Žádné zbraně, zbroj ani automatická oprávnění. Přístup a kontrolu výbavy určuje DM."
+}

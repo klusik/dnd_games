@@ -18,6 +18,15 @@
       "language": "cs",
       "status": "archived_pending_selection",
       "path": "campaigns/dawnstar-agent"
+    },
+    {
+      "id": "elkoss-combine",
+      "title": "Elkoss Combine: Po deseti letech",
+      "player_character": "Elias Voss, Noemi Laurent, Jonas Riedel",
+      "role": "human_dm_ai_party",
+      "language": "cs",
+      "status": "active",
+      "path": "campaigns/elkoss-combine"
     }
   ],
   "default_campaign": "dawnstar-rudolf"
