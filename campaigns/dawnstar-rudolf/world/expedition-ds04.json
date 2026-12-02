@@ -29,11 +29,11 @@
     "other_personnel_verified": false
   },
   "positions": {
-    "rudolf": "V přijímací laboratoři, obchází prstenec v bezpečné vzdálenosti a prohlíží okolní techniku.",
+    "rudolf": "V přijímací laboratoři po prohlídce okolních měřicích přístrojů; Nadia nabízí záznam experimentu.",
     "kara": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
     "mercer": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
-    "woman": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
-    "ward": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
+    "woman": "Nadia u Rudolfa, nabízí předložení záznamu",
+    "ward": "Helena u laboratorního stolu s krabičkou",
     "drone": "Uvnitř Jumperu na přistávací ploše DS-04"
   },
   "inventory_ref": "inventories/expedition-ds03.json",
@@ -318,7 +318,7 @@
     },
     "instrumentation_survey": {
       "event": "000133",
-      "status": "pending",
+      "status": "completed",
       "observations": [
         "Elektromagnetické cívky po obvodu",
         "Optické senzory namířené do středu prstence",
@@ -328,7 +328,61 @@
       "nadia_statement": "Měřicí technika oddělena od řízení experimentu kvůli záznamu změn i při vypnutém řídicím zařízení.",
       "independent_verification": false,
       "activation": false,
-      "sample_handled": false
+      "sample_handled": false,
+      "result_event": "000134",
+      "roll": {
+        "actor": "rudolf",
+        "skill": "Technology",
+        "dice": "1d20",
+        "roll": 17,
+        "modifier": 6,
+        "total": 23,
+        "outcome": "strong_success",
+        "result": "Rozpoznány funkce měřicí a řídicí infrastruktury a jejich vzájemný účel; lidské vybavení zjevně slouží ke stimulaci prstence, pozorování a synchronizaci měření. V dostupném vybavení žádný rozpoznaný lidský systém pro atomární rekonstrukci."
+      },
+      "instruments": [
+        {
+          "name": "Elektromagnetické cívky",
+          "function": "Vytváření řízeného pole kolem prstence"
+        },
+        {
+          "name": "Magnetometry",
+          "function": "Měření intenzity a změn magnetického pole"
+        },
+        {
+          "name": "Optické senzory a rychloběžné kamery",
+          "function": "Záznam okamžiku objevení předmětu"
+        },
+        {
+          "name": "Gravimetrická měřicí platforma",
+          "function": "Sledování změn hmotnosti v přijímacím prostoru"
+        },
+        {
+          "name": "Spektrometr a mikroskop",
+          "function": "Analýza materiálu a struktury vzorků"
+        },
+        {
+          "name": "Přesná časová reference",
+          "function": "Porovnání časového průběhu mezi DS-01 a DS-04"
+        }
+      ],
+      "layout_interpretation": "Dvě oddělené skupiny rozvaděčů, nezávislý záznam a řídicí soustava; lidská technika slouží ke stimulaci a pozorování prstence.",
+      "mechanism_inference": "Samotný přenos zřejmě zajišťuje prstenec nebo s ním spojená technologie; v dostupném vybavení nerozpoznán lidský systém atomární rekonstrukce.",
+      "mechanism_verified": false,
+      "diagram_certainty": "Orientační, nikoli přesný půdorys.",
+      "resonant_recall_used": false,
+      "elapsed_minutes_approx": 6
+    },
+    "experiment_record_offer": {
+      "event": "000134",
+      "reported_by": "Nadia Chen",
+      "reported_scope": "Kompletní záznam prvního úspěšného experimentu včetně měření vysílací a přijímací komory",
+      "view_without_ring_activation_reported": true,
+      "offered": true,
+      "accepted": false,
+      "opened": false,
+      "contents": null,
+      "completeness_verified": false
     }
   }
 }

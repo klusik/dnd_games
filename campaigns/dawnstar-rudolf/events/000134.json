@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 133,
+  "revision": 134,
+  "day": 19,
+  "type": "receiving_lab_instrumentation_survey_result",
+  "player_action": "Hod 17",
+  "dm_response": "Rudolf vyhodnotil čekající Technology: 17 na kostce +6 =23, výrazný úspěch. Resonant Recall nevyužil ani nevyčerpal. Během několika minut se zorientoval v zapojení podle označení modulů a vedení kabeláže. Většinu přístrojů technicky zná, bez obnovené konkrétní autobiografické vzpomínky. Rozpoznal: Elektromagnetické cívky: Vytváření řízeného pole kolem prstence; Magnetometry: Měření intenzity a změn magnetického pole; Optické senzory a rychloběžné kamery: Záznam okamžiku objevení předmětu; Gravimetrická měřicí platforma: Sledování změn hmotnosti v přijímacím prostoru; Spektrometr a mikroskop: Analýza materiálu a struktury vzorků; Přesná časová reference: Porovnání časového průběhu mezi DS-01 a DS-04. Orientační schéma v herním výstupu není přesným zaměřeným půdorysem. Ze zjevné funkce lidského zařízení odvodil, že se jedná o infrastrukturu pro stimulaci prstence a sledování jeho reakcí, zatímco vlastní přenos zřejmě zajišťuje prstenec nebo technologie s ním spojená. V dostupném vybavení nerozpoznal lidský systém schopný atomární rekonstrukce předmětu. Toto je technická interpretace pozorované dispozice, nikoli průkaz mechanismu přenosu, nepřítomnosti jiných systémů či úplné energetické izolace. Nadia přistoupila k Rudolfovi: „Vidím, že se v tom docela dobře orientuješ. Máme uložený kompletní záznam toho úspěšného experimentu, včetně měření z vysílací i přijímací komory. Můžu ti ukázat přímo jeho průběh. Kvůli tomu nemusíme prstenec vůbec zapínat.“ Jde o její tvrzení a nabídku, záznam dosud neotevřen, úplnost ani obsah neověřeny. Helena nechává krabičku s válečkem na stole. Rudolf vzorek zatím nezkoumal ani s ním nemanipuloval. Všech pět lidí zůstává v přijímací laboratoři, Δ-47 uvnitř Jumperu. Přibližně šest minut. Žádné zapnutí, nový přenos, změna zdraví, inventáře, implantátu, paměti nebo konvergence.",
+  "rolls": [
+    {
+      "actor": "rudolf",
+      "skill": "Technology",
+      "dice": "1d20",
+      "roll": 17,
+      "modifier": 6,
+      "total": 23,
+      "outcome": "strong_success",
+      "result": "Rozpoznány funkce měřicí a řídicí infrastruktury a jejich vzájemný účel; lidské vybavení zjevně slouží ke stimulaci prstence, pozorování a synchronizaci měření. V dostupném vybavení žádný rozpoznaný lidský systém pro atomární rekonstrukci."
+    }
+  ],
+  "changes": [
+    "Vyhodnocen čekající Technology 17+6=23, výrazný úspěch. Pending uzavřen, Resonant Recall zůstává dostupný a žádný další bonus nepřičten.",
+    "Rudolf rozpoznal cívky, magnetometry, optické senzory a rychloběžné kamery, gravimetrickou platformu, spektrometr, mikroskop a přesnou časovou referenci. Získal přehled jejich účelu a funkce, bez aktivního měření či zapnutí.",
+    "Technická interpretace: lidské vybavení stimuluje a monitoruje prstenec, samotný přenos zřejmě zajišťuje prstenec nebo přidružená technologie. V dostupném vybavení není rozpoznán systém atomární rekonstrukce. Mechanismus a úplná bezpečnost neověřeny.",
+    "Nadia nabídla předložit záznam úspěšného experimentu s měřeními obou komor bez aktivace prstence. Záznam dosud neotevřen. Helena ponechala vzorek na stole, samostatná prohlídka zatím neprovedena.",
+    "Přibližně šest minut, bez mechanických změn či aktivace zařízení."
+  ],
+  "sources": [
+    "events/000132.json",
+    "events/000133.json",
+    "characters/rudolf.json",
+    "rules.md",
+    "Nový fikční průběh aktuálního tahu a skutečný hráčův hod"
+  ],
+  "correction_of": null
+}

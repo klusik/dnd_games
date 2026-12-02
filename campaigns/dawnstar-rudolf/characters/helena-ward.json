@@ -70,9 +70,10 @@
     "Den 19, event 000129: Rudolf požádal o rozhovor uvnitř, protože se na ploše necítí bezpečně. Helena skupinu zavedla do zasedací místnosti a zeptala se na poslední vzpomínky.",
     "Den 19, event 000130: Rudolf popsal střípky výcviku a běžné znalosti při ztrátě identity. Kara při otázce prozradila, že s Rudolfem zprovoznili DS-01. Přesný stav, průběh reaktivace, implantát a archiv nebyly sděleny.",
     "Den 19, event 000131: Rudolf před přítomnými sdělil hibernaci DS-01, biometricky autorizovaný SEED REBOOT, zahájení Phase 1, setkání s Danielem a obnovu synchronizace před příletem. Nesdělil implantát ani archiv.",
-    "Den 19, event 000132: Rudolf požádal o objasnění teleportace a schválil prohlídku. Helena vysvětlila nejasnou kontinuitu hmoty a nabídla prohlídku vzorku. Zatím žádná manipulace ani test."
+    "Den 19, event 000132: Rudolf požádal o objasnění teleportace a schválil prohlídku. Helena vysvětlila nejasnou kontinuitu hmoty a nabídla prohlídku vzorku. Zatím žádná manipulace ani test.",
+    "Den 19, event 000134: Rudolf prohlédl měřicí vybavení, Nadia nabídla předložit záznam původního experimentu bez aktivace prstence. Záznam ani vzorek zatím nebyly samostatně zkoumány. Rudolf technické závěry výslovně nesdělil."
   ],
-  "current_activity": "V přijímací laboratoři DS-04, předložila kovový váleček v krabičce na stole, nabídla jeho prohlídku.",
+  "current_activity": "U laboratorního stolu v přijímací laboratoři, ponechala vzorek Rudolfovi k prohlídce; Nadia nabízí záznam.",
   "sheet_provenance": {
     "identity": "events/000053.json, 000114, 000117, 000128",
     "observed_appearance": "events/000128.json",
