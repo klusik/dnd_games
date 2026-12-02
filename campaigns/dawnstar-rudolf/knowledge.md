@@ -148,3 +148,7 @@ Helena Wardová přišla na přistávací plochu po Nadiině přivolání a oslo
 ## Den 19, zasedací místnost DS-04 (event 000129)
 
 Na Rudolfovu žádost přesunula Helena rozhovor z přistávací plochy do menší zasedací místnosti hlavní budovy. Přítomni Rudolf, Kara, Daniel, Nadia a Helena. Helena se ptá na poslední vzpomínky obou. Δ-47 zůstává uvnitř Jumperu; další části stanice nebyly prozkoumány. OOC profil Heleny a dodaný portrét přidány do registru postav.
+
+## Den 19, Helena vysvětluje bránu (event 000130)
+
+Podle Helenina přímého svědectví byl DAWNSTAR původně terraformační výzkum. Pod povrchem poblíž DS-01 našli uměle vytvořenou strukturu starší než jejich přílet, reagující na určité biologické a EM podněty. Havel zkoumal rozhraní s lidskou nervovou soustavou, do této práce se dle ní zapojil Rudolf. Brána je fyzické zařízení; Helena tvrdí, že osobně viděla přemístění neživého předmětu mezi dvěma oddělenými komorami. Mechanismus nevysvětlen. Další experiment měl zahrnovat živého člověka, Rudolf odmítl pokračovat pro nedostatečné výsledky, Havel jej přemlouval a Helena schválila ukončení účasti. SEED podle ní obnovuje infrastrukturu, otevření brány je samostatná operace. Kara zmínila zprovoznění DS-01, Helena se ptá na její stav. Jde o svědectví NPC, nezávislé ověření a příčina havárií dosud chybí. Žádná nová konvergence, implantát či archiv Heleně nebyly výslovně odhaleny.

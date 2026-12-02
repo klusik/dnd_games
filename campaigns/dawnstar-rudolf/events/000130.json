@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 129,
+  "revision": 130,
+  "day": 19,
+  "type": "ward_explains_dawnstar_gate",
+  "player_action": "Poté, co se usadíme, „naposledy? Naposledy prakticky nic moc, tedy co se historie tohoto místa týče, pamatuji si střípky svého výcviku a takové ty běžné vzpomínky na svět, ale vlastně pořádně ne svoji identitu ani. Nevím, jak Kara tedy.“",
+  "dm_response": "Rudolf se po usazení vyjádřil, že si pamatuje střípky výcviku a běžné znalosti světa, ale prakticky nic z historie místa ani vlastní identity, rozsah Kařiných vzpomínek ponechal na ní. Helena: „Dobře. Nebudu tedy předpokládat, že znáte cokoliv z původního zadání projektu.“ Nadia přinesla několik sklenic vody a posadila se vedle Daniela. Helena vysvětlila: DAWNSTAR původně výzkum terraformace, při průzkumu pod povrchem poblíž DS-01 objevili uměle vytvořenou strukturu, podle ní starší než jejich přílet. Havel zjistil reakci struktury na určité biologické a elektromagnetické podněty a začal zkoumat rozhraní mezi lidskou nervovou soustavou a touto technologií; v této fázi se dle ní Rudolf zapojil. Kara se zeptala na bránu. Helena: „Je to skutečné fyzické zařízení. Při jednom experimentu jsme dokázali přemístit neživý předmět mezi dvěma oddělenými komorami. Byla jsem u toho. Jakým způsobem se to stalo, jsme ale nedokázali vysvětlit.“ Helena dále tvrdí, že další experiment měl zahrnovat živého člověka; Rudolf odmítl pokračovat, protože výsledky považoval za nedostatečné, Havel jej přemlouval a Rudolf požádal o ukončení účasti v projektu, což Helena schválila. Kara: „A když jsme zprovoznili DS-01, otevřeli jsme tím tu bránu?“ Helena: „Ne. SEED obnovuje infrastrukturu, která je k jejímu provozu potřebná. Samotné otevření brány je samostatná operace.“ Helena se zarazila: „Počkej. Vy jste byli na DS-01? V jakém stavu jste ji našli?“ Jde o první konkrétní vysvětlení brány a účelu experimentu z Helenina svědectví, s rozlišením její osobní přítomnosti u přemístění neživého předmětu od ostatních tvrzení; skutečný mechanismus, původ struktury, parametry experimentu a příčina havárií dosud neověřeny. Žádný živý subjekt nebyl podle této výpovědi potvrzen jako přenesený, nikdo nyní bránu neotevřel. Helena se od Kary dozvěděla, že byli na DS-01 a zprovoznili ji, zatím nezná přesný stav, průběh SEED_REBOOT ani úplný archiv, implantát a binární vzpomínky jí nikdo výslovně nesdělil. Nadia, Daniel a Kara přítomni a slyšeli vysvětlení. Helena se napila vody, Rudolfova konzumace nezaznamenána. Přibližně tři minuty, bez hodu, přesunu nebo mechanické změny.",
+  "rolls": [],
+  "changes": [
+    "Rudolf popsal zachované střípky výcviku a běžné znalosti světa při ztrátě autobiografické identity. Nejde o novou změnu jeho paměti.",
+    "Helena popsala původní terraformační výzkum, nalezenou strukturu poblíž DS-01, Havelův vývoj nervového rozhraní a Rudolfovo zapojení. Podle jejího osobního svědectví proběhl přenos neživého předmětu mezi dvěma oddělenými komorami.",
+    "Helena tvrdí, že následující experiment měl zahrnovat člověka a Rudolf odmítl pokračovat pro nedostatečné výsledky; proto schválila jeho odchod. Zatím neověřeno nezávislými záznamy.",
+    "Na Kařinu otázku Helena uvedla, že aktivace SEED není otevřením brány, to je samostatná operace. Kara tím sdělila zprovoznění DS-01. Helena žádá popis jejího stavu.",
+    "Nadia přinesla vodu, Helena se napila. Hráčova spotřeba nepotvrzena. Bez hodu, přesunu, změny zdraví, inventáře či implantátu."
+  ],
+  "sources": [
+    "events/000096.json",
+    "events/000101.json",
+    "events/000117.json",
+    "events/000119.json",
+    "events/000128.json",
+    "events/000129.json",
+    "history.md",
+    "Nové přímé svědectví Heleny v tomto tahu"
+  ],
+  "correction_of": null
+}

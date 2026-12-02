@@ -172,9 +172,10 @@
       "actual_departure_block_verified": false,
       "crash_cause_known": false,
       "offer": "Vysvětlit, na čem pracovali",
-      "explanation_given": false,
+      "explanation_given": true,
       "certainty": "Přímé svědectví NPC, skutečné motivy a pravomoci, příčiny havárií a případná pozdější blokace nezávisle neověřeny.",
-      "meeting_moved_inside": true
+      "meeting_moved_inside": true,
+      "explanation_event": "000130"
     }
   },
   "interior_entered": true,
@@ -197,6 +198,40 @@
       "Helena Ward"
     ],
     "first_question": "Co přesně si pamatujete naposledy vy dva?",
-    "other_areas_explored": false
+    "other_areas_explored": false,
+    "seated": true,
+    "water_brought_by": "Nadia Chen",
+    "rudolf_water_consumed": null,
+    "latest_exchange": {
+      "event": "000130",
+      "rudolf_memory_self_report": "Střípky výcviku a běžné znalosti světa, bez pořádné vzpomínky na vlastní identitu nebo historii tohoto místa.",
+      "ward_explanation": {
+        "source": "Helena Ward",
+        "event": "000130",
+        "original_project": "Výzkum možností terraformace",
+        "structure_location": "Pod povrchem poblíž DS-01",
+        "structure_origin_claim": "Uměle vytvořená struktura starší než přílet personálu; původ neznámý.",
+        "response": "Určité biologické a elektromagnetické podněty",
+        "havel_research": "Rozhraní mezi lidskou nervovou soustavou a nalezenou technologií",
+        "rudolf_role_claim": "Zapojil se při vývoji rozhraní.",
+        "gate": "Skutečné fyzické zařízení",
+        "witnessed_experiment": "Podle vlastního svědectví osobně viděla přemístění neživého předmětu mezi dvěma oddělenými komorami; mechanismus neobjasněn.",
+        "planned_followup": "Experiment s živým člověkem",
+        "withdrawal": "Rudolf odmítl pokračovat s ohledem na nedostatečné výsledky, Havel jej přemlouval, Wardová schválila ukončení účasti.",
+        "seed_distinction": "SEED obnovuje infrastrukturu potřebnou k provozu brány; otevření je samostatná operace.",
+        "certainty": "Přímé svědectví NPC, nikoli nezávislé ověření původu, mechanismu, úplnosti experimentů nebo příčin havárií."
+      },
+      "heard_by": [
+        "Rudolf",
+        "Kara",
+        "Daniel Mercer",
+        "Nadia Chen"
+      ],
+      "ds01_reactivation_disclosed_by": "Kara",
+      "ward_last_question": "Vy jste byli na DS-01? V jakém stavu jste ji našli?",
+      "implant_disclosed": false,
+      "archive_disclosed": false,
+      "convergence_started": false
+    }
   }
 }

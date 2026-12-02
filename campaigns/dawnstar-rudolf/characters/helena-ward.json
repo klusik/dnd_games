@@ -47,17 +47,39 @@
       "event": "000128",
       "description": "Osobně tvrdila, že odmítla Havelův požadavek na zablokování povolení k odletu Rudolfa a Kary. Příčinu jejich havárií nezná.",
       "certainty": "npc_claim"
+    },
+    {
+      "event": "000130",
+      "description": "Podala konkrétní vysvětlení brány, tvrdí, že osobně viděla experiment přenosu neživého předmětu mezi dvěma oddělenými komorami. O dalších tvrzeních viz zasedací místnost DS-04.",
+      "certainty": "npc_claim"
     }
   ],
   "knowledge": [
     "Den 19, event 000127: Nadia ji rádiem informovala o návratu Daniela a přítomnosti Kary a Rudolfa.",
     "Den 19, event 000128: Nadia jí osobně sdělila havárie a problémy s pamětí obou. Helena nabídla vysvětlení projektu.",
-    "Den 19, event 000129: Rudolf požádal o rozhovor uvnitř, protože se na ploše necítí bezpečně. Helena skupinu zavedla do zasedací místnosti a zeptala se na poslední vzpomínky."
+    "Den 19, event 000129: Rudolf požádal o rozhovor uvnitř, protože se na ploše necítí bezpečně. Helena skupinu zavedla do zasedací místnosti a zeptala se na poslední vzpomínky.",
+    "Den 19, event 000130: Rudolf popsal střípky výcviku a běžné znalosti při ztrátě identity. Kara při otázce prozradila, že s Rudolfem zprovoznili DS-01. Přesný stav, průběh reaktivace, implantát a archiv nebyly sděleny."
   ],
-  "current_activity": "V zasedací místnosti DS-04 čeká na popis posledních vzpomínek Rudolfa a Kary.",
+  "current_activity": "Sedí v zasedací místnosti DS-04, právě vysvětlila původ projektu a bránu. Ptá se na stav DS-01 při návštěvě Rudolfa a Kary.",
   "sheet_provenance": {
     "identity": "events/000053.json, 000114, 000117, 000128",
     "observed_appearance": "events/000128.json",
     "statistics": "Dosud nestanoveny, žádná vymyšlená HP, AC ani skilly."
+  },
+  "public_testimony": {
+    "source": "Helena Ward",
+    "event": "000130",
+    "original_project": "Výzkum možností terraformace",
+    "structure_location": "Pod povrchem poblíž DS-01",
+    "structure_origin_claim": "Uměle vytvořená struktura starší než přílet personálu; původ neznámý.",
+    "response": "Určité biologické a elektromagnetické podněty",
+    "havel_research": "Rozhraní mezi lidskou nervovou soustavou a nalezenou technologií",
+    "rudolf_role_claim": "Zapojil se při vývoji rozhraní.",
+    "gate": "Skutečné fyzické zařízení",
+    "witnessed_experiment": "Podle vlastního svědectví osobně viděla přemístění neživého předmětu mezi dvěma oddělenými komorami; mechanismus neobjasněn.",
+    "planned_followup": "Experiment s živým člověkem",
+    "withdrawal": "Rudolf odmítl pokračovat s ohledem na nedostatečné výsledky, Havel jej přemlouval, Wardová schválila ukončení účasti.",
+    "seed_distinction": "SEED obnovuje infrastrukturu potřebnou k provozu brány; otevření je samostatná operace.",
+    "certainty": "Přímé svědectví NPC, nikoli nezávislé ověření původu, mechanismu, úplnosti experimentů nebo příčin havárií."
   }
 }
