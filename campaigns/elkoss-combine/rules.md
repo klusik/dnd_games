@@ -63,3 +63,6 @@ Milestone podle DM, bez automatického levelování za uplynutý den. Další ú
 
 ## Realismus a hranice
 Výchozí je fyzika, fyziologie, technika, omezený čas, energie, informace, latence, logistika a lidská omylnost. Spekulativní prvky povoluje DM a mají konzistentní limity. Žádná automatická nadsvětelná doprava, mimozemšťané, umělá gravitace nebo štíty nejsou dosud součástí kánonu. Název Elkoss Combine nepřenáší lore Mass Effect. Neznámé údaje jsou null; domněnka není fakt. Přednost má DM a potvrzený herní stav.
+
+## Samostatné univerzum
+Elkoss Combine je vlastní fiktivní sci-fi svět DM. Fallout, Elite Dangerous, Mass Effect ani jiná existující univerza nejsou jeho kánonem. DM může přebírat jejich názvy, technologie, estetiku a jiné jednotlivé prvky, ale jejich význam a vlastnosti v této kampani určuje výhradně DM. Shodný název neimplikuje shodnou historii, fyziku, technologii, organizaci, geografii, postavy ani události. Nepoužívej znalosti cizího lore jako znalosti PC ani jako zdroj světových skutečností bez potvrzení DM.
