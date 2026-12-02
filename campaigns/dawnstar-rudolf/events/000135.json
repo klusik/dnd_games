@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 134,
+  "revision": 135,
+  "day": 19,
+  "type": "receiving_lab_general_survey",
+  "player_action": "„Zkusíme se tu trošku porozhlédnout, jestli to nevadí,“ řeknu Heleně.",
+  "dm_response": "Rudolf požádal o možnost porozhlédnout se. Helena souhlasila s podmínkou nic nepřipojovat k napájení. Kara zamířila ke stolu se vzorky, Daniel s Nadiou diskutují o měřicí soustavě. Rudolf při obcházení pozoroval řídicí pracoviště se třemi stanicemi, displejem a prosklenou stěnou, analytickou část s přístroji a označenými vzorky, místnost BIOLOGICAL PREPARATION za prosklenými dveřmi s lehátkem, monitorem životních funkcí a uzavřenými přepravními boxy, otevřené technické zázemí s moduly, nářadím a průmyslovými součástkami potenciálně využitelnými pro Jumper. Kompatibilita neověřena. Helena nebrání prohlídce. Žádné otevření boxů, vstup do biologické místnosti, manipulace, měření, aktivace, získání předmětů ani hod. Přibližně dvě minuty.",
+  "rolls": [],
+  "changes": [
+    "Rudolf požádal o možnost porozhlédnout se. Helena souhlasila s podmínkou nic nepřipojovat k napájení. Kara zamířila ke stolu se vzorky, Daniel s Nadiou diskutují o měřicí soustavě. Rudolf při obcházení pozoroval řídicí pracoviště se třemi stanicemi, displejem a prosklenou stěnou, analytickou část s přístroji a označenými vzorky, místnost BIOLOGICAL PREPARATION za prosklenými dveřmi s lehátkem, monitorem životních funkcí a uzavřenými přepravními boxy, otevřené technické zázemí s moduly, nářadím a průmyslovými součástkami potenciálně využitelnými pro Jumper. Kompatibilita neověřena. Helena nebrání prohlídce. Žádné otevření boxů, vstup do biologické místnosti, manipulace, měření, aktivace, získání předmětů ani hod. Přibližně dvě minuty."
+  ],
+  "sources": [
+    "events/000132.json",
+    "events/000134.json",
+    "Nový fikční průběh aktuálního tahu"
+  ],
+  "correction_of": null
+}

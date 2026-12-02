@@ -73,7 +73,7 @@
     "Den 19, event 000132: Rudolf požádal o objasnění teleportace a schválil prohlídku. Helena vysvětlila nejasnou kontinuitu hmoty a nabídla prohlídku vzorku. Zatím žádná manipulace ani test.",
     "Den 19, event 000134: Rudolf prohlédl měřicí vybavení, Nadia nabídla předložit záznam původního experimentu bez aktivace prstence. Záznam ani vzorek zatím nebyly samostatně zkoumány. Rudolf technické závěry výslovně nesdělil."
   ],
-  "current_activity": "U laboratorního stolu v přijímací laboratoři, ponechala vzorek Rudolfovi k prohlídce; Nadia nabízí záznam.",
+  "current_activity": "Umožnila Rudolfovi prohlídku laboratoře s podmínkou nic nepřipojovat k napájení.",
   "sheet_provenance": {
     "identity": "events/000053.json, 000114, 000117, 000128",
     "observed_appearance": "events/000128.json",

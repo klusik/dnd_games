@@ -29,10 +29,10 @@
     "other_personnel_verified": false
   },
   "positions": {
-    "rudolf": "V přijímací laboratoři po prohlídce okolních měřicích přístrojů; Nadia nabízí záznam experimentu.",
-    "kara": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
-    "mercer": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
-    "woman": "Nadia u Rudolfa, nabízí předložení záznamu",
+    "rudolf": "Obchází přijímací laboratoř",
+    "kara": "U stolu se vzorky",
+    "mercer": "S Nadiou u měřicí soustavy",
+    "woman": "S Danielem u měřicí soustavy",
     "ward": "Helena u laboratorního stolu s krabičkou",
     "drone": "Uvnitř Jumperu na přistávací ploše DS-04"
   },
@@ -383,6 +383,19 @@
       "opened": false,
       "contents": null,
       "completeness_verified": false
+    },
+    "general_survey": {
+      "event": "000135",
+      "permission": "Helena souhlasí s prohlídkou bez připojování napájení",
+      "areas": [
+        "Řídicí pracoviště: tři stanice, displej, prosklená stěna",
+        "Analytická část: laboratorní stoly, mikroskop, spektrometr, označené vzorky",
+        "BIOLOGICAL PREPARATION: prosklené dveře, lehátko, monitor životních funkcí, uzavřené přepravní boxy",
+        "Technické zázemí: otevřený servisní prostor, moduly, nářadí, průmyslové součástky"
+      ],
+      "detailed_search": false,
+      "parts_compatibility_verified": false,
+      "activation": false
     }
   }
 }
