@@ -26,6 +26,11 @@
       "id": "gamma-six",
       "role": "embedded_npc",
       "sheet_ref": "characters/gamma-six.json"
+    },
+    {
+      "id": "helena-ward",
+      "role": "npc",
+      "sheet_ref": "characters/helena-ward.json"
     }
   ],
   "archive_ref": "characters/archival.json",

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "id": "helena-ward",
+  "kind": "character_sheet",
+  "name": "Dr. Helena Ward",
+  "role": "Vedoucí stanice DS-03, nyní přítomna na DS-04",
+  "personnel_id": "P-001",
+  "species": "Human",
+  "age": null,
+  "apparent_age_approx": 50,
+  "appearance": "Krátké prošedivělé vlasy, tmavá pracovní kombinéza.",
+  "portrait_ref": "characters/portraits/helena-ward.webp",
+  "portrait_source": "OOC referenční portrét vytvořený pro kampaň a dodaný hráčem v konverzaci. Není samostatným herním důkazem.",
+  "portrait_metadata": {
+    "format": "webp",
+    "width": 1122,
+    "height": 1402,
+    "size_bytes": 82466,
+    "git_blob_sha": "49a3bd2d99ae18d0316c20d2f15055490e58b90e",
+    "original_uploaded_bytes_preserved": true
+  },
+  "location": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
+  "health": null,
+  "hp": null,
+  "ac": null,
+  "level": null,
+  "xp": null,
+  "attributes": null,
+  "skills": null,
+  "inventory_ref": null,
+  "conditions": null,
+  "known_background": "V lokálním personálním registru DS-03 uvedena jako Station Supervisor / Administration. Přesun na DS-04 podle nalezené přepravní dokumentace, osobně potkána na přistávací ploše.",
+  "relationship": "Rudolfa a Karu oslovila jménem před bližším vysvětlením jejich situace. Povahu předchozího vztahu nelze zatím určit.",
+  "known_actions": [
+    {
+      "event": "000114",
+      "description": "V autorizačním profilu označena jako schvalující pozastavení personálních oprávnění při zachování R-CLASS.",
+      "certainty": "archive_claim"
+    },
+    {
+      "event": "000117",
+      "description": "Podle nalezeného stanoviska vyhověla žádosti Rudolfa o ukončení operačních povinností a zamítla opětovné nasazení bez nového souhlasu.",
+      "certainty": "archive_claim"
+    },
+    {
+      "event": "000128",
+      "description": "Osobně tvrdila, že odmítla Havelův požadavek na zablokování povolení k odletu Rudolfa a Kary. Příčinu jejich havárií nezná.",
+      "certainty": "npc_claim"
+    }
+  ],
+  "knowledge": [
+    "Den 19, event 000127: Nadia ji rádiem informovala o návratu Daniela a přítomnosti Kary a Rudolfa.",
+    "Den 19, event 000128: Nadia jí osobně sdělila havárie a problémy s pamětí obou. Helena nabídla vysvětlení projektu.",
+    "Den 19, event 000129: Rudolf požádal o rozhovor uvnitř, protože se na ploše necítí bezpečně. Helena skupinu zavedla do zasedací místnosti a zeptala se na poslední vzpomínky."
+  ],
+  "current_activity": "V zasedací místnosti DS-04 čeká na popis posledních vzpomínek Rudolfa a Kary.",
+  "sheet_provenance": {
+    "identity": "events/000053.json, 000114, 000117, 000128",
+    "observed_appearance": "events/000128.json",
+    "statistics": "Dosud nestanoveny, žádná vymyšlená HP, AC ani skilly."
+  }
+}

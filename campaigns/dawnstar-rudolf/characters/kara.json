@@ -5,7 +5,7 @@
   "kind": "character_sheet",
   "portrait_ref": "characters/portraits/kara.webp",
   "portrait_source": "OOC referenční ilustrace dodaná hráčem, nikoli herní důkaz.",
-  "location": "Gliese 5206 c, DS-04, přistávací plocha u rampy Jumperu",
+  "location": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
   "role": "Spojenkyně, analýza biologických vzorků",
   "relationship": "Vzájemná důvěra, společná historie; samostatná osobnost",
   "health": null,
@@ -88,7 +88,8 @@
     "Den 19, event 000125: Nadia ji před představením oslovila „Karo? Ty jsi ještě na planetě?“ a poté se podívala na Rudolfa. Kara překvapeně zamrkala. Důvod Nadiiny otázky a její znalost Rudolfa neobjasněny. Daniel dosud neodpověděl.",
     "Den 19, event 000126: Nadia uvedla, že o Rudolfovi několikrát slyšela od Kary, osobně se s ním nesetkala. Před přesunem personálu na DS-04 jí Kara údajně sdělila plán návratu na DS-01 někoho vyzvednout a odletět z planety. Kara tento rozhovor vědomě nevybavuje. Nadia se ptá, zda šlo o Rudolfa, a na význam výpadku vzpomínky. Implantát ani úplný rozsah amnézie jí zatím nesděleny.",
     "Den 19, event 000127: Rudolf přiznal Nadie rozsáhlou amnézii. Nadia tvrdí, že se Kara s Rudolfem znala před DAWNSTAR, Rudolf byl podle Kařiných dřívějších slov důvodem jejího přijetí práce a Nadia měla za to, že oba chtěli odletět domů. Kara se překvapeně zeptala, zda si je jistá; typ vztahu a místo domova neověřeny. Daniel sdělil obě havárie a téměř tři týdny přežívání. Nadia přivolala Helenu, která přislíbila osobní příchod; implantát ani archivní zjištění Nadie nesděleny.",
-    "Den 19, event 000128: Helena dorazila; Nadia jí vysvětlila havárie a amnézii. Helena tvrdí, že ještě před přesunem na DS-04 Havel žádal blokaci odletu Rudolfa a Kary a ona odmítla. Na Kařinu otázku uvedla, že Rudolf byl jediný, kdo dokázal dokončit Havelův experiment a Havel nechtěl přijmout jeho rozhodnutí skončit. Nezná souvislost s haváriemi a nabízí vysvětlení projektu. Jde o její svědectví. Oprava reakce z 000127: Kara dávno ví o společné minulosti s Rudolfem; Nadie výpověď pouze zpřesňuje dobu před projektem a údajný důvod nástupu. Přehnané překvapení bylo chybou DM, nikoli stopou."
+    "Den 19, event 000128: Helena dorazila; Nadia jí vysvětlila havárie a amnézii. Helena tvrdí, že ještě před přesunem na DS-04 Havel žádal blokaci odletu Rudolfa a Kary a ona odmítla. Na Kařinu otázku uvedla, že Rudolf byl jediný, kdo dokázal dokončit Havelův experiment a Havel nechtěl přijmout jeho rozhodnutí skončit. Nezná souvislost s haváriemi a nabízí vysvětlení projektu. Jde o její svědectví. Oprava reakce z 000127: Kara dávno ví o společné minulosti s Rudolfem; Nadie výpověď pouze zpřesňuje dobu před projektem a údajný důvod nástupu. Přehnané překvapení bylo chybou DM, nikoli stopou.",
+    "Den 19, event 000129: Na Rudolfovu žádost skupina s Helenou přešla do zasedací místnosti DS-04. Helena žádá popis posledních vzpomínek. Δ-47 zůstává na lodi."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -103,7 +104,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Stojí vedle Rudolfa u rampy, zeptala se Heleny, proč je Havel chtěl zadržet; poslouchá nabídku vysvětlení projektu.",
+  "current_activity": "V zasedací místnosti DS-04, poslouchá otázku Heleny na poslední vzpomínky.",
   "level": null,
   "xp": null,
   "species": "Human",

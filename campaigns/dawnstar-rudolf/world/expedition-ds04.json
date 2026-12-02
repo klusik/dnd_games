@@ -3,7 +3,7 @@
   "campaign_id": "dawnstar-rudolf",
   "id": "expedition-ds04",
   "kind": "expedition",
-  "status": "human_party_disembarked_at_ramp",
+  "status": "meeting_in_main_building",
   "origin": "DS-03",
   "arrival": {
     "event": "000121",
@@ -29,12 +29,12 @@
     "other_personnel_verified": false
   },
   "positions": {
-    "rudolf": "Venku na přistávací ploše u rampy Jumperu",
-    "kara": "Venku vedle Rudolfa u rampy",
-    "mercer": "Venku vedle Nadie u rampy",
-    "drone": "Uvnitř Jumperu",
-    "woman": "Nadia u rampy s Danielem a Helenou",
-    "ward": "Venku na přistávací ploše u rampy s ostatními"
+    "rudolf": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
+    "kara": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
+    "mercer": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
+    "woman": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
+    "ward": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
+    "drone": "Uvnitř Jumperu na přistávací ploše DS-04"
   },
   "inventory_ref": "inventories/expedition-ds03.json",
   "ramp_opened": true,
@@ -173,7 +173,30 @@
       "crash_cause_known": false,
       "offer": "Vysvětlit, na čem pracovali",
       "explanation_given": false,
-      "certainty": "Přímé svědectví NPC, skutečné motivy a pravomoci, příčiny havárií a případná pozdější blokace nezávisle neověřeny."
+      "certainty": "Přímé svědectví NPC, skutečné motivy a pravomoci, příčiny havárií a případná pozdější blokace nezávisle neověřeny.",
+      "meeting_moved_inside": true
     }
+  },
+  "interior_entered": true,
+  "meeting_room": {
+    "entry_event": "000129",
+    "location": "Hlavní budova DS-04, menší zasedací místnost",
+    "guide": "Helena Ward",
+    "observations": [
+      "Stůl",
+      "Šest židlí",
+      "Nástěnný displej",
+      "Uvnitř tepleji než na ploše"
+    ],
+    "door_closed": true,
+    "participants": [
+      "Rudolf",
+      "Kara",
+      "Daniel Mercer",
+      "Nadia Chen",
+      "Helena Ward"
+    ],
+    "first_question": "Co přesně si pamatujete naposledy vy dva?",
+    "other_areas_explored": false
   }
 }

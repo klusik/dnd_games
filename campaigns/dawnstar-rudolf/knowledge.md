@@ -144,3 +144,7 @@ Po Rudolfově přiznání amnézie Nadia uvedla, že podle Kařina dřívější
 ## Den 19, osobní setkání s Wardovou (event 000128)
 
 Helena Wardová přišla na přistávací plochu po Nadiině přivolání a oslovila Rudolfa a Karu jménem. Nadia jí sdělila havárie a amnézii. Helena uvedla, že ji Havel ještě před přesunem na DS-04 požádal o blokaci povolení k odletu obou; ona odmítla. Dle ní Rudolf jako jediný dokázal dokončit jeho experiment a Havel nechtěl přijmout jeho rozhodnutí skončit. Příčinu havárií nezná. Jde o její svědectví, skutečná blokace, motivy a příčina havárií neověřeny. Nabídla vysvětlení náplně projektu, dosud je nepodala. Skupina zůstává u rampy. OOC oprava eventu 000127: oba již dávno vědí o své společné minulosti, nové je pouze Nadie časové upřesnění a tvrzený důvod nástupu; přehnaná reakce Kary byla chyba DM, nikoli stopa.
+
+## Den 19, zasedací místnost DS-04 (event 000129)
+
+Na Rudolfovu žádost přesunula Helena rozhovor z přistávací plochy do menší zasedací místnosti hlavní budovy. Přítomni Rudolf, Kara, Daniel, Nadia a Helena. Helena se ptá na poslední vzpomínky obou. Δ-47 zůstává uvnitř Jumperu; další části stanice nebyly prozkoumány. OOC profil Heleny a dodaný portrét přidány do registru postav.

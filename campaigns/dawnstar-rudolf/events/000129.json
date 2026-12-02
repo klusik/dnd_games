@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 128,
+  "revision": 129,
+  "day": 19,
+  "type": "ds04_meeting_room_entry_and_ward_profile",
+  "player_action": "„Dobrý den, to by bylo skvělé, mohli bychom třeba... někam dovnitř? Nepřipadám si tady bezpečně...“\nNásledné potvrzení: „Díky,“ kývnu na Karu a jdeme společně dovnitř.\nOOC: Uložit dodaný portrét Heleny k jejímu profilu v repozitáři.",
+  "dm_response": "Rudolf požádal Helenu, zda mohou rozhovor přesunout dovnitř, protože se na přistávací ploše necítí bezpečně. Helena přikývla: „Ano. Tady venku to není ideální místo.“ Ukázala k hlavní budově: „Pojďte dovnitř. Máme tam zasedací místnost a bude to rychlejší než stát tady na větru.“ Nadia a Daniel se přidali, Kara krátce pohlédla na Rudolfa a vydala se s Helenou ke vstupu. Rudolf poděkoval a výslovně potvrdil společný přesun. Po několika desítkách metrů skupina prošla přechodovou chodbou do hlavní budovy DS-04. Uvnitř tepleji než venku, bez vyčísleného měření. Helena je zavedla do menší zasedací místnosti se stolem, šesti židlemi a nástěnným displejem, spíše improvizovaná poradna než kancelář vedení. Dveře se zavřely. Helena: „Dobře. Tady je větší klid. A teď od začátku. Co přesně si pamatujete naposledy vy dva.“ Rudolf, Kara, Daniel, Nadia a Helena v místnosti; Δ-47 zůstává uvnitř Jumperu, jeho přesun ani uzavření rampy nebyly nařízeny ani potvrzeny. Další části stanice neprozkoumány. Přibližně tři minuty, bez hodu, změny zdraví, zdrojů, implantátu či konvergence. Na OOC žádost hráče uložen portrét Heleny z dodaného WebP a vytvořen samostatný profil pouze s dosud zveřejněnými údaji; nejde o herní odhalení. Předchozí odehraný přesun doplněn do checkpointu bez opakování scény.",
+  "rolls": [],
+  "changes": [
+    "Na Rudolfovu žádost Helena doprovodila skupinu do zasedací místnosti DS-04; pět lidí uvnitř, dron zůstává na lodi. Dveře místnosti zavřeny, rampa lodi naposledy otevřená.",
+    "Helena se zeptala na poslední vzpomínky obou. Žádné nové vysvětlení zatím nepodala.",
+    "Vytvořen samostatný profil Heleny a připojen původní dodaný WebP (1122 × 1402, blob 49a3bd2d99ae18d0316c20d2f15055490e58b90e). Pouze známé údaje, bez vymyšlených herních statistik; OOC portrét není herní důkaz.",
+    "Předchozí neuložený přesun zaznamenán dodatečně. Bez hodu, mechanických změn nebo konvergence."
+  ],
+  "sources": [
+    "events/000053.json",
+    "events/000114.json",
+    "events/000117.json",
+    "events/000128.json",
+    "Přímý odehraný průběh předchozího tahu a aktuální potvrzení hráče",
+    "Dodaný referenční obrázek hráče"
+  ],
+  "correction_of": null
+}
