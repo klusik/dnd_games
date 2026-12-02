@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 130,
+  "revision": 131,
+  "day": 19,
+  "type": "ward_explains_phase1_and_ds04_receiver",
+  "player_action": "K Heleně: „Když jsme tam přijeli, byla vypnutá. Nebo vypnutá... ve spícím režimu. Přes svoji biometrii jsme provedli SEED REBOOT a aktivovali, zahájilo to ‚PHASE 1‘, ale nevím, co t oznamená. Pak jsme dojeli do další stanice, našli tam Daniela a zprovoznili snychronizaci mezi stanicemi. A pak se vydali sem.“",
+  "dm_response": "Rudolf Heleně před přítomnými sdělil, že DS-01 našli v hibernaci, pomocí jeho biometrie provedli SEED REBOOT a zahájili PHASE 1, jejíž význam nezná; potom na další stanici našli Daniela, obnovili synchronizaci mezi stanicemi a vydali se na DS-04. Helena položila sklenici: „Phase 1 je přípravná fáze experimentu. Jednotlivé stanice začnou synchronizovat měření a časové reference, které potřebujeme pro řízení brány. Teprve potom lze provést samotný přenos. Bez dalšího zásahu obsluhy by k němu nemělo dojít.“ Nadia: „Počkej, takže ten obnovený signál z jedničky před pěti dny byl jejich práce?“ Helena přikývla: „Vlastně máte štěstí, že jste přiletěli právě sem. Ta druhá komora, o které jsem před chvílí mluvila, je totiž součástí DS-04. První úspěšný přenos proběhl mezi dvěma stanicemi, nikoliv mezi místnostmi jedné laboratoře.“ Daniel překvapeně vzhlédl: „O tom jsem vůbec nevěděl.“ Helena: „Na trojce jste zajišťovali komunikační infrastrukturu. Obsah experimentů jste ke své práci nepotřebovali.“ Helena vstala: „Předmět, který jsme tehdy přenesli, tu stále máme. Přijímací komoru jsme po našem příjezdu fyzicky odpojili od napájení řídicí elektroniky. Nadio, je to pořád tak?“ Nadia: „Ano, včera jsem to kontrolovala.“ Helena k Rudolfovi: „Chcete ji vidět? Myslím, že vám to řekne víc než moje vysvětlování.“ Jde o konkrétní nové informace ze svědectví NPC: Phase 1 jako příprava synchronizace měření a času, první úspěšný přenos mezi stanicemi, druhá komora na DS-04, údajně uchovaný předmět a fyzicky odpojené napájení její řídicí elektroniky. Nadia tvrdí, že odpojení kontrolovala předchozí den a že zachytila obnovený signál DS-01 před pěti dny; nejde o nezávislé ověření mechanismu, stavu brány, totožnosti předmětu, úplné bezpečnosti či funkčnosti všech systémů. Není prokázáno, že veškerá samotná struktura nemá jiný zdroj energie. Rudolf nesdělil implantát, archiv izolace ani binární zálohu; nepopisoval konvergenci či detailní konfiguraci synchronizace. Všech pět lidí stále v zasedací místnosti, Helena stojí, Δ-47 zůstává na lodi. Prohlídka zatím neschválena ani zahájena, žádný nový přenos, aktivace či manipulace. Přibližně dvě minuty rozhovoru, bez hodu nebo změny zdraví, inventáře či implantátu.",
+  "rolls": [],
+  "changes": [
+    "Rudolf sdělil Heleně a ostatním nalezení DS-01 v hibernaci, biometricky autorizovaný SEED REBOOT, zahájení PHASE 1 a pozdější obnovu synchronizace s Danielem před příletem na DS-04. Žádné sdělení implantátu či archivu.",
+    "Helena vysvětlila Phase 1 jako přípravnou synchronizaci měření a časových referencí potřebných k řízení brány; přenos vyžaduje samostatný zásah obsluhy. Nadia uvedla zachycení signálu DS-01 před pěti dny.",
+    "Helena upřesnila, že druhá experimentální komora je na DS-04 a první úspěšný přenos proběhl mezi stanicemi. Tvrdí, že přenesený předmět je zde stále uložen. Daniel uvedl, že o tom nevěděl.",
+    "Helena tvrdí, že po příjezdu odpojili napájení řídicí elektroniky přijímací komory; Nadia uvedla, že odpojení kontrolovala včera. Skutečný stav komory a předmětu dosud nezávisle neověřeny.",
+    "Helena nabídla fyzickou prohlídku. Nikdo zatím neopustil místnost; žádný hod, změna mechanického stavu ani spuštění přenosu."
+  ],
+  "sources": [
+    "history.md",
+    "events/000096.json",
+    "events/000128.json",
+    "events/000130.json",
+    "Nový fikční průběh aktuálního tahu a svědectví NPC"
+  ],
+  "correction_of": null
+}

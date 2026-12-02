@@ -33,7 +33,7 @@
     "kara": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
     "mercer": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
     "woman": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
-    "ward": "Gliese 5206 c, DS-04, hlavní budova, menší zasedací místnost",
+    "ward": "V zasedací místnosti, vstala od stolu a nabízí prohlídku komory",
     "drone": "Uvnitř Jumperu na přistávací ploše DS-04"
   },
   "inventory_ref": "inventories/expedition-ds03.json",
@@ -203,35 +203,65 @@
     "water_brought_by": "Nadia Chen",
     "rudolf_water_consumed": null,
     "latest_exchange": {
-      "event": "000130",
-      "rudolf_memory_self_report": "Střípky výcviku a běžné znalosti světa, bez pořádné vzpomínky na vlastní identitu nebo historii tohoto místa.",
-      "ward_explanation": {
-        "source": "Helena Ward",
-        "event": "000130",
-        "original_project": "Výzkum možností terraformace",
-        "structure_location": "Pod povrchem poblíž DS-01",
-        "structure_origin_claim": "Uměle vytvořená struktura starší než přílet personálu; původ neznámý.",
-        "response": "Určité biologické a elektromagnetické podněty",
-        "havel_research": "Rozhraní mezi lidskou nervovou soustavou a nalezenou technologií",
-        "rudolf_role_claim": "Zapojil se při vývoji rozhraní.",
-        "gate": "Skutečné fyzické zařízení",
-        "witnessed_experiment": "Podle vlastního svědectví osobně viděla přemístění neživého předmětu mezi dvěma oddělenými komorami; mechanismus neobjasněn.",
-        "planned_followup": "Experiment s živým člověkem",
-        "withdrawal": "Rudolf odmítl pokračovat s ohledem na nedostatečné výsledky, Havel jej přemlouval, Wardová schválila ukončení účasti.",
-        "seed_distinction": "SEED obnovuje infrastrukturu potřebnou k provozu brány; otevření je samostatná operace.",
-        "certainty": "Přímé svědectví NPC, nikoli nezávislé ověření původu, mechanismu, úplnosti experimentů nebo příčin havárií."
-      },
+      "event": "000131",
+      "rudolf_disclosed": [
+        "DS-01 nalezena v hibernaci",
+        "Biometricky autorizovaný SEED REBOOT",
+        "PHASE 1 zahájena, význam Rudolf nezná",
+        "Setkání s Danielem a obnovení synchronizace mezi stanicemi",
+        "Přílet na DS-04"
+      ],
       "heard_by": [
-        "Rudolf",
         "Kara",
         "Daniel Mercer",
-        "Nadia Chen"
+        "Nadia Chen",
+        "Helena Ward"
       ],
-      "ds01_reactivation_disclosed_by": "Kara",
-      "ward_last_question": "Vy jste byli na DS-01? V jakém stavu jste ji našli?",
+      "ward_explanation": {
+        "event": "000131",
+        "source": "Helena Ward",
+        "phase1": "Přípravná fáze; synchronizace měření a časových referencí mezi stanicemi pro řízení brány.",
+        "transfer_requires_separate_operator_action": true,
+        "receiving_chamber_location": "DS-04",
+        "first_successful_transfer_between_stations": true,
+        "original_transferred_object_reported_present": true,
+        "receiver_control_electronics_power_physically_disconnected_reported": true,
+        "nadia_reported_last_check_day": 18,
+        "nadia_reported_ds01_signal_approx_days_ago": 5,
+        "certainty": "Přímá svědectví NPC, stav komory, předmětu, původ a mechanismus brány nezávisle neověřeny.",
+        "visit_offered": true,
+        "visit_approved": false,
+        "visit_started": false
+      },
+      "ward_last_question": "Chcete ji vidět? Myslím, že vám to řekne víc než moje vysvětlování.",
       "implant_disclosed": false,
       "archive_disclosed": false,
       "convergence_started": false
     }
+  },
+  "receiving_chamber": {
+    "discovery_event": "000131",
+    "source": "Helena Ward a Nadia Chen",
+    "location": "DS-04, konkrétní část komplexu dosud neurčena",
+    "physically_observed": false,
+    "original_object_observed": false,
+    "testimony": {
+      "event": "000131",
+      "source": "Helena Ward",
+      "phase1": "Přípravná fáze; synchronizace měření a časových referencí mezi stanicemi pro řízení brány.",
+      "transfer_requires_separate_operator_action": true,
+      "receiving_chamber_location": "DS-04",
+      "first_successful_transfer_between_stations": true,
+      "original_transferred_object_reported_present": true,
+      "receiver_control_electronics_power_physically_disconnected_reported": true,
+      "nadia_reported_last_check_day": 18,
+      "nadia_reported_ds01_signal_approx_days_ago": 5,
+      "certainty": "Přímá svědectví NPC, stav komory, předmětu, původ a mechanismus brány nezávisle neověřeny.",
+      "visit_offered": true,
+      "visit_approved": false,
+      "visit_started": false
+    },
+    "accessed": false,
+    "activated": false
   }
 }

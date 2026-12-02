@@ -52,15 +52,21 @@
       "event": "000130",
       "description": "Podala konkrétní vysvětlení brány, tvrdí, že osobně viděla experiment přenosu neživého předmětu mezi dvěma oddělenými komorami. O dalších tvrzeních viz zasedací místnost DS-04.",
       "certainty": "npc_claim"
+    },
+    {
+      "event": "000131",
+      "description": "Vysvětlila Phase 1 a uvedla umístění přijímací komory i uchovaného předmětu na DS-04, nabídla jejich prohlídku.",
+      "certainty": "npc_claim"
     }
   ],
   "knowledge": [
     "Den 19, event 000127: Nadia ji rádiem informovala o návratu Daniela a přítomnosti Kary a Rudolfa.",
     "Den 19, event 000128: Nadia jí osobně sdělila havárie a problémy s pamětí obou. Helena nabídla vysvětlení projektu.",
     "Den 19, event 000129: Rudolf požádal o rozhovor uvnitř, protože se na ploše necítí bezpečně. Helena skupinu zavedla do zasedací místnosti a zeptala se na poslední vzpomínky.",
-    "Den 19, event 000130: Rudolf popsal střípky výcviku a běžné znalosti při ztrátě identity. Kara při otázce prozradila, že s Rudolfem zprovoznili DS-01. Přesný stav, průběh reaktivace, implantát a archiv nebyly sděleny."
+    "Den 19, event 000130: Rudolf popsal střípky výcviku a běžné znalosti při ztrátě identity. Kara při otázce prozradila, že s Rudolfem zprovoznili DS-01. Přesný stav, průběh reaktivace, implantát a archiv nebyly sděleny.",
+    "Den 19, event 000131: Rudolf před přítomnými sdělil hibernaci DS-01, biometricky autorizovaný SEED REBOOT, zahájení Phase 1, setkání s Danielem a obnovu synchronizace před příletem. Nesdělil implantát ani archiv."
   ],
-  "current_activity": "Sedí v zasedací místnosti DS-04, právě vysvětlila původ projektu a bránu. Ptá se na stav DS-01 při návštěvě Rudolfa a Kary.",
+  "current_activity": "Stojí v zasedací místnosti DS-04 a nabízí prohlídku přijímací komory a přeneseného předmětu.",
   "sheet_provenance": {
     "identity": "events/000053.json, 000114, 000117, 000128",
     "observed_appearance": "events/000128.json",
@@ -81,5 +87,21 @@
     "withdrawal": "Rudolf odmítl pokračovat s ohledem na nedostatečné výsledky, Havel jej přemlouval, Wardová schválila ukončení účasti.",
     "seed_distinction": "SEED obnovuje infrastrukturu potřebnou k provozu brány; otevření je samostatná operace.",
     "certainty": "Přímé svědectví NPC, nikoli nezávislé ověření původu, mechanismu, úplnosti experimentů nebo příčin havárií."
+  },
+  "public_testimony_phase1_receiver": {
+    "event": "000131",
+    "source": "Helena Ward",
+    "phase1": "Přípravná fáze; synchronizace měření a časových referencí mezi stanicemi pro řízení brány.",
+    "transfer_requires_separate_operator_action": true,
+    "receiving_chamber_location": "DS-04",
+    "first_successful_transfer_between_stations": true,
+    "original_transferred_object_reported_present": true,
+    "receiver_control_electronics_power_physically_disconnected_reported": true,
+    "nadia_reported_last_check_day": 18,
+    "nadia_reported_ds01_signal_approx_days_ago": 5,
+    "certainty": "Přímá svědectví NPC, stav komory, předmětu, původ a mechanismus brány nezávisle neověřeny.",
+    "visit_offered": true,
+    "visit_approved": false,
+    "visit_started": false
   }
 }

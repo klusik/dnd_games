@@ -90,7 +90,8 @@
     "Den 19, event 000127: Rudolf přiznal Nadie rozsáhlou amnézii. Nadia tvrdí, že se Kara s Rudolfem znala před DAWNSTAR, Rudolf byl podle Kařiných dřívějších slov důvodem jejího přijetí práce a Nadia měla za to, že oba chtěli odletět domů. Kara se překvapeně zeptala, zda si je jistá; typ vztahu a místo domova neověřeny. Daniel sdělil obě havárie a téměř tři týdny přežívání. Nadia přivolala Helenu, která přislíbila osobní příchod; implantát ani archivní zjištění Nadie nesděleny.",
     "Den 19, event 000128: Helena dorazila; Nadia jí vysvětlila havárie a amnézii. Helena tvrdí, že ještě před přesunem na DS-04 Havel žádal blokaci odletu Rudolfa a Kary a ona odmítla. Na Kařinu otázku uvedla, že Rudolf byl jediný, kdo dokázal dokončit Havelův experiment a Havel nechtěl přijmout jeho rozhodnutí skončit. Nezná souvislost s haváriemi a nabízí vysvětlení projektu. Jde o její svědectví. Oprava reakce z 000127: Kara dávno ví o společné minulosti s Rudolfem; Nadie výpověď pouze zpřesňuje dobu před projektem a údajný důvod nástupu. Přehnané překvapení bylo chybou DM, nikoli stopou.",
     "Den 19, event 000129: Na Rudolfovu žádost skupina s Helenou přešla do zasedací místnosti DS-04. Helena žádá popis posledních vzpomínek. Δ-47 zůstává na lodi.",
-    "Den 19, event 000130: Helena popsala nalezenou strukturu, Havelův výzkum nervového rozhraní, přenos neživého předmětu a plánovaný experiment s živým člověkem, který Rudolf podle ní odmítl. Na Kařinu otázku uvedla, že SEED obnovuje infrastrukturu a samotné otevření brány je samostatná operace. Helena se tím dozvěděla o zprovoznění DS-01 a žádá popis jejího stavu. Tvrzení jsou svědectví NPC."
+    "Den 19, event 000130: Helena popsala nalezenou strukturu, Havelův výzkum nervového rozhraní, přenos neživého předmětu a plánovaný experiment s živým člověkem, který Rudolf podle ní odmítl. Na Kařinu otázku uvedla, že SEED obnovuje infrastrukturu a samotné otevření brány je samostatná operace. Helena se tím dozvěděla o zprovoznění DS-01 a žádá popis jejího stavu. Tvrzení jsou svědectví NPC.",
+    "Den 19, event 000131: Helena vysvětlila Phase 1 jako přípravnou synchronizaci měření a časových referencí. Uvedla, že druhá komora je na DS-04, první úspěšný přenos proběhl mezi stanicemi a předmět stále mají. Řídicí elektroniku podle Heleny odpojili od napájení, Nadia tvrdí, že včera kontrolovala. Prohlídka nabídnuta, ještě neproběhla. Rudolf implantát ani archiv nesdělil."
   ],
   "name": "Kara Velin",
   "age": 32,
@@ -105,7 +106,7 @@
   "known_personal_memories": [
     "Vůně mokré země po letní bouřce, bez konkrétního místa (vlastní sdělení dne 18)."
   ],
-  "current_activity": "Sedí v zasedací místnosti, vyslechla Helenino vysvětlení a zeptala se na vztah reaktivace DS-01 k otevření brány.",
+  "current_activity": "Sedí v zasedací místnosti, vyslechla vysvětlení Phase 1 a nabídku prohlídky komory.",
   "level": null,
   "xp": null,
   "species": "Human",
