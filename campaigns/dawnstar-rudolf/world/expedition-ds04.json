@@ -29,7 +29,7 @@
     "other_personnel_verified": false
   },
   "positions": {
-    "rudolf": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
+    "rudolf": "V přijímací laboratoři, obchází prstenec v bezpečné vzdálenosti a prohlíží okolní techniku.",
     "kara": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
     "mercer": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
     "woman": "Gliese 5206 c, DS-04, sousední budova, podzemní podlaží přijímací laboratoře",
@@ -315,6 +315,20 @@
       "human_safety_unknown": true,
       "reported_reason_for_rudolf_withdrawal": "Nelze vyloučit zánik člověka a vytvoření kopie.",
       "confirmed_mechanism": null
+    },
+    "instrumentation_survey": {
+      "event": "000133",
+      "status": "pending",
+      "observations": [
+        "Elektromagnetické cívky po obvodu",
+        "Optické senzory namířené do středu prstence",
+        "Samostatná měřicí soustava",
+        "Kabeláž do dvou oddělených skupin rozvaděčů"
+      ],
+      "nadia_statement": "Měřicí technika oddělena od řízení experimentu kvůli záznamu změn i při vypnutém řídicím zařízení.",
+      "independent_verification": false,
+      "activation": false,
+      "sample_handled": false
     }
   }
 }

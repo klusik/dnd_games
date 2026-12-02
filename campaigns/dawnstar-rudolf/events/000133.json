@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "campaign_id": "dawnstar-rudolf",
+  "previous_revision": 132,
+  "revision": 133,
+  "day": 19,
+  "type": "receiving_lab_instrumentation_survey_pending",
+  "player_action": "Nejprve si pořádně prohlédnu laboratoř, vybavení, chci získat alespoň obecné přehledové pochopení toho, co a jak tady měří, zkusím se na to zasoustředit.",
+  "dm_response": "Rudolf obešel prstenec v bezpečné vzdálenosti, prohlíží si rozmístění přístrojů a zapojení. Přímo vidí elektromagnetické cívky po obvodu, několik optických senzorů namířených do středu prstence, samostatnou soustavu měřicích přístrojů a kabeláž vedoucí do dvou oddělených skupin rozvaděčů. Nadia: „Měřicí techniku máme oddělenou od samotného řízení experimentu. Potřebovali jsme být schopní zaznamenávat případné změny i v době, kdy bylo řídicí zařízení vypnuté.“ Její výrok je vysvětlením účelu infrastruktury, nikoli novým nezávislým ověřením funkčnosti nebo energetické izolace. Rudolf zahájil technické zkoumání měřicí infrastruktury, jejího účelu a zapojení. Čeká Technology 1d20+6. Volitelně může hráč výslovně využít dosud nevyčerpaný Resonant Recall: 2d20, vyšší výsledek +6. Zatím žádný hod ani použití schopnosti. Data Whisperer nepřičten, předmětem je především okolní lidská měřicí technika, nikoli přímá interakce se starým prstencem, databází, šifrou či datovým signálem. Dron na lodi, nepomáhá. Žádné zapnutí, manipulace se zařízením ani vzorkem, žádná aktivace brány, konvergence, změna zdraví či inventáře. Všech pět lidí v přijímací laboratoři; čas pro podrobnou analýzu bude vyhodnocen po hodu.",
+  "rolls": [],
+  "changes": [
+    "Rudolf obchází prstenec a vizuálně zkoumá měřicí infrastrukturu. Pozorovány optické senzory, elektromagnetické cívky a dvě skupiny rozvaděčů.",
+    "Nadia vysvětlila oddělení měřicího a řídicího vybavení kvůli měření při vypnutém řízení; jde o její tvrzení, elektrická izolace nezávisle neověřena.",
+    "Uložen čekající Technology 1d20+6, alternativně na výslovnou volbu hráče Resonant Recall 2d20 s vyšším výsledkem +6; schopnost zatím nespotřebována.",
+    "Žádné měření, ovládání, připojení, otevření krabičky, změna mechaniky či aktivace zařízení."
+  ],
+  "sources": [
+    "events/000132.json",
+    "characters/rudolf.json",
+    "rules.md",
+    "world/expedition-ds04.json",
+    "Nový fikční průběh aktuálního tahu"
+  ],
+  "correction_of": null
+}
